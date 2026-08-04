@@ -1,0 +1,2328 @@
+﻿TY  - JOUR
+AB  - Stroke not only causes initial cell death, but also a limited process of repair and recovery. As an overall biological process, stroke has been most often considered from the perspective of early phases of ischemia, how these inter-relate and lead to expansion of the infarct. However, just as the biology of later stages of stroke becomes better understood, the clinical realities of stroke indicate that it is now more a chronic disease than an acute killer. As an overall biological process, it is now more important to understand how early cell death leads to the later, limited recovery so as develop an integrative view of acute to chronic stroke. This progression from death to repair involves sequential stages of primary cell death, secondary injury events, reactive tissue progenitor responses, and formation of new neuronal circuits. This progression is radial: from the tissue that suffers the infarct secondary injury signals, including free radicals and inflammatory cytokines, radiate out from the stroke core to trigger later regenerative events. Injury and repair processes occur not just in the local stroke site, but are also triggered in the connected networks of neurons that had existed in the stroke center: damage signals are relayed throughout a brain network. From these relayed, distributed damage signals, reactive astrocytosis, inflammatory processes, and the formation of new connections occur in distant brain areas. In short, emerging data in stroke cell death studies and the development of the field of stroke neural repair now indicate a continuum in time and in space of progressive events that can be considered as the 3 Rs of stroke biology: radial, relayed, and regenerative.
+AD  - Departments of Neurology and Neurobiology, David Geffen School of Medicine at UCLA, Los Angeles, CA, USA. SCarmichael@mednet.ucla.edu.
+AN  - 26602550
+AU  - Carmichael, S. T.
+C1  - Compliance with Ethical Standards Required Author Forms Disclosure forms provided by the authors are available with the online version of this article.
+C2  - PMC4824028
+DA  - Apr
+DO  - 10.1007/s13311-015-0408-0
+DP  - Nlm
+IS  - 2
+KW  - Brain Ischemia/physiopathology
+Cerebral Infarction/physiopathology
+Humans
+Nerve Regeneration/physiology
+Neural Pathways/physiopathology
+Stroke/drug therapy/*physiopathology
+Angiogenesis
+Astrocyte
+Axonal sprouting
+Excitotoxicity
+Neurogenesis
+Oligodendrocyte progenitor
+LA  - eng
+N1  - 1878-7479 Carmichael, S Thomas NS081055/NS/NINDS NIH HHS/United States R01 NS077521/NS/NINDS NIH HHS/United States R01 NS071481/NS/NINDS NIH HHS/United States R01 NS081055/NS/NINDS NIH HHS/United States NS071481/NS/NINDS NIH HHS/United States R01 NS045729/NS/NINDS NIH HHS/United States R01 NS085019/NS/NINDS NIH HHS/United States NS085019/NS/NINDS NIH HHS/United States R01 NS053957/NS/NINDS NIH HHS/United States NS077521/NS/NINDS NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Review United States 2015/11/26 Neurotherapeutics. 2016 Apr;13(2):348-59. doi: 10.1007/s13311-015-0408-0.
+PY  - 2016
+SN  - 1933-7213 (Print) 1878-7479
+SP  - 348-59
+ST  - The 3 Rs of Stroke Biology: Radial, Relayed, and Regenerative
+T2  - Neurotherapeutics
+TI  - The 3 Rs of Stroke Biology: Radial, Relayed, and Regenerative
+VL  - 13
+ID  - 2799
+ER  - 
+
+TY  - JOUR
+AB  - Cerebral ischemia triggers a powerful inflammatory reaction involving peripheral leukocytes and brain resident cells that contribute to both tissue injury and repair. However, their dynamics and diversity remain poorly understood. To address these limitations, we performed a single-cell transcriptomic study of brain and blood cells 2 or 14 days after ischemic stroke in mice. We observed a strong divergence of post-ischemic microglia, monocyte-derived macrophages and neutrophils over time, while
+AU  - Garcia-Bonilla, Lidia
+AU  - Shahanoor, Ziasmin
+AU  - Sciortino, Rose
+AU  - Nazarzoda, Omina
+AU  - Racchumi, Gianfranco
+AU  - Iadecola, Costantino
+AU  - Anrather, Josef
+DO  - 10.1038/s41590-023-01711-x
+IS  - 2
+N1  - PMID: 38177281 Sources: PubMed | Scopus | WoS
+PY  - 2024
+SP  - 357-370
+ST  - Analysis of brain and blood single-cell transcriptomics in acute and subacute phases after experimental stroke
+T2  - Nature immunology
+TI  - Analysis of brain and blood single-cell transcriptomics in acute and subacute phases after experimental stroke
+UR  - https://doi.org/10.1038/s41590-023-01711-x
+VL  - 25
+ID  - 2808
+ER  - 
+
+TY  - JOUR
+AB  - Ischemic stroke is the leading cause of immortal disability and death worldwide. For treatment in the acute phase, it is necessary to control excessive reactive oxygen species (ROS) damage during ischemia/reperfusion (I/R). Microglia are well known to be closely associated with excessive ROS response in the early stage of I/R. However, the precise roles of microglia associated with mitigating ROS damage, and molecular markers of heterogenetic microglia in the I/R damaged brain has not been clarified. Here, we identified a new type of microglia associated with stroke in the I/R injured brain. Single-cell RNA sequencing (scRNA-seq) was used to assess transcriptional changes of microglia and immune cells in the contralateral (CL) and ipsilateral (IL) hemispheres after transient middle cerebral artery occlusion (tMCAO) surgery to mimic ischemic stroke. We classified a unique type of microglia with enhanced antioxidant function and markers similar to those of disease-associated microglia (DAM), designated them as stroke-associated microglia (SAM). The representative antioxidant enzyme, Peroxiredoxin-1 (Prdx1), was predominantly expressed in SAM and mediated ROS defense genes, including Txn1, Srx1, Mt1, and Mt2. In the Prdx1(-/-) I/R damaged brain, we observed significantly increased infarction, as assessed by TTC staining, and FACS analysis detected severe microglial cell death. Importantly, scRNA transcriptomics data showed that the SAM population was specifically decreased in Prdx1(-/-) mice and that these mice exhibited decreased ROS damage resistance. Inflammatory responses which were detected by ELISA and qPCR, were also increased in Prdx1(-/-) IL hemispheres. Finally, Prdx1-dependent antioxidative SAM were found to be essential for increasing the transcription levels of stroke-protective molecules, such as osteopontin and ferritin. A novel microglia type (SAM) is specifically activated in response to stroke I/R injury, and that Prdx1 expression is required for the activation and enhanced antioxidant function of SAM.
+AD  - Heart-Immune-Brain Network Research Center, Department of Life Science, Ewha Womans University, Seoul, 03760, Republic of Korea.
+Department of Biological Sciences, Ulsan National Institute of Science & Technology (UNIST), Ulsan, South Korea.
+Cardiovascular Division, Department of Medicine, Washington University School of Medicine, St Louis, MO, USA.
+Department of Biological Sciences and Biotechnology Major in Bio-Vaccine Engineering Andong National University, Andong, South Korea.
+Metabolic Regulation Research Center, Korea Research Institute of Bioscience and Biotechnology (KRIBB), Daejeon, 34141, South Korea; Department of Functional Genomics, University of Science and Technology (UST), Daejeon, South Korea.
+KM Convergence Research Division, Korea Institute of Oriental Medicine 1672, Yuseong-daero, Yuseong-gu, Daejeon, 34054, Republic of Korea.
+Department of Korean Medical Science, School of Korean Medicine, Pusan National University, Yangsan, Gyeongnam, 50612, Republic of Korea.
+Department of Biological Sciences, Ulsan National Institute of Science & Technology (UNIST), Ulsan, South Korea. Electronic address: parksu@unist.ac.kr.
+Heart-Immune-Brain Network Research Center, Department of Life Science, Ewha Womans University, Seoul, 03760, Republic of Korea. Electronic address: gootaeg@ewha.ac.kr.
+AN  - 35688114
+AU  - Kim, S.
+AU  - Lee, W.
+AU  - Jo, H.
+AU  - Sonn, S. K.
+AU  - Jeong, S. J.
+AU  - Seo, S.
+AU  - Suh, J.
+AU  - Jin, J.
+AU  - Kweon, H. Y.
+AU  - Kim, T. K.
+AU  - Moon, S. H.
+AU  - Jeon, S.
+AU  - Kim, J. W.
+AU  - Kim, Y. R.
+AU  - Lee, E. W.
+AU  - Shin, H. K.
+AU  - Park, S. H.
+AU  - Oh, G. T.
+C2  - PMC9184746
+DA  - Aug
+DO  - 10.1016/j.redox.2022.102347
+DP  - NLM
+ET  - 20220525
+KW  - Animals
+Antioxidants/metabolism
+*Brain Ischemia/genetics/metabolism
+*Ischemic Stroke/genetics
+Mice
+Microglia/metabolism
+*Peroxiredoxins/genetics/metabolism
+Reactive Oxygen Species/metabolism
+*Stroke/genetics/metabolism
+Ischemic stroke
+Peroxiredoxin-1 (Prdx1)
+Reactive oxygen species (ROS)
+Single cell RNA sequencing
+Stroke-associated microglia (SAM)
+LA  - eng
+N1  - 2213-2317
+Kim, Sinai
+Lee, Wonhyo
+Jo, Huiju
+Sonn, Seong-Keun
+Jeong, Se-Jin
+Seo, Seungwoon
+Suh, Joowon
+Jin, Jing
+Kweon, Hyae Yon
+Kim, Tae Kyeong
+Moon, Shin Hye
+Jeon, Sejin
+Kim, Jong Woo
+Kim, Yu Ri
+Lee, Eun-Woo
+Shin, Hwa Kyoung
+Park, Sung Ho
+Oh, Goo Taeg
+Journal Article
+Netherlands
+2022/06/11
+Redox Biol. 2022 Aug;54:102347. doi: 10.1016/j.redox.2022.102347. Epub 2022 May 25.
+PY  - 2022
+SN  - 2213-2317
+SP  - 102347
+ST  - The antioxidant enzyme Peroxiredoxin-1 controls stroke-associated microglia against acute ischemic stroke
+T2  - Redox Biol
+TI  - The antioxidant enzyme Peroxiredoxin-1 controls stroke-associated microglia against acute ischemic stroke
+VL  - 54
+ID  - 2845
+ER  - 
+
+TY  - JOUR
+AB  - BACKGROUND: Elucidating gene regulatory networks is crucial for understanding normal cell physiology and complex pathologic phenotypes. Existing computational methods for the genome-wide "reverse engineering" of such networks have been successful only for lower eukaryotes with simple genomes. Here we present ARACNE, a novel algorithm, using microarray expression profiles, specifically designed to scale up to the complexity of regulatory networks in mammalian cells, yet general enough to address a wider range of network deconvolution problems. This method uses an information theoretic approach to eliminate the majority of indirect interactions inferred by co-expression methods. RESULTS: We prove that ARACNE reconstructs the network exactly (asymptotically) if the effect of loops in the network topology is negligible, and we show that the algorithm works well in practice, even in the presence of numerous loops and complex topologies. We assess ARACNE's ability to reconstruct transcriptional regulatory networks using both a realistic synthetic dataset and a microarray dataset from human B cells. On synthetic datasets ARACNE achieves very low error rates and outperforms established methods, such as Relevance Networks and Bayesian Networks. Application to the deconvolution of genetic networks in human B cells demonstrates ARACNE's ability to infer validated transcriptional targets of the cMYC proto-oncogene. We also study the effects of misestimation of mutual information on network reconstruction, and show that algorithms based on mutual information ranking are more resilient to estimation errors. CONCLUSION: ARACNE shows promise in identifying direct transcriptional interactions in mammalian cellular networks, a problem that has challenged existing reverse engineering algorithms. This approach should enhance our ability to use microarray data to elucidate functional mechanisms that underlie cellular processes and to identify molecular targets of pharmacological compounds in mammalian cellular networks.
+AD  - Department of Biomedical Informatics, Columbia University, New York, NY 10032, USA. adam@dbmi.columbia.edu
+AN  - 16723010
+AU  - Margolin, A. A.
+AU  - Nemenman, I.
+AU  - Basso, K.
+AU  - Wiggins, C.
+AU  - Stolovitzky, G.
+AU  - Dalla Favera, R.
+AU  - Califano, A.
+C2  - PMC1810318
+DA  - Mar 20
+DO  - 10.1186/1471-2105-7-s1-s7
+DP  - Nlm
+ET  - 20060320
+IS  - Suppl 1
+KW  - Algorithms
+Animals
+B-Lymphocytes/metabolism
+Computational Biology/*methods
+Computer Simulation
+Gene Expression Profiling
+*Gene Expression Regulation
+Humans
+Models, Statistical
+Neural Networks, Computer
+Oligonucleotide Array Sequence Analysis
+Phenotype
+Proto-Oncogene Mas
+Reproducibility of Results
+Software
+Transcription, Genetic
+LA  - eng
+N1  - 1471-2105 Margolin, Adam A Nemenman, Ilya Basso, Katia Wiggins, Chris Stolovitzky, Gustavo Dalla Favera, Riccardo Califano, Andrea T15 LM007079/LM/NLM NIH HHS/United States 5 T15 LM007079-13/LM/NLM NIH HHS/United States R01 AI066116/AI/NIAID NIH HHS/United States 1R01CA109755-01A1/CA/NCI NIH HHS/United States R01 CA109755/CA/NCI NIH HHS/United States 1R01AI066116-01/AI/NIAID NIH HHS/United States Journal Article Research Support, N.I.H., Extramural England 2006/05/26 BMC Bioinformatics. 2006 Mar 20;7 Suppl 1(Suppl 1):S7. doi: 10.1186/1471-2105-7-S1-S7.
+PY  - 2006
+SN  - 1471-2105
+SP  - S7
+ST  - ARACNE: an algorithm for the reconstruction of gene regulatory networks in a mammalian cellular context
+T2  - BMC Bioinformatics
+TI  - ARACNE: an algorithm for the reconstruction of gene regulatory networks in a mammalian cellular context
+VL  - 7 Suppl 1
+ID  - 2822
+ER  - 
+
+TY  - JOUR
+AB  - The prediction of transcription factor (TF) activities from the gene expression of their targets (i.e., TF regulon) is becoming a widely used approach to characterize the functional status of transcriptional regulatory circuits. Several strategies and data sets have been proposed to link the target genes likely regulated by a TF, each one providing a different level of evidence. The most established ones are (1) manually curated repositories, (2) interactions derived from ChIP-seq binding data, (3) in silico prediction of TF binding on gene promoters, and (4) reverse-engineered regulons from large gene expression data sets. However, it is not known how these different sources of regulons affect the TF activity estimations and, thereby, downstream analysis and interpretation. Here we compared the accuracy and biases of these strategies to define human TF regulons by means of their ability to predict changes in TF activities in three reference benchmark data sets. We assembled a collection of TF-target interactions for 1541 human TFs and evaluated how different molecular and regulatory properties of the TFs, such as the DNA-binding domain, specificities, or mode of interaction with the chromatin, affect the predictions of TF activity. We assessed their coverage and found little overlap on the regulons derived from each strategy and better performance by literature-curated information followed by ChIP-seq data. We provide an integrated resource of all TF-target interactions derived through these strategies, with confidence scores, as a resource for enhanced prediction of TF activities.
+AD  - European Molecular Biology Laboratory-European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, CB10 1SD Cambridge, United Kingdom. Open Targets, Wellcome Genome Campus, CB10 1SD Cambridge, United Kingdom. Joint Research Centre for Computational Biomedicine (JRC-COMBINE), RWTH Aachen University, Faculty of Medicine, 52074 Aachen, Germany. Institute of Computational Biomedicine, Heidelberg University, Faculty of Medicine, 69120 Heidelberg, Germany. Department of Nephrology, RWTH Aachen University, Faculty of Medicine, 52074 Aachen, Germany.
+AN  - 31340985
+AU  - Garcia-Alonso, L.
+AU  - Holland, C. H.
+AU  - Ibrahim, M. M.
+AU  - Turei, D.
+AU  - Saez-Rodriguez, J.
+C2  - PMC6673718
+DA  - Aug
+DO  - 10.1101/gr.240663.118
+DP  - Nlm
+ET  - 20190724
+IS  - 8
+KW  - *Benchmarking
+Binding Sites
+Chromatin/chemistry/metabolism
+Chromatin Immunoprecipitation
+Computational Biology/methods
+DNA, Neoplasm/*genetics/metabolism
+Datasets as Topic
+Gene Regulatory Networks
+Humans
+Neoplasm Proteins/*genetics/metabolism
+Neoplasms/classification/*genetics/metabolism/pathology
+Promoter Regions, Genetic
+Protein Binding
+Regulon
+Transcription Factors/*genetics/metabolism
+*Transcription, Genetic
+LA  - eng
+N1  - 1549-5469 Garcia-Alonso, Luz Orcid: 0000-0002-7863-9619 Holland, Christian H Ibrahim, Mahmoud M Turei, Denes Orcid: 0000-0002-7249-9379 Saez-Rodriguez, Julio Orcid: 0000-0002-8552-8976 Journal Article Research Support, Non-U.S. Gov't United States 2019/07/26 Genome Res. 2019 Aug;29(8):1363-1375. doi: 10.1101/gr.240663.118. Epub 2019 Jul 24.
+PY  - 2019
+SN  - 1088-9051 (Print) 1088-9051
+SP  - 1363-1375
+ST  - Benchmark and integration of resources for the estimation of human transcription factor activities
+T2  - Genome Res
+TI  - Benchmark and integration of resources for the estimation of human transcription factor activities
+VL  - 29
+ID  - 2806
+ER  - 
+
+TY  - JOUR
+AB  - We present a systematic evaluation of state-of-the-art algorithms for inferring gene regulatory networks from single-cell transcriptional data. As the ground truth for assessing accuracy, we use synthetic networks with predictable trajectories, literature-curated Boolean models and diverse transcriptional regulatory networks. We develop a strategy to simulate single-cell transcriptional data from synthetic and Boolean networks that avoids pitfalls of previously used methods. Furthermore, we collect networks from multiple experimental single-cell RNA-seq datasets. We develop an evaluation framework called BEELINE. We find that the area under the precision-recall curve and early precision of the algorithms are moderate. The methods are better in recovering interactions in synthetic networks than Boolean models. The algorithms with the best early precision values for Boolean models also perform well on experimental datasets. Techniques that do not require pseudotime-ordered cells are generally more accurate. Based on these results, we present recommendations to end users. BEELINE will aid the development of gene regulatory network inference algorithms.
+AD  - Department of Computer Science, Virginia Tech, Blacksburg, VA, USA. Genetics, Bioinformatics, and Computational Biology Ph.D. Program, Virginia Tech, Blacksburg, VA, USA. Department of Computer Science, Virginia Tech, Blacksburg, VA, USA. murali@cs.vt.edu.
+AN  - 31907445
+AU  - Pratapa, A.
+AU  - Jalihal, A. P.
+AU  - Law, J. N.
+AU  - Bharadwaj, A.
+AU  - Murali, T. M.
+C1  - Competing Interests The authors declare no competing interests.
+C2  - PMC7098173
+C6  - NIHMS1544277
+DA  - Feb
+DO  - 10.1038/s41592-019-0690-6
+DP  - Nlm
+ET  - 20200106
+IS  - 2
+KW  - *Algorithms
+Datasets as Topic
+*Gene Regulatory Networks
+Sequence Analysis, RNA/methods
+Single-Cell Analysis/*methods
+*Transcriptome
+LA  - eng
+N1  - 1548-7105 Pratapa, Aditya Orcid: 0000-0002-3323-6250 Jalihal, Amogh P Orcid: 0000-0002-0503-8687 Law, Jeffrey N Orcid: 0000-0003-2828-1273 Bharadwaj, Aditya Murali, T M Orcid: 0000-0003-3688-4672 UH2 CA203768/CA/NCI NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, U.S. Gov't, Non-P.H.S. United States 2020/01/08 Nat Methods. 2020 Feb;17(2):147-154. doi: 10.1038/s41592-019-0690-6. Epub 2020 Jan 6.
+PY  - 2020
+SN  - 1548-7091 (Print) 1548-7091
+SP  - 147-154
+ST  - Benchmarking algorithms for gene regulatory network inference from single-cell transcriptomic data
+T2  - Nat Methods
+TI  - Benchmarking algorithms for gene regulatory network inference from single-cell transcriptomic data
+VL  - 17
+ID  - 2826
+ER  - 
+
+TY  - JOUR
+AB  - The increasing availability of large-scale single-cell atlases has enabled the detailed description of cell states. In parallel, advances in deep learning allow rapid analysis of newly generated query datasets by mapping them into reference atlases. However, existing data transformations learned to map query data are not easily explainable using biologically known concepts such as genes or pathways. Here we propose expiMap, a biologically informed deep-learning architecture that enables single-cell reference mapping. ExpiMap learns to map cells into biologically understandable components representing known 'gene programs'. The activity of each cell for a gene program is learned while simultaneously refining them and learning de novo programs. We show that expiMap compares favourably to existing methods while bringing an additional layer of interpretability to integrative single-cell analysis. Furthermore, we demonstrate its applicability to analyse single-cell perturbation responses in different tissues and species and resolve responses of patients who have coronavirus disease 2019 to different treatments across cell types.
+AD  - Institute of Computational Biology, Helmholtz Center Munich, Munich, Germany. Wellcome Sanger Institute, Cambridge, UK. Department of Mathematics, Technical University of Munich, Munich, Germany. TUM School of Life Sciences Weihenstephan, Technical University of Munich, Munich, Germany. Bioinformatics Division, WEHI, Melbourne, Victoria, Australia. Division of Infectious Diseases and Tropical Medicine, Ludwig-Maximilian-Universität Klinikum, Munich, Germany. Division of Pulmonary and Critical Care Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL, USA. Institute of Computational Biology, Helmholtz Center Munich, Munich, Germany. fabian.theis@helmholtz-muenchen.de. Wellcome Sanger Institute, Cambridge, UK. fabian.theis@helmholtz-muenchen.de. Department of Mathematics, Technical University of Munich, Munich, Germany. fabian.theis@helmholtz-muenchen.de. TUM School of Life Sciences Weihenstephan, Technical University of Munich, Munich, Germany. fabian.theis@helmholtz-muenchen.de.
+AN  - 36732632
+AU  - Lotfollahi, M.
+AU  - Rybakov, S.
+AU  - Hrovatin, K.
+AU  - Hediyeh-Zadeh, S.
+AU  - Talavera-López, C.
+AU  - Misharin, A. V.
+AU  - Theis, F. J.
+C1  - F.J.T. consults for Immunai Inc., Singularity Bio B.V., CytoReason Ltd and Omniscope Ltd, and has ownership interest in Dermagnostix GmbH and Cellarity. The other authors declare no competing interests.
+C2  - PMC9928587
+DA  - Feb
+DO  - 10.1038/s41556-022-01072-x
+DP  - Nlm
+ET  - 20230202
+IS  - 2
+KW  - Humans
+*Deep Learning
+*COVID-19/genetics
+Single-Cell Analysis
+LA  - eng
+N1  - 1476-4679 Lotfollahi, Mohammad Orcid: 0000-0001-6858-7985 Rybakov, Sergei Hrovatin, Karin Hediyeh-Zadeh, Soroor Talavera-López, Carlos Misharin, Alexander V Orcid: 0000-0003-2879-3789 Theis, Fabian J Orcid: 0000-0002-2419-1943 P01 AG049665/AG/NIA NIH HHS/United States R01 HL153312/HL/NHLBI NIH HHS/United States Journal Article Research Support, Non-U.S. Gov't England 2023/02/03 Nat Cell Biol. 2023 Feb;25(2):337-350. doi: 10.1038/s41556-022-01072-x. Epub 2023 Feb 2.
+PY  - 2023
+SN  - 1465-7392 (Print) 1465-7392
+SP  - 337-350
+ST  - Biologically informed deep learning to query gene programs in single-cell atlases
+T2  - Nat Cell Biol
+TI  - Biologically informed deep learning to query gene programs in single-cell atlases
+VL  - 25
+ID  - 2820
+ER  - 
+
+TY  - JOUR
+AB  - Cerebral ischemia triggers a powerful inflammatory reaction involving both peripheral leukocytes and brain resident cells. Recent evidence indicates that their differentiation into a variety of functional phenotypes contributes to both tissue injury and repair. However, the temporal dynamics and diversity of post-stroke immune cell subsets remain poorly understood. To address these limitations, we performed a longitudinal single-cell transcriptomic study of both brain and mouse blood to obtain a composite picture of brain-infiltrating leukocytes, circulating leukocytes, microglia and endothelium diversity over the ischemic/reperfusion time. Brain cells and blood leukocytes isolated from mice 2 or 14 days after transient middle cerebral artery occlusion or sham surgery were purified by FACS sorting and processed for droplet-based single-cell transcriptomics. The analysis revealed a strong divergence of post-ischemic microglia, macrophages, and neutrophils over time, while such diversity was less evident in dendritic cells, B, T and NK cells. Conversely, brain endothelial cells and brain associated-macrophages showed altered transcriptomic signatures at 2 days post-stroke, but low divergence from sham at day 14. Pseudotime trajectory inference predicted the in-situ longitudinal progression of monocyte-derived macrophages from their blood precursors into day 2 and day 14 phenotypes, while microglia phenotypes at these two time points were not connected. In contrast to monocyte-derived macrophages, neutrophils were predicted to be continuously de-novo recruited from the blood. Brain single-cell transcriptomics from both female and male aged mice did not show major changes in respect to young mice, but aged and young brains differed in their immune cell composition. Furthermore, blood leukocyte analysis also revealed altered transcriptomes after stroke. However, brain-infiltrating leukocytes displayed higher transcriptomic divergence than their circulating counterparts, indicating that phenotypic diversification into cellular subsets occurs within the brain in the early and the recovery phase of ischemic stroke. In addition, this resource report contains a searchable database https://anratherlab.shinyapps.io/strokevis/ to allow user-friendly access to our data. The StrokeVis tool constitutes a comprehensive gene expression atlas that can be interrogated at the gene and cell type level to explore the transcriptional changes of endothelial and immune cell subsets from mouse brain and blood after stroke.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY 10021.
+AN  - 37066298
+AU  - Garcia-Bonilla, L.
+AU  - Shahanoor, Z.
+AU  - Sciortino, R.
+AU  - Nazarzoda, O.
+AU  - Racchumi, G.
+AU  - Iadecola, C.
+AU  - Anrather, J.
+C1  - Declaration of interests The authors declare no competing interests.
+C2  - PMC10103945
+DA  - Apr 3
+DO  - 10.1101/2023.03.31.535150
+DP  - Nlm
+ET  - 20230403
+LA  - eng
+N1  - 2692-8205 Garcia-Bonilla, Lidia Shahanoor, Ziasmin Sciortino, Rose Nazarzoda, Omina Racchumi, Gianfranco Iadecola, Costantino Anrather, Josef R01 NS034179/NS/NINDS NIH HHS/United States R01 NS081179/NS/NINDS NIH HHS/United States Journal Article Preprint United States 2023/04/18 bioRxiv [Preprint]. 2023 Apr 3:2023.03.31.535150. doi: 10.1101/2023.03.31.535150.
+PY  - 2023
+SN  - 2692-8205
+ST  - Brain and blood single-cell transcriptomics in acute and subacute phases after experimental stroke
+T2  - bioRxiv
+TI  - Brain and blood single-cell transcriptomics in acute and subacute phases after experimental stroke
+ID  - 2807
+ER  - 
+
+TY  - JOUR
+AB  - BACKGROUND & AIMS: Kupffer cells (KCs) can promote hepatic inflammation in metabolic dysfunction-associated steatotic liver disease (MASLD), but the underlying molecular mechanisms are not fully understood. C/EBPβ in macrophages can mediate metabolic and immune dysregulations. Therefore, we aimed to explore its role in KCs in MASLD pathogenesis. METHODS: A 12-week high-fat and high-cholesterol diet (HFHCD) model was used in wild-type or KC-specific Cebpb heterozygous knockout mice (n = 10 per group), followed by liver evaluation using histopathology, flow cytometry, and RNA-seq. RNA-seq of liver tissue (n = 3 per group) and C/EBPβ CUT&Tag-seq of sorted KCs were comprehensively analyzed to elucidate the transcriptional regulatory network. Flow cytometry and immunofluorescence were used to detect the expression or distribution of key proteins. RESULTS: HFHCD induced prominent immune cell infiltration and a concomitant increase in C/EBPβ in KCs. KC-specific Cebpb heterozygous knockout significantly reduced HFHCD-induced lobular inflammation (p <0.05) and inflammation-related gene expression (p <0.05) in the liver. Multi-omics analysis revealed increased C/EBPβ activity in KCs in MASLD, leading to a selective promotive effect on MASLD-induced genes. Further integrated analysis identified Vcam1 as a key direct downstream gene of C/EBPβ in KCs in MASLD, which involves C/EBPβ-mediated activation of the Vcam1 promoter. VCAM1 was predominantly expressed in KCs in the hepatic tissue of MASLD mice and patients. KC-expressed VCAM1 was significantly increased in MASLD compared with healthy controls (p <0.01), and it promoted immune cell infiltration into the liver. CONCLUSIONS: Increased C/EBPβ in KCs promotes pathogenic transcriptional activation, leading to increased VCAM1 expression and inflammatory cell infiltration in MASLD. Inhibition of C/EBPβ in KCs might be a potential therapeutic strategy against hepatic inflammation in MASLD. IMPACT AND IMPLICATIONS: Metabolic dysfunction-associated steatotic liver disease (MASLD) is the most common chronic liver disease worldwide, but its pathogenesis remains elusive. In this study, we investigated the critical role of CCAAT/enhancer binding protein β (C/EBPβ) in Kupffer cells and its implications in MASLD pathogenesis. We found that an increased C/EBPβ level in Kupffer cells promotes hepatic inflammation in MASLD by upregulating VCAM1 expression. Our findings provide valuable insights into the molecular mechanisms driving MASLD and propose a potential novel therapeutic target to mitigate hepatic inflammation in MASLD.
+AD  - Department of Gastroenterology, Xin Hua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China. Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, China. State Key Laboratory of Reproductive Medicine, The Affiliated Taizhou People's Hospital of Nanjing Medical University, Taizhou School of Clinical Medicine, Nanjing Medical University, Nanjing, China. Department of Gerontology, Huadong Hospital, Fudan University, Shanghai, China. Shanghai Key Laboratory of Pediatric Gastroenterology and Nutrition, Shanghai, China.
+AN  - 40677688
+AU  - Lin, S. Z.
+AU  - Xie, Y.
+AU  - Cheng, Y. Q.
+AU  - Xue, R.
+AU  - Su, Y. S.
+AU  - Liu, M.
+AU  - Chen, Y. W.
+AU  - Fan, J. G.
+C1  - The authors have no conflicts to report. Please refer to the accompanying ICMJE disclosure forms for further details.
+C2  - PMC12270669
+DA  - Aug
+DO  - 10.1016/j.jhepr.2025.101418
+DP  - Nlm
+ET  - 20250415
+IS  - 8
+KW  - C/ebpβ
+Kupffer cell
+Mash
+Masld
+Vcam1
+LA  - eng
+N1  - 2589-5559 Lin, Shuang-Zhe Xie, Yang Cheng, Yu-Qing Xue, Rui Su, Yin-Shi Liu, Mingxi Chen, Yuan-Wen Fan, Jian-Gao Journal Article Netherlands 2025/07/18 JHEP Rep. 2025 Apr 15;7(8):101418. doi: 10.1016/j.jhepr.2025.101418. eCollection 2025 Aug.
+PY  - 2025
+SN  - 2589-5559
+SP  - 101418
+ST  - C/EBPβ-VCAM1 axis in Kupffer cells promotes hepatic inflammation in MASLD
+T2  - JHEP Rep
+TI  - C/EBPβ-VCAM1 axis in Kupffer cells promotes hepatic inflammation in MASLD
+VL  - 7
+ID  - 2818
+ER  - 
+
+TY  - JOUR
+AB  - BACKGROUND & AIMS: Kupffer cells (KCs) can promote hepatic inflammation in metabolic dysfunction-associated steatotic liver disease (MASLD), but the underlying molecular mechanisms are not fully understood. C/EBPβ in macrophages can mediate metabolic and immune dysregulations. Therefore, we aimed to explore its role in KCs in MASLD pathogenesis. METHODS: A 12-week high-fat and high-cholesterol diet (HFHCD) model was used in wild-type or KC-specific Cebpb heterozygous knockout mice (n = 10 per group), followed by liver evaluation using histopathology, flow cytometry, and RNA-seq. RNA-seq of liver tissue (n = 3 per group) and C/EBPβ CUT&Tag-seq of sorted KCs were comprehensively analyzed to elucidate the transcriptional regulatory network. Flow cytometry and immunofluorescence were used to detect the expression or distribution of key proteins. RESULTS: HFHCD induced prominent immune cell infiltration and a concomitant increase in C/EBPβ in KCs. KC-specific Cebpb heterozygous knockout significantly reduced HFHCD-induced lobular inflammation (p <0.05) and inflammation-related gene expression (p <0.05) in the liver. Multi-omics analysis revealed increased C/EBPβ activity in KCs in MASLD, leading to a selective promotive effect on MASLD-induced genes. Further integrated analysis identified Vcam1 as a key direct downstream gene of C/EBPβ in KCs in MASLD, which involves C/EBPβ-mediated activation of the Vcam1 promoter. VCAM1 was predominantly expressed in KCs in the hepatic tissue of MASLD mice and patients. KC-expressed VCAM1 was significantly increased in MASLD compared with healthy controls (p <0.01), and it promoted immune cell infiltration into the liver. CONCLUSIONS: Increased C/EBPβ in KCs promotes pathogenic transcriptional activation, leading to increased VCAM1 expression and inflammatory cell infiltration in MASLD. Inhibition of C/EBPβ in KCs might be a potential therapeutic strategy against hepatic inflammation in MASLD. IMPACT AND IMPLICATIONS: Metabolic dysfunction-associated steatotic liver disease (MASLD) is the most common chronic liver disease worldwide, but its pathogenesis remains elusive. In this study, we investigated the critical role of CCAAT/enhancer binding protein β (C/EBPβ) in Kupffer cells and its implications in MASLD pathogenesis. We found that an increased C/EBPβ level in Kupffer cells promotes hepatic inflammation in MASLD by upregulating VCAM1 expression. Our findings provide valuable insights into the molecular mechanisms driving MASLD and propose a potential novel therapeutic target to mitigate hepatic inflammation in MASLD.
+AD  - Department of Gastroenterology, Xin Hua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.
+Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, China.
+State Key Laboratory of Reproductive Medicine, The Affiliated Taizhou People's Hospital of Nanjing Medical University, Taizhou School of Clinical Medicine, Nanjing Medical University, Nanjing, China.
+Department of Gerontology, Huadong Hospital, Fudan University, Shanghai, China.
+Shanghai Key Laboratory of Pediatric Gastroenterology and Nutrition, Shanghai, China.
+AN  - 40677688
+AU  - Lin, S. Z.
+AU  - Xie, Y.
+AU  - Cheng, Y. Q.
+AU  - Xue, R.
+AU  - Su, Y. S.
+AU  - Liu, M.
+AU  - Chen, Y. W.
+AU  - Fan, J. G.
+C1  - The authors have no conflicts to report. Please refer to the accompanying ICMJE disclosure forms for further details.
+C2  - PMC12270669
+DA  - Aug
+DO  - 10.1016/j.jhepr.2025.101418
+DP  - NLM
+ET  - 20250415
+IS  - 8
+KW  - C/ebpβ
+Kupffer cell
+Mash
+Masld
+Vcam1
+LA  - eng
+N1  - 2589-5559
+Lin, Shuang-Zhe
+Xie, Yang
+Cheng, Yu-Qing
+Xue, Rui
+Su, Yin-Shi
+Liu, Mingxi
+Chen, Yuan-Wen
+Fan, Jian-Gao
+Journal Article
+Netherlands
+2025/07/18
+JHEP Rep. 2025 Apr 15;7(8):101418. doi: 10.1016/j.jhepr.2025.101418. eCollection 2025 Aug.
+PY  - 2025
+SN  - 2589-5559
+SP  - 101418
+ST  - C/EBPβ-VCAM1 axis in Kupffer cells promotes hepatic inflammation in MASLD
+T2  - JHEP Rep
+TI  - C/EBPβ-VCAM1 axis in Kupffer cells promotes hepatic inflammation in MASLD
+VL  - 7
+ID  - 2844
+ER  - 
+
+TY  - JOUR
+AB  - After central nervous system (CNS) demyelination-such as occurs during multiple sclerosis-there is often spontaneous regeneration of myelin sheaths, mainly by oligodendrocytes but also by Schwann cells. The origins of the remyelinating cells have not previously been established. We have used Cre-lox fate mapping in transgenic mice to show that PDGFRA/NG2-expressing glia, a distributed population of stem/progenitor cells in the adult CNS, produce the remyelinating oligodendrocytes and almost all of the Schwann cells in chemically induced demyelinated lesions. In contrast, the great majority of reactive astrocytes in the vicinity of the lesions are derived from preexisting FGFR3-expressing cells, likely to be astrocytes. These data resolve a long-running debate about the origins of the main players in CNS remyelination and reveal a surprising capacity of CNS precursors to generate Schwann cells, which normally develop from the embryonic neural crest and are restricted to the peripheral nervous system.
+AD  - MRC Cambridge Centre for Stem Cell Biology and Regenerative Medicine, Department of Veterinary Medicine, University of Cambridge, Cambridge, UK.
+AN  - 20569695
+AU  - Zawadzka, M.
+AU  - Rivers, L. E.
+AU  - Fancy, S. P.
+AU  - Zhao, C.
+AU  - Tripathi, R.
+AU  - Jamen, F.
+AU  - Young, K.
+AU  - Goncharevich, A.
+AU  - Pohl, H.
+AU  - Rizzi, M.
+AU  - Rowitch, D. H.
+AU  - Kessaris, N.
+AU  - Suter, U.
+AU  - Richardson, W. D.
+AU  - Franklin, R. J.
+C2  - PMC3856868
+C6  - EMS55869
+DA  - Jun 4
+DO  - 10.1016/j.stem.2010.04.002
+DP  - Nlm
+IS  - 6
+KW  - Adult Stem Cells/metabolism/pathology
+Animals
+Astrocytes/metabolism/pathology
+Basic Helix-Loop-Helix Proteins/biosynthesis/genetics
+Cells, Cultured
+Central Nervous System/drug effects/pathology/surgery
+Demyelinating Diseases/chemically
+induced/genetics/*metabolism/pathology/physiopathology
+Disease Models, Animal
+Female
+Integrases/genetics
+Lysophosphatidylcholines/administration & dosage
+Mice
+Mice, Transgenic
+Microscopy
+Multiple Sclerosis/genetics/*metabolism/pathology/physiopathology
+*Nerve Regeneration
+Nerve Tissue Proteins/biosynthesis/genetics
+Oligodendrocyte Transcription Factor 2
+Oligodendroglia/*metabolism/pathology
+Receptor, Fibroblast Growth Factor, Type 3/biosynthesis/genetics
+Receptor, Platelet-Derived Growth Factor alpha/biosynthesis/genetics
+Schwann Cells/*metabolism/pathology
+LA  - eng
+N1  - 1875-9777 Zawadzka, Malgorzata Rivers, Leanne E Fancy, Stephen P J Zhao, Chao Tripathi, Richa Jamen, Françoise Young, Kaylene Goncharevich, Alexander Pohl, Hartmut Rizzi, Matteo Rowitch, David H Kessaris, Nicoletta Suter, Ueli Richardson, William D Franklin, Robin J M G0800575/MRC_/Medical Research Council/United Kingdom G0501173/MRC_/Medical Research Council/United Kingdom G9708005/MRC_/Medical Research Council/United Kingdom 080513/WT_/Wellcome Trust/United Kingdom BB_/Biotechnology and Biological Sciences Research Council/United Kingdom Journal Article Research Support, Non-U.S. Gov't United States 2010/06/24 Cell Stem Cell. 2010 Jun 4;6(6):578-90. doi: 10.1016/j.stem.2010.04.002.
+PY  - 2010
+SN  - 1934-5909 (Print) 1875-9777
+SP  - 578-90
+ST  - CNS-resident glial progenitor/stem cells produce Schwann cells as well as oligodendrocytes during repair of CNS demyelination
+T2  - Cell Stem Cell
+TI  - CNS-resident glial progenitor/stem cells produce Schwann cells as well as oligodendrocytes during repair of CNS demyelination
+VL  - 6
+ID  - 2839
+ER  - 
+
+TY  - JOUR
+AB  - The common approach to the multiplicity problem calls for controlling the familywise error rate (FWER). This approach, though, has faults, and we point out a few. A different approach to problems of multiple significance testing is presented. It calls for controlling the expected proportion of falsely rejected hypotheses - the false discovery rate. This error rate is equivalent to the FWER when all hypotheses are true but is smaller otherwise. Therefore, in problems where the control of the false discovery rate rather than that of the FWER is desired, there is potential for a gain in power. A simple sequential Bonferroni-type procedure is proved to control the false discovery rate for independent test statistics, and a simulation study shows that the gain in power is substantial. The use of the new procedure and the appropriateness of the criterion are illustrated with examples.
+AN  - WOS:A1995QE45300017
+AU  - Benjamini, Y.
+AU  - Hochberg, Y.
+DO  - 10.1111/j.2517-6161.1995.tb02031.x
+IS  - 1
+PY  - 1995
+SN  - 1369-7412 1467-9868
+SP  - 289-300
+ST  - CONTROLLING THE FALSE DISCOVERY RATE - A PRACTICAL AND POWERFUL APPROACH TO MULTIPLE TESTING
+T2  - JOURNAL OF THE ROYAL STATISTICAL SOCIETY SERIES B-STATISTICAL METHODOLOGY
+TI  - CONTROLLING THE FALSE DISCOVERY RATE - A PRACTICAL AND POWERFUL APPROACH TO MULTIPLE TESTING
+VL  - 57
+ID  - 2796
+ER  - 
+
+TY  - JOUR
+AB  - Recent research in deep-learning-based foundation models promises to learn representations of single-cell data that enable prediction of the effects of genetic perturbations. Here we compared five foundation models and two other deep learning models against deliberately simple baselines for predicting transcriptome changes after single or double perturbations. None outperformed the baselines, which highlights the importance of critical benchmarking in directing and evaluating method development.
+AD  - BioQuant, University of Heidelberg, Heidelberg, Germany. constantin.ahlmann@embl.de. Genome Biology Unit, European Molecular Biology Laboratory (EMBL), Heidelberg, Germany. constantin.ahlmann@embl.de. UCL Cancer Institute, London, UK. constantin.ahlmann@embl.de. Genome Biology Unit, European Molecular Biology Laboratory (EMBL), Heidelberg, Germany. BioQuant, University of Heidelberg, Heidelberg, Germany.
+AN  - 40759747
+AU  - Ahlmann-Eltze, C.
+AU  - Huber, W.
+AU  - Anders, S.
+C1  - Competing interests: The authors declare no competing interests.
+C2  - PMC12328236
+DA  - Aug
+DO  - 10.1038/s41592-025-02772-6
+DP  - Nlm
+ET  - 20250804
+IS  - 8
+KW  - *Deep Learning
+Humans
+*Transcriptome
+Single-Cell Analysis/methods
+*Gene Expression Profiling/methods
+*Computational Biology/methods
+Algorithms
+LA  - eng
+N1  - 1548-7105 Ahlmann-Eltze, Constantin Orcid: 0000-0002-3762-068x Huber, Wolfgang Orcid: 0000-0002-0474-2218 Anders, Simon Orcid: 0000-0003-4868-1805 810296/EC | EU Framework Programme for Research and Innovation H2020 | H2020 Priority Excellent Science | H2020 European Research Council (H2020 Excellent Science - European Research Council)/ 00.022.2019/Klaus Tschira Stiftung (Klaus Tschira Foundation)/ Journal Article United States 2025/08/05 Nat Methods. 2025 Aug;22(8):1657-1661. doi: 10.1038/s41592-025-02772-6. Epub 2025 Aug 4.
+PY  - 2025
+SN  - 1548-7091 (Print) 1548-7091
+SP  - 1657-1661
+ST  - Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines
+T2  - Nat Methods
+TI  - Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines
+VL  - 22
+ID  - 2791
+ER  - 
+
+TY  - JOUR
+AB  - Degeneracy, the ability of elements that are structurally different to perform the same function or yield the same output, is a well known characteristic of the genetic code and immune systems. Here, we point out that degeneracy is a ubiquitous biological property and argue that it is a feature of complexity at genetic, cellular, system, and population levels. Furthermore, it is both necessary for, and an inevitable outcome of, natural selection.
+AD  - The Neurosciences Institute, La Jolla, CA 92121, USA. edelman@nsi.edu
+AN  - 11698650
+AU  - Edelman, G. M.
+AU  - Gally, J. A.
+C2  - PMC61115
+DA  - Nov 20
+DO  - 10.1073/pnas.231499798
+DP  - Nlm
+ET  - 20011106
+IS  - 24
+KW  - Animals
+*Biological Evolution
+Cells
+*Evolution, Molecular
+Humans
+LA  - eng
+N1  - 1091-6490 Edelman, G M Gally, J A Journal Article Research Support, Non-U.S. Gov't Review United States 2001/11/08 Proc Natl Acad Sci U S A. 2001 Nov 20;98(24):13763-8. doi: 10.1073/pnas.231499798. Epub 2001 Nov 6.
+PY  - 2001
+SN  - 0027-8424 (Print) 0027-8424
+SP  - 13763-8
+ST  - Degeneracy and complexity in biological systems
+T2  - Proc Natl Acad Sci U S A
+TI  - Degeneracy and complexity in biological systems
+VL  - 98
+ID  - 2804
+ER  - 
+
+TY  - JOUR
+AB  - A full accounting of biological robustness remains elusive; both in terms of the mechanisms by which robustness is achieved and the forces that have caused robustness to grow over evolutionary time. Although its importance to topics such as ecosystem services and resilience is well recognized, the broader relationship between robustness and evolution is only starting to be fully appreciated. A renewed interest in this relationship has been prompted by evidence that mutational robustness can play a positive role in the discovery of adaptive innovations (evolvability) and evidence of an intimate relationship between robustness and complexity in biology.This paper offers a new perspective on the mechanics of evolution and the origins of complexity, robustness, and evolvability. Here we explore the hypothesis that degeneracy, a partial overlap in the functioning of multi-functional components, plays a central role in the evolution and robustness of complex forms. In support of this hypothesis, we present evidence that degeneracy is a fundamental source of robustness, it is intimately tied to multi-scaled complexity, and it establishes conditions that are necessary for system evolvability.
+AD  - School of Computer Science, University of Birmingham, Edgbaston, UK. jwhitacre79@yahoo.com
+AN  - 20167097
+AU  - Whitacre, J. M.
+C2  - PMC2830971
+DA  - Feb 18
+DO  - 10.1186/1742-4682-7-6
+DP  - Nlm
+ET  - 20100218
+KW  - Adaptation, Biological/*physiology
+Animals
+*Computational Biology/methods
+*Evolution, Molecular
+Humans
+Selection, Genetic/physiology
+Time Factors
+LA  - eng
+N1  - 1742-4682 Whitacre, James M Journal Article Research Support, Non-U.S. Gov't England 2010/02/20 Theor Biol Med Model. 2010 Feb 18;7:6. doi: 10.1186/1742-4682-7-6.
+PY  - 2010
+SN  - 1742-4682
+SP  - 6
+ST  - Degeneracy: a link between evolvability, robustness and complexity in biological systems
+T2  - Theor Biol Med Model
+TI  - Degeneracy: a link between evolvability, robustness and complexity in biological systems
+VL  - 7
+ID  - 2838
+ER  - 
+
+TY  - JOUR
+AB  - Cell identity is governed by the complex regulation of gene expression, represented as gene-regulatory networks1. Here we use gene-regulatory networks inferred from single-cell multi-omics data to perform in silico transcription factor perturbations, simulating the consequent changes in cell identity using only unperturbed wild-type data. We apply this machine-learning-based approach, CellOracle, to well-established paradigms-mouse and human haematopoiesis, and zebrafish embryogenesis-and we cor
+AU  - Kamimoto, Kenji
+AU  - Stringa, Blerta
+AU  - Hoffmann Christy, M.
+AU  - Jindal, Kunal
+AU  - Solnica-Krezel, Lilianna
+AU  - Morris Samantha, A.
+DO  - 10.1038/s41586-022-05688-9
+IS  - 7949
+N1  - PMID: 36755098 Sources: PubMed | WoS
+PY  - 2023
+SP  - 742-751
+ST  - Dissecting cell identity via network inference and in silico gene perturbation
+T2  - Nature
+TI  - Dissecting cell identity via network inference and in silico gene perturbation
+UR  - https://doi.org/10.1038/s41586-022-05688-9
+VL  - 614
+ID  - 2816
+ER  - 
+
+TY  - JOUR
+AB  - In many ways, graphs are the main modality of data we receive from nature. This is due to the fact that most of the patterns we see, both in natural and artificial systems, are elegantly representable using the language of graph structures. Prominent examples include molecules (represented as graphs of atoms and bonds), social networks and transportation networks. This potential has already been seen by key scientific and industrial groups, with already-impacted application areas including traffic forecasting, drug discovery, social network analysis and recommender systems. Further, some of the most successful domains of application for machine learning in previous years-images, text and speech processing-can be seen as special cases of graph representation learning, and consequently there has been significant exchange of information between these areas. The main aim of this short survey is to enable the reader to assimilate the key concepts in the area, and position graph representation learning in a proper context with related fields.
+AD  - DeepMind, 6 Pancras Square, London, N1C 4AG, Greater London, UK; Department of Computer Science and Technology, University of Cambridge, 15 JJ Thomson Avenue, Cambridge, CB3 0FD, Cambridgeshire, UK. Electronic address: petarv@deepmind.com.
+AN  - 36764042
+AU  - Veličković, P.
+C1  - Declaration of competing interest No conflicts to declare.
+DA  - Apr
+DO  - 10.1016/j.sbi.2023.102538
+DP  - Nlm
+ET  - 20230209
+KW  - *Neural Networks, Computer
+*Machine Learning
+Drug Discovery
+GNNs
+Graph neural networks
+Graph representation learning
+Traffic forecasting
+Transformers
+LA  - eng
+N1  - 1879-033x Veličković, Petar Journal Article Review England 2023/02/11 Curr Opin Struct Biol. 2023 Apr;79:102538. doi: 10.1016/j.sbi.2023.102538. Epub 2023 Feb 9.
+PY  - 2023
+SN  - 0959-440x
+SP  - 102538
+ST  - Everything is connected: Graph neural networks
+T2  - Curr Opin Struct Biol
+TI  - Everything is connected: Graph neural networks
+VL  - 79
+ID  - 2835
+ER  - 
+
+TY  - JOUR
+AB  - Cells require coordinated control over gene expression when responding to environmental stimuli. Here we apply scATAC-seq and single-cell RNA sequencing (scRNA-seq) in resting and stimulated human blood cells. Collectively, we generate ~91,000 single-cell profiles, allowing us to probe the cis-regulatory landscape of the immunological response across cell types, stimuli, and time. Advancing tools to integrate multi-omics data, we develop functional inference of gene regulation (FigR), a framework to computationally pair scA-TAC-seq with scRNA-seq cells, connect distal cis-regulatory elements to genes, and infer gene-regulatory networks (GRNs) to identify candidate transcription factor (TF) regulators. Utilizing these paired multi-omics data, we define domains of regulatory chromatin (DORCs) of immune stimulation and find that cells alter chromatin accessibility and gene expression at timescales of minutes. Construction of the stimulation GRN elucidates TF activity at disease-associated DORCs. Overall, FigR enables elucidation of regulatory interactions across single-cell data, providing new opportunities to understand the function of cells within tissues.
+AD  - Department of Stem Cell and Regenerative Biology, Harvard University, Cambridge, MA 02138, USA. Gene Regulation Observatory, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA. Digital Biology Group, Bio-Rad, Pleasanton, CA 94588, USA. Department of Pathology, Stanford University School of Medicine, Stanford, CA 94305, USA. Lead contact.
+AN  - 36204155
+AU  - Kartha, V. K.
+AU  - Duarte, F. M.
+AU  - Hu, Y.
+AU  - Ma, S.
+AU  - Chew, J. G.
+AU  - Lareau, C. A.
+AU  - Earl, A.
+AU  - Burkett, Z. D.
+AU  - Kohlway, A. S.
+AU  - Lebofsky, R.
+AU  - Buenrostro, J. D.
+C1  - DECLARATION OF INTERESTS J.D.B. holds patents related to ATAC-seq and scATAC-seq and serves on the scientific advisory boards of CAMP4 Therapeutics, seqWell, and CelSee. J.G.C., Z.D.B., A.S.K., and R.L. are employees of Bio-Rad.
+C2  - PMC9534481
+C6  - NIHMS1836574
+DA  - Sep 14
+DO  - 10.1016/j.xgen.2022.100166
+DP  - Nlm
+ET  - 20220804
+IS  - 9
+LA  - eng
+N1  - 2666-979x Kartha, Vinay K Duarte, Fabiana M Hu, Yan Ma, Sai Chew, Jennifer G Lareau, Caleb A Earl, Andrew Burkett, Zach D Kohlway, Andrew S Lebofsky, Ronald Buenrostro, Jason D DP2 HL151353/HL/NHLBI NIH HHS/United States Journal Article United States 2022/10/08 Cell Genom. 2022 Sep 14;2(9):100166. doi: 10.1016/j.xgen.2022.100166. Epub 2022 Aug 4.
+PY  - 2022
+SN  - 2666-979x
+ST  - Functional inference of gene regulation using single-cell multi-omics
+T2  - Cell Genom
+TI  - Functional inference of gene regulation using single-cell multi-omics
+VL  - 2
+ID  - 2817
+ER  - 
+
+TY  - JOUR
+AB  - OBJECTIVE: The objective of this study was to provide insight into the molecular mechanisms of acute ischemic cerebrovascular syndrome (AICS) through gene expression profiling and pathway analysis. METHODS: Peripheral whole blood samples were collected from 39 MRI-diagnosed patients with AICS and 25 nonstroke control subjects ≥ 18 years of age. Total RNA was extracted from whole blood stabilized in Paxgene RNA tubes, amplified, and hybridized to Illumina HumanRef-8v2 bead chips. Gene expression was compared in a univariate manner between stroke patients and control subjects using t test in GeneSpring. The significant genes were tested in a logistic regression model controlling for age, hypertension, and dyslipidemia. Inflation of type 1 error was corrected by Bonferroni and Ingenuity Systems Pathway analysis was performed. Validation was performed by QRT-PCR using Taqman gene expression assays. RESULTS: A 9-gene profile was identified in the whole blood of ischemic stroke patients using gene expression profiling. Five of these 9 genes were identified in a previously published expression profiling study of stroke and are therefore likely biomarkers of stroke. Pathway analysis revealed toll-like receptor signaling as a highly significant canonical pathway present in the peripheral whole blood of patients with AICS. CONCLUSIONS: Our study highlights the relevance of the innate immune system through toll-like receptor signaling as a mediator of response to ischemic stroke and supports the claim that gene expression profiling can be used to identify biomarkers of ischemic stroke. Further studies are needed to validate and refine these biomarkers for their diagnostic potential.
+AD  - National Institute of Nursing Research, Tissue Injury Unit Building, Bethesda, MD 20812, USA. barrt@mail.nih.gov
+AN  - 20837969
+AU  - Barr, T. L.
+AU  - Conley, Y.
+AU  - Ding, J.
+AU  - Dillman, A.
+AU  - Warach, S.
+AU  - Singleton, A.
+AU  - Matarin, M.
+C2  - PMC2942033
+DA  - Sep 14
+DO  - 10.1212/WNL.0b013e3181f2b37f
+DP  - Nlm
+IS  - 11
+KW  - Aged
+Biomarkers
+Brain Ischemia/*genetics/*pathology
+Case-Control Studies
+Cohort Studies
+DNA Probes
+Female
+Gene Expression Profiling
+Genetic Markers
+Humans
+Logistic Models
+Male
+Middle Aged
+Orosomucoid/genetics/physiology
+Prospective Studies
+Protein Array Analysis
+RNA/*genetics/isolation & purification
+Receptors, CCR7/genetics/physiology
+Reference Standards
+Retrospective Studies
+Reverse Transcriptase Polymerase Chain Reaction
+Risk Factors
+Sample Size
+Signal Transduction/genetics
+Stroke/*genetics/*pathology
+ras GTPase-Activating Proteins/genetics/physiology
+LA  - eng
+N1  - 1526-632x Barr, T L Conley, Y Ding, J Dillman, A Warach, S Singleton, A Matarin, M Z01 AG000957-05/AG/NIA NIH HHS/United States Intramural NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, N.I.H., Intramural United States 2010/09/15 Neurology. 2010 Sep 14;75(11):1009-14. doi: 10.1212/WNL.0b013e3181f2b37f.
+PY  - 2010
+SN  - 0028-3878 (Print) 0028-3878
+SP  - 1009-14
+ST  - Genomic biomarkers and cellular pathways of ischemic stroke by RNA gene expression profiling
+T2  - Neurology
+TI  - Genomic biomarkers and cellular pathways of ischemic stroke by RNA gene expression profiling
+VL  - 75
+ID  - 2795
+ER  - 
+
+TY  - JOUR
+AB  - OBJECTIVE: The objective of this study was to provide insight into the molecular mechanisms of acute ischemic cerebrovascular syndrome (AICS) through gene expression profiling and pathway analysis. METHODS: Peripheral whole blood samples were collected from 39 MRI-diagnosed patients with AICS and 25 nonstroke control subjects ≥ 18 years of age. Total RNA was extracted from whole blood stabilized in Paxgene RNA tubes, amplified, and hybridized to Illumina HumanRef-8v2 bead chips. Gene expression was compared in a univariate manner between stroke patients and control subjects using t test in GeneSpring. The significant genes were tested in a logistic regression model controlling for age, hypertension, and dyslipidemia. Inflation of type 1 error was corrected by Bonferroni and Ingenuity Systems Pathway analysis was performed. Validation was performed by QRT-PCR using Taqman gene expression assays. RESULTS: A 9-gene profile was identified in the whole blood of ischemic stroke patients using gene expression profiling. Five of these 9 genes were identified in a previously published expression profiling study of stroke and are therefore likely biomarkers of stroke. Pathway analysis revealed toll-like receptor signaling as a highly significant canonical pathway present in the peripheral whole blood of patients with AICS. CONCLUSIONS: Our study highlights the relevance of the innate immune system through toll-like receptor signaling as a mediator of response to ischemic stroke and supports the claim that gene expression profiling can be used to identify biomarkers of ischemic stroke. Further studies are needed to validate and refine these biomarkers for their diagnostic potential.
+AD  - National Institute of Nursing Research, Tissue Injury Unit Building, Bethesda, MD 20812, USA. barrt@mail.nih.gov
+AN  - 20837969
+AU  - Barr, T. L.
+AU  - Conley, Y.
+AU  - Ding, J.
+AU  - Dillman, A.
+AU  - Warach, S.
+AU  - Singleton, A.
+AU  - Matarin, M.
+C2  - PMC2942033
+DA  - Sep 14
+DO  - 10.1212/WNL.0b013e3181f2b37f
+DP  - NLM
+IS  - 11
+KW  - Aged
+Biomarkers
+Brain Ischemia/*genetics/*pathology
+Case-Control Studies
+Cohort Studies
+DNA Probes
+Female
+Gene Expression Profiling
+Genetic Markers
+Humans
+Logistic Models
+Male
+Middle Aged
+Orosomucoid/genetics/physiology
+Prospective Studies
+Protein Array Analysis
+RNA/*genetics/isolation & purification
+Receptors, CCR7/genetics/physiology
+Reference Standards
+Retrospective Studies
+Reverse Transcriptase Polymerase Chain Reaction
+Risk Factors
+Sample Size
+Signal Transduction/genetics
+Stroke/*genetics/*pathology
+ras GTPase-Activating Proteins/genetics/physiology
+LA  - eng
+N1  - 1526-632x
+Barr, T L
+Conley, Y
+Ding, J
+Dillman, A
+Warach, S
+Singleton, A
+Matarin, M
+Z01 AG000957-05/AG/NIA NIH HHS/United States
+Intramural NIH HHS/United States
+Journal Article
+Research Support, N.I.H., Extramural
+Research Support, N.I.H., Intramural
+United States
+2010/09/15
+Neurology. 2010 Sep 14;75(11):1009-14. doi: 10.1212/WNL.0b013e3181f2b37f.
+PY  - 2010
+SN  - 0028-3878 (Print)
+0028-3878
+SP  - 1009-14
+ST  - Genomic biomarkers and cellular pathways of ischemic stroke by RNA gene expression profiling
+T2  - Neurology
+TI  - Genomic biomarkers and cellular pathways of ischemic stroke by RNA gene expression profiling
+VL  - 75
+ID  - 2842
+ER  - 
+
+TY  - JOUR
+AB  - Understanding global communications among cells requires accurate representation of cell-cell signaling links and effective systems-level analyses of those links. We construct a database of interactions among ligands, receptors and their cofactors that accurately represent known heteromeric molecular complexes. We then develop CellChat, a tool that is able to quantitatively infer and analyze intercellular communication networks from single-cell RNA-sequencing (scRNA-seq) data. CellChat predicts major signaling inputs and outputs for cells and how those cells and signals coordinate for functions using network analysis and pattern recognition approaches. Through manifold learning and quantitative contrasts, CellChat classifies signaling pathways and delineates conserved and context-specific pathways across different datasets. Applying CellChat to mouse and human skin datasets shows its ability to extract complex signaling patterns. Our versatile and easy-to-use toolkit CellChat and a web-based Explorer ( http://www.cellchat.org/ ) will help discover novel intercellular communications and build cell-cell communication atlases in diverse tissues.
+AD  - Department of Mathematics, University of California, Irvine, Irvine, CA, USA. NSF-Simons Center for Multiscale Cell Fate Research, University of California, Irvine, Irvine, CA, USA. Department of Developmental and Cell Biology, University of California, Irvine, Irvine, CA, USA. Sue and Bill Gross Stem Cell Research Center, University of California, Irvine, Irvine, CA, USA. Department of Biological Chemistry, University of California, Irvine, Irvine, CA, USA. Research Cyberinfrastructure Center, University of California, Irvine, Irvine, CA, USA. Graduate Institute of Clinical Medicine, College of Medicine, National Taiwan University, Taipei, Taiwan. Division of Plastic Surgery, Department of Surgery, National Taiwan University, Taipei, Taiwan. Department of Dermatology, Yale University, New Haven, CT, USA. Department of Pathology, Yale University, New Haven, CT, USA. NSF-Simons Center for Multiscale Cell Fate Research, University of California, Irvine, Irvine, CA, USA. plikus@uci.edu. Department of Developmental and Cell Biology, University of California, Irvine, Irvine, CA, USA. plikus@uci.edu. Sue and Bill Gross Stem Cell Research Center, University of California, Irvine, Irvine, CA, USA. plikus@uci.edu. Department of Mathematics, University of California, Irvine, Irvine, CA, USA. qnie@uci.edu. NSF-Simons Center for Multiscale Cell Fate Research, University of California, Irvine, Irvine, CA, USA. qnie@uci.edu. Department of Developmental and Cell Biology, University of California, Irvine, Irvine, CA, USA. qnie@uci.edu.
+AN  - 33597522
+AU  - Jin, S.
+AU  - Guerrero-Juarez, C. F.
+AU  - Zhang, L.
+AU  - Chang, I.
+AU  - Ramos, R.
+AU  - Kuan, C. H.
+AU  - Myung, P.
+AU  - Plikus, M. V.
+AU  - Nie, Q.
+C1  - The authors declare no competing interests.
+C2  - PMC7889871
+DA  - Feb 17
+DO  - 10.1038/s41467-021-21246-9
+DP  - Nlm
+ET  - 20210217
+IS  - 1
+KW  - Algorithms
+Animals
+Cell Communication/*genetics
+Computational Biology/*methods
+Gene Expression Profiling/methods
+Humans
+Internet
+Mice
+Models, Theoretical
+Sequence Analysis, RNA/*methods
+Signal Transduction/*genetics
+Single-Cell Analysis/*methods
+Skin/cytology/embryology/metabolism
+Software
+LA  - eng
+N1  - 2041-1723 Jin, Suoqin Orcid: 0000-0002-5131-0215 Guerrero-Juarez, Christian F Orcid: 0000-0002-6245-6412 Zhang, Lihua Chang, Ivan Ramos, Raul Kuan, Chen-Hsiang Myung, Peggy Orcid: 0000-0002-2970-4170 Plikus, Maksim V Orcid: 0000-0002-8845-2559 Nie, Qing Orcid: 0000-0002-8804-3368 P30 AR075047/AR/NIAMS NIH HHS/United States R01 GM123731/GM/NIGMS NIH HHS/United States U01 AR073159/AR/NIAMS NIH HHS/United States HHMI/Howard Hughes Medical Institute/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, Non-P.H.S. England 2021/02/19 Nat Commun. 2021 Feb 17;12(1):1088. doi: 10.1038/s41467-021-21246-9.
+PY  - 2021
+SN  - 2041-1723
+SP  - 1088
+ST  - Inference and analysis of cell-cell communication using CellChat
+T2  - Nat Commun
+TI  - Inference and analysis of cell-cell communication using CellChat
+VL  - 12
+ID  - 2813
+ER  - 
+
+TY  - JOUR
+AB  - Understanding global communications among cells requires accurate representation of cell-cell signaling links and effective systems-level analyses of those links. We construct a database of interactions among ligands, receptors and their cofactors that accurately represent known heteromeric molecular complexes. We then develop CellChat, a tool that is able to quantitatively infer and analyze intercellular communication networks from single-cell RNA-sequencing (scRNA-seq) data. CellChat predicts major signaling inputs and outputs for cells and how those cells and signals coordinate for functions using network analysis and pattern recognition approaches. Through manifold learning and quantitative contrasts, CellChat classifies signaling pathways and delineates conserved and context-specific pathways across different datasets. Applying CellChat to mouse and human skin datasets shows its ability to extract complex signaling patterns. Our versatile and easy-to-use toolkit CellChat and a web-based Explorer ( http://www.cellchat.org/ ) will help discover novel intercellular communications and build cell-cell communication atlases in diverse tissues.
+AD  - Department of Mathematics, University of California, Irvine, Irvine, CA, USA. NSF-Simons Center for Multiscale Cell Fate Research, University of California, Irvine, Irvine, CA, USA. Department of Developmental and Cell Biology, University of California, Irvine, Irvine, CA, USA. Sue and Bill Gross Stem Cell Research Center, University of California, Irvine, Irvine, CA, USA. Department of Biological Chemistry, University of California, Irvine, Irvine, CA, USA. Research Cyberinfrastructure Center, University of California, Irvine, Irvine, CA, USA. Graduate Institute of Clinical Medicine, College of Medicine, National Taiwan University, Taipei, Taiwan. Division of Plastic Surgery, Department of Surgery, National Taiwan University, Taipei, Taiwan. Department of Dermatology, Yale University, New Haven, CT, USA. Department of Pathology, Yale University, New Haven, CT, USA. NSF-Simons Center for Multiscale Cell Fate Research, University of California, Irvine, Irvine, CA, USA. plikus@uci.edu. Department of Developmental and Cell Biology, University of California, Irvine, Irvine, CA, USA. plikus@uci.edu. Sue and Bill Gross Stem Cell Research Center, University of California, Irvine, Irvine, CA, USA. plikus@uci.edu. Department of Mathematics, University of California, Irvine, Irvine, CA, USA. qnie@uci.edu. NSF-Simons Center for Multiscale Cell Fate Research, University of California, Irvine, Irvine, CA, USA. qnie@uci.edu. Department of Developmental and Cell Biology, University of California, Irvine, Irvine, CA, USA. qnie@uci.edu.
+AN  - 33597522
+AU  - Jin, S.
+AU  - Guerrero-Juarez, C. F.
+AU  - Zhang, L.
+AU  - Chang, I.
+AU  - Ramos, R.
+AU  - Kuan, C. H.
+AU  - Myung, P.
+AU  - Plikus, M. V.
+AU  - Nie, Q.
+C1  - The authors declare no competing interests.
+C2  - PMC7889871
+DA  - Feb 17
+DO  - 10.1038/s41467-021-21246-9
+DP  - Nlm
+ET  - 20210217
+IS  - 1
+KW  - Algorithms
+Animals
+Cell Communication/*genetics
+Computational Biology/*methods
+Gene Expression Profiling/methods
+Humans
+Internet
+Mice
+Models, Theoretical
+Sequence Analysis, RNA/*methods
+Signal Transduction/*genetics
+Single-Cell Analysis/*methods
+Skin/cytology/embryology/metabolism
+Software
+LA  - eng
+N1  - 2041-1723 Jin, Suoqin Orcid: 0000-0002-5131-0215 Guerrero-Juarez, Christian F Orcid: 0000-0002-6245-6412 Zhang, Lihua Chang, Ivan Ramos, Raul Kuan, Chen-Hsiang Myung, Peggy Orcid: 0000-0002-2970-4170 Plikus, Maksim V Orcid: 0000-0002-8845-2559 Nie, Qing Orcid: 0000-0002-8804-3368 P30 AR075047/AR/NIAMS NIH HHS/United States R01 GM123731/GM/NIGMS NIH HHS/United States U01 AR073159/AR/NIAMS NIH HHS/United States HHMI/Howard Hughes Medical Institute/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, Non-P.H.S. England 2021/02/19 Nat Commun. 2021 Feb 17;12(1):1088. doi: 10.1038/s41467-021-21246-9.
+PY  - 2021
+SN  - 2041-1723
+SP  - 1088
+ST  - Inference and analysis of cell-cell communication using CellChat
+T2  - Nat Commun
+TI  - Inference and analysis of cell-cell communication using CellChat
+VL  - 12
+ID  - 2814
+ER  - 
+
+TY  - JOUR
+AB  - Inflammation plays an important role in the pathogenesis of ischemic stroke and other forms of ischemic brain injury. Experimentally and clinically, the brain responds to ischemic injury with an acute and prolonged inflammatory process, characterized by rapid activation of resident cells (mainly microglia), production of proinflammatory mediators, and infiltration of various types of inflammatory cells (including neutrophils, different subtypes of T cells, monocyte/macrophages, and other cells) into the ischemic brain tissue. These cellular events collaboratively contribute to ischemic brain injury. Despite intense investigation, there are still numerous controversies concerning the time course of the recruitment of inflammatory cells in the brain and their pathogenic roles in ischemic brain injury. In this review, we provide an overview of the time-dependent recruitment of different inflammatory cells following focal cerebral I/R. We discuss how these cells contribute to ischemic brain injury and highlight certain recent findings and currently unanswered questions about inflammatory cells in the pathophysiology of ischemic stroke.
+AD  - Department of Neurosurgery, Louisiana State University Health Sciences Center, 1501 Kings Highway, Shreveport, LA 71130, USA.
+AN  - 20130219
+AU  - Jin, R.
+AU  - Yang, G.
+AU  - Li, G.
+C2  - PMC2858674
+DA  - May
+DO  - 10.1189/jlb.1109766
+DP  - Nlm
+ET  - 20100203
+IS  - 5
+KW  - Animals
+Anti-Inflammatory Agents/pharmacology
+Brain Ischemia/drug therapy/*immunology/physiopathology
+Humans
+Inflammation/*immunology/physiopathology/prevention & control
+Reperfusion Injury/drug therapy/*immunology/physiopathology
+Stroke/drug therapy/*immunology/physiopathology
+LA  - eng
+N1  - 1938-3673 Jin, Rong Yang, Guojun Li, Guohong R01 HL087990/HL/NHLBI NIH HHS/United States HL087990/HL/NHLBI NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Review England 2010/02/05 J Leukoc Biol. 2010 May;87(5):779-89. doi: 10.1189/jlb.1109766. Epub 2010 Feb 3.
+PY  - 2010
+SN  - 0741-5400 (Print) 0741-5400
+SP  - 779-89
+ST  - Inflammatory mechanisms in ischemic stroke: role of inflammatory cells
+T2  - J Leukoc Biol
+TI  - Inflammatory mechanisms in ischemic stroke: role of inflammatory cells
+VL  - 87
+ID  - 2812
+ER  - 
+
+TY  - JOUR
+AB  - The library of integrated network-based cellular signatures (LINCS) L1000 data set currently comprises of over a million gene expression profiles of chemically perturbed human cell lines. Through unique several intrinsic and extrinsic benchmarking schemes, we demonstrate that processing the L1000 data with the characteristic direction (CD) method significantly improves signal to noise compared with the MODZ method currently used to compute L1000 signatures. The CD processed L1000 signatures are served through a state-of-the-art web-based search engine application called L1000CDS(2). The L1000CDS(2) search engine provides prioritization of thousands of small-molecule signatures, and their pairwise combinations, predicted to either mimic or reverse an input gene expression signature using two methods. The L1000CDS(2) search engine also predicts drug targets for all the small molecules profiled by the L1000 assay that we processed. Targets are predicted by computing the cosine similarity between the L1000 small-molecule signatures and a large collection of signatures extracted from the gene expression omnibus (GEO) for single-gene perturbations in mammalian cells. We applied L1000CDS(2) to prioritize small molecules that are predicted to reverse expression in 670 disease signatures also extracted from GEO, and prioritized small molecules that can mimic expression of 22 endogenous ligand signatures profiled by the L1000 assay. As a case study, to further demonstrate the utility of L1000CDS(2), we collected expression signatures from human cells infected with Ebola virus at 30, 60 and 120 min. Querying these signatures with L1000CDS(2) we identified kenpaullone, a GSK3B/CDK2 inhibitor that we show, in subsequent experiments, has a dose-dependent efficacy in inhibiting Ebola infection in vitro without causing cellular toxicity in human cell lines. In summary, the L1000CDS(2) tool can be applied in many biological and biomedical settings, while improving the extraction of knowledge from the LINCS L1000 resource.
+AD  - Department of Pharmacology and Systems Therapeutics, Icahn School of Medicine at Mount Sinai, New York, NY, USA. Department of Genetics and Genomics Science, Icahn School of Medicine at Mount Sinai, New York, NY, USA.
+AN  - 28413689
+AU  - Duan, Q.
+AU  - Reid, S. P.
+AU  - Clark, N. R.
+AU  - Wang, Z.
+AU  - Fernandez, N. F.
+AU  - Rouillard, A. D.
+AU  - Readhead, B.
+AU  - Tritsch, S. R.
+AU  - Hodos, R.
+AU  - Hafner, M.
+AU  - Niepel, M.
+AU  - Sorger, P. K.
+AU  - Dudley, J. T.
+AU  - Bavari, S.
+AU  - Panchal, R. G.
+AU  - Ma'ayan, A.
+C1  - COMPETING INTERESTS The authors declare no conflict of interest.
+C2  - PMC5389891
+C6  - NIHMS852967
+DO  - 10.1038/npjsba.2016.15
+DP  - Nlm
+ET  - 20160804
+LA  - eng
+N1  - 2056-7189 Duan, Qiaonan Reid, St Patrick Clark, Neil R Wang, Zichen Fernandez, Nicolas F Rouillard, Andrew D Readhead, Ben Tritsch, Sarah R Hodos, Rachel Hafner, Marc Niepel, Mario Sorger, Peter K Dudley, Joel T Bavari, Sina Panchal, Rekha G Ma'ayan, Avi R01 GM098316/GM/NIGMS NIH HHS/United States T32 HL007824/HL/NHLBI NIH HHS/United States U54 CA189201/CA/NCI NIH HHS/United States U54 HL127624/HL/NHLBI NIH HHS/United States Journal Article England 2016/01/01 NPJ Syst Biol Appl. 2016;2:16015-. doi: 10.1038/npjsba.2016.15. Epub 2016 Aug 4.
+PY  - 2016
+SN  - 2056-7189 (Print) 2056-7189
+SP  - 16015-
+ST  - L1000CDS(2): LINCS L1000 characteristic direction signatures search engine
+T2  - NPJ Syst Biol Appl
+TI  - L1000CDS(2): LINCS L1000 characteristic direction signatures search engine
+VL  - 2
+ID  - 2802
+ER  - 
+
+TY  - JOUR
+AB  - The library of integrated network-based cellular signatures (LINCS) L1000 data set currently comprises of over a million gene expression profiles of chemically perturbed human cell lines. Through unique several intrinsic and extrinsic benchmarking schemes, we demonstrate that processing the L1000 data with the characteristic direction (CD) method significantly improves signal to noise compared with the MODZ method currently used to compute L1000 signatures. The CD processed L1000 signatures are served through a state-of-the-art web-based search engine application called L1000CDS(2). The L1000CDS(2) search engine provides prioritization of thousands of small-molecule signatures, and their pairwise combinations, predicted to either mimic or reverse an input gene expression signature using two methods. The L1000CDS(2) search engine also predicts drug targets for all the small molecules profiled by the L1000 assay that we processed. Targets are predicted by computing the cosine similarity between the L1000 small-molecule signatures and a large collection of signatures extracted from the gene expression omnibus (GEO) for single-gene perturbations in mammalian cells. We applied L1000CDS(2) to prioritize small molecules that are predicted to reverse expression in 670 disease signatures also extracted from GEO, and prioritized small molecules that can mimic expression of 22 endogenous ligand signatures profiled by the L1000 assay. As a case study, to further demonstrate the utility of L1000CDS(2), we collected expression signatures from human cells infected with Ebola virus at 30, 60 and 120 min. Querying these signatures with L1000CDS(2) we identified kenpaullone, a GSK3B/CDK2 inhibitor that we show, in subsequent experiments, has a dose-dependent efficacy in inhibiting Ebola infection in vitro without causing cellular toxicity in human cell lines. In summary, the L1000CDS(2) tool can be applied in many biological and biomedical settings, while improving the extraction of knowledge from the LINCS L1000 resource.
+AD  - Department of Pharmacology and Systems Therapeutics, Icahn School of Medicine at Mount Sinai, New York, NY, USA. Department of Genetics and Genomics Science, Icahn School of Medicine at Mount Sinai, New York, NY, USA.
+AN  - 28413689
+AU  - Duan, Q.
+AU  - Reid, S. P.
+AU  - Clark, N. R.
+AU  - Wang, Z.
+AU  - Fernandez, N. F.
+AU  - Rouillard, A. D.
+AU  - Readhead, B.
+AU  - Tritsch, S. R.
+AU  - Hodos, R.
+AU  - Hafner, M.
+AU  - Niepel, M.
+AU  - Sorger, P. K.
+AU  - Dudley, J. T.
+AU  - Bavari, S.
+AU  - Panchal, R. G.
+AU  - Ma'ayan, A.
+C1  - COMPETING INTERESTS The authors declare no conflict of interest.
+C2  - PMC5389891
+C6  - NIHMS852967
+DO  - 10.1038/npjsba.2016.15
+DP  - Nlm
+ET  - 20160804
+LA  - eng
+N1  - 2056-7189 Duan, Qiaonan Reid, St Patrick Clark, Neil R Wang, Zichen Fernandez, Nicolas F Rouillard, Andrew D Readhead, Ben Tritsch, Sarah R Hodos, Rachel Hafner, Marc Niepel, Mario Sorger, Peter K Dudley, Joel T Bavari, Sina Panchal, Rekha G Ma'ayan, Avi R01 GM098316/GM/NIGMS NIH HHS/United States T32 HL007824/HL/NHLBI NIH HHS/United States U54 CA189201/CA/NCI NIH HHS/United States U54 HL127624/HL/NHLBI NIH HHS/United States Journal Article England 2016/01/01 NPJ Syst Biol Appl. 2016;2:16015-. doi: 10.1038/npjsba.2016.15. Epub 2016 Aug 4.
+PY  - 2016
+SN  - 2056-7189 (Print) 2056-7189
+SP  - 16015-
+ST  - L1000CDS(2): LINCS L1000 characteristic direction signatures search engine
+T2  - NPJ Syst Biol Appl
+TI  - L1000CDS(2): LINCS L1000 characteristic direction signatures search engine
+VL  - 2
+ID  - 2803
+ER  - 
+
+TY  - JOUR
+AB  - Large pretrained models have become foundation models leading to breakthroughs in natural language processing and related fields. Developing foundation models for deciphering the 'languages' of cells and facilitating biomedical research is promising yet challenging. Here we developed a large pretrained model scFoundation, also named 'xTrimoscFoundation(α)', with 100 million parameters covering about 20,000 genes, pretrained on over 50 million human single-cell transcriptomic profiles. scFoundation is a large-scale model in terms of the size of trainable parameters, dimensionality of genes and volume of training data. Its asymmetric transformer-like architecture and pretraining task design empower effectively capturing complex context relations among genes in a variety of cell types and states. Experiments showed its merit as a foundation model that achieved state-of-the-art performances in a diverse array of single-cell analysis tasks such as gene expression enhancement, tissue drug response prediction, single-cell drug response classification, single-cell perturbation prediction, cell type annotation and gene module inference.
+AD  - MOE Key Laboratory of Bioinformatics and Bioinformatics Division, BNRIST, Department of Automation, Tsinghua University, Beijing, China. BioMap, Beijing, China. Department of Electrical Engineering, Tsinghua University, Beijing, China. majianzhu@tsinghua.edu.cn. Institute for AI Industry Research, Tsinghua University, Beijing, China. majianzhu@tsinghua.edu.cn. MOE Key Laboratory of Bioinformatics and Bioinformatics Division, BNRIST, Department of Automation, Tsinghua University, Beijing, China. zhangxg@tsinghua.edu.cn. School of Life Sciences and School of Medicine, Center for Synthetic and Systems Biology, Tsinghua University, Beijing, China. zhangxg@tsinghua.edu.cn. BioMap, Beijing, China. songle@biomap.com. Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE. songle@biomap.com.
+AN  - 38844628
+AU  - Hao, M.
+AU  - Gong, J.
+AU  - Zeng, X.
+AU  - Liu, C.
+AU  - Guo, Y.
+AU  - Cheng, X.
+AU  - Wang, T.
+AU  - Ma, J.
+AU  - Zhang, X.
+AU  - Song, L.
+DA  - Aug
+DO  - 10.1038/s41592-024-02305-7
+DP  - Nlm
+ET  - 20240606
+IS  - 8
+KW  - *Single-Cell Analysis/methods
+Humans
+*Transcriptome
+*Gene Expression Profiling/methods
+Computational Biology/methods
+Algorithms
+LA  - eng
+N1  - 1548-7105 Hao, Minsheng Orcid: 0000-0001-6749-5659 Gong, Jing Zeng, Xin Liu, Chiming Orcid: 0009-0003-3278-2983 Guo, Yucheng Orcid: 0000-0002-0743-0308 Cheng, Xingyi Wang, Taifeng Orcid: 0009-0007-1116-0228 Ma, Jianzhu Orcid: 0000-0002-8236-6609 Zhang, Xuegong Orcid: 0000-0002-9684-5643 Song, Le Orcid: 0000-0002-9655-2787 62250005,61721003/National Natural Science Foundation of China (National Science Foundation of China)/ Journal Article United States 2024/06/07 Nat Methods. 2024 Aug;21(8):1481-1491. doi: 10.1038/s41592-024-02305-7. Epub 2024 Jun 6.
+PY  - 2024
+SN  - 1548-7091
+SP  - 1481-1491
+ST  - Large-scale foundation model on single-cell transcriptomics
+T2  - Nat Methods
+TI  - Large-scale foundation model on single-cell transcriptomics
+VL  - 21
+ID  - 2809
+ER  - 
+
+TY  - JOUR
+AB  - A central goal of genetics is to define the relationships between genotypes and phenotypes. High-content phenotypic screens such as Perturb-seq (CRISPR-based screens with single-cell RNA-sequencing readouts) enable massively parallel functional genomic mapping but, to date, have been used at limited scales. Here, we perform genome-scale Perturb-seq targeting all expressed genes with CRISPR interference (CRISPRi) across >2.5 million human cells. We use transcriptional phenotypes to predict the function of poorly characterized genes, uncovering new regulators of ribosome biogenesis (including CCDC86, ZNF236, and SPATA5L1), transcription (C7orf26), and mitochondrial respiration (TMEM242). In addition to assigning gene function, single-cell transcriptional phenotypes allow for in-depth dissection of complex cellular phenomena-from RNA processing to differentiation. We leverage this ability to systematically identify genetic drivers and consequences of aneuploidy and to discover an unanticipated layer of stress-specific regulation of the mitochondrial genome. Our information-rich genotype-phenotype map reveals a multidimensional portrait of gene and cellular function.
+AD  - Medical Scientist Training Program, University of California, San Francisco, San Francisco, CA 94158, USA; Tetrad Graduate Program, University of California, San Francisco, San Francisco, CA 94158, USA; Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Tetrad Graduate Program, University of California, San Francisco, San Francisco, CA 94158, USA; Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Department of Biochemistry & Molecular Biology, The University of Texas Medical Branch at Galveston, Galveston, TX 77555, USA. Department of Biochemistry & Molecular Biology, The University of Texas Medical Branch at Galveston, Galveston, TX 77555, USA; Department of Biochemistry & Biophysics, University of Rochester School of Medicine and Dentistry, Rochester, NY 14642, USA. Department of Biological Chemistry and Molecular Pharmacology, Blavatnik Institute, Harvard Medical School, Boston, MA 02115, USA. Ultima Genomics, Newark, CA 94560, USA. Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Department of Microbiology, Harvard Medical School, Boston, MA 02115, USA. Program for Computational and Systems Biology, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY 10065, USA. Electronic address: normantm@mskcc.org. Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; David H. Koch Institute for Integrative Cancer Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Department of Biology, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Electronic address: weissman@wi.mit.edu.
+AN  - 35688146
+AU  - Replogle, J. M.
+AU  - Saunders, R. A.
+AU  - Pogson, A. N.
+AU  - Hussmann, J. A.
+AU  - Lenail, A.
+AU  - Guna, A.
+AU  - Mascibroda, L.
+AU  - Wagner, E. J.
+AU  - Adelman, K.
+AU  - Lithwick-Yanai, G.
+AU  - Iremadze, N.
+AU  - Oberstrass, F.
+AU  - Lipson, D.
+AU  - Bonnar, J. L.
+AU  - Jost, M.
+AU  - Norman, T. M.
+AU  - Weissman, J. S.
+C1  - Declaration of interests J.M.R. consults for Maze Therapeutics and is a consultant for and equity holder in Waypoint Bio. R.A.S. consults for Maze Therapeutics. K.A. is a consultant for Syros Pharmaceuticals, is on the SAB of CAMP4 Therapeutics, and received research funding from Novartis not related to this work. G.L.-Y., N.I., F.O., and D.L. are employees and shareholders of Ultima Genomics. M.J. consults for Maze Therapeutics and Gate Bioscience. T.M.N. consults for Maze Therapeutics. J.S.W. declares outside interest in 5AM Ventures, Amgen, Chroma Medicine, KSQ Therapeutics, Maze Therapeutics, Tenaya Therapeutics, Tessera Therapeutics, and Third Rock Ventures. The Regents of the University of California with R.A.S., T.M.N., M.J., and J.S.W. as inventors have filed patent applications related to CRISPRi/a screening and Perturb-seq.
+C2  - PMC9380471
+C6  - NIHMS1812939
+DA  - Jul 7
+DO  - 10.1016/j.cell.2022.05.013
+DP  - Nlm
+ET  - 20220609
+IS  - 14
+KW  - CRISPR-Cas Systems/genetics
+Chromosome Mapping
+*Genomics
+Genotype
+Phenotype
+*Single-Cell Analysis/methods
+Crispr
+Integrator complex
+Perturb-seq
+cell biology
+chromosomal instability
+genetic screens
+genotype-phenotype map
+mitochondrial genome stress response
+single-cell RNA sequencing
+LA  - eng
+N1  - 1097-4172 Replogle, Joseph M Saunders, Reuben A Pogson, Angela N Hussmann, Jeffrey A Lenail, Alexander Guna, Alina Mascibroda, Lauren Wagner, Eric J Adelman, Karen Lithwick-Yanai, Gila Iremadze, Nika Oberstrass, Florian Lipson, Doron Bonnar, Jessica L Jost, Marco Norman, Thomas M Weissman, Jonathan S R44 HG010558/HG/NHGRI NIH HHS/United States R00 GM130964/GM/NIGMS NIH HHS/United States R44 HG011060/HG/NHGRI NIH HHS/United States RM1 HG009490/HG/NHGRI NIH HHS/United States HHMI/Howard Hughes Medical Institute/United States P30 CA008748/CA/NCI NIH HHS/United States T32 GM087237/GM/NIGMS NIH HHS/United States R01 CA129105/CA/NCI NIH HHS/United States F31 NS115380/NS/NINDS NIH HHS/United States DP2 GM140925/GM/NIGMS NIH HHS/United States R01 GM134539/GM/NIGMS NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't United States 2022/06/11 Cell. 2022 Jul 7;185(14):2559-2575.e28. doi: 10.1016/j.cell.2022.05.013. Epub 2022 Jun 9.
+PY  - 2022
+SN  - 0092-8674 (Print) 0092-8674
+SP  - 2559-2575.e28
+ST  - Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq
+T2  - Cell
+TI  - Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq
+VL  - 185
+ID  - 2828
+ER  - 
+
+TY  - JOUR
+AB  - A central goal of genetics is to define the relationships between genotypes and phenotypes. High-content phenotypic screens such as Perturb-seq (CRISPR-based screens with single-cell RNA-sequencing readouts) enable massively parallel functional genomic mapping but, to date, have been used at limited scales. Here, we perform genome-scale Perturb-seq targeting all expressed genes with CRISPR interference (CRISPRi) across >2.5 million human cells. We use transcriptional phenotypes to predict the function of poorly characterized genes, uncovering new regulators of ribosome biogenesis (including CCDC86, ZNF236, and SPATA5L1), transcription (C7orf26), and mitochondrial respiration (TMEM242). In addition to assigning gene function, single-cell transcriptional phenotypes allow for in-depth dissection of complex cellular phenomena-from RNA processing to differentiation. We leverage this ability to systematically identify genetic drivers and consequences of aneuploidy and to discover an unanticipated layer of stress-specific regulation of the mitochondrial genome. Our information-rich genotype-phenotype map reveals a multidimensional portrait of gene and cellular function.
+AD  - Medical Scientist Training Program, University of California, San Francisco, San Francisco, CA 94158, USA; Tetrad Graduate Program, University of California, San Francisco, San Francisco, CA 94158, USA; Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Tetrad Graduate Program, University of California, San Francisco, San Francisco, CA 94158, USA; Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Department of Biochemistry & Molecular Biology, The University of Texas Medical Branch at Galveston, Galveston, TX 77555, USA. Department of Biochemistry & Molecular Biology, The University of Texas Medical Branch at Galveston, Galveston, TX 77555, USA; Department of Biochemistry & Biophysics, University of Rochester School of Medicine and Dentistry, Rochester, NY 14642, USA. Department of Biological Chemistry and Molecular Pharmacology, Blavatnik Institute, Harvard Medical School, Boston, MA 02115, USA. Ultima Genomics, Newark, CA 94560, USA. Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Department of Microbiology, Harvard Medical School, Boston, MA 02115, USA. Program for Computational and Systems Biology, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY 10065, USA. Electronic address: normantm@mskcc.org. Department of Cellular and Molecular Pharmacology, University of California, San Francisco, San Francisco, CA 94158, USA; Howard Hughes Medical Institute, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Whitehead Institute for Biomedical Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; David H. Koch Institute for Integrative Cancer Research, Massachusetts Institute of Technology, Cambridge, MA 02142, USA; Department of Biology, Massachusetts Institute of Technology, Cambridge, MA 02142, USA. Electronic address: weissman@wi.mit.edu.
+AN  - 35688146
+AU  - Replogle, J. M.
+AU  - Saunders, R. A.
+AU  - Pogson, A. N.
+AU  - Hussmann, J. A.
+AU  - Lenail, A.
+AU  - Guna, A.
+AU  - Mascibroda, L.
+AU  - Wagner, E. J.
+AU  - Adelman, K.
+AU  - Lithwick-Yanai, G.
+AU  - Iremadze, N.
+AU  - Oberstrass, F.
+AU  - Lipson, D.
+AU  - Bonnar, J. L.
+AU  - Jost, M.
+AU  - Norman, T. M.
+AU  - Weissman, J. S.
+C1  - Declaration of interests J.M.R. consults for Maze Therapeutics and is a consultant for and equity holder in Waypoint Bio. R.A.S. consults for Maze Therapeutics. K.A. is a consultant for Syros Pharmaceuticals, is on the SAB of CAMP4 Therapeutics, and received research funding from Novartis not related to this work. G.L.-Y., N.I., F.O., and D.L. are employees and shareholders of Ultima Genomics. M.J. consults for Maze Therapeutics and Gate Bioscience. T.M.N. consults for Maze Therapeutics. J.S.W. declares outside interest in 5AM Ventures, Amgen, Chroma Medicine, KSQ Therapeutics, Maze Therapeutics, Tenaya Therapeutics, Tessera Therapeutics, and Third Rock Ventures. The Regents of the University of California with R.A.S., T.M.N., M.J., and J.S.W. as inventors have filed patent applications related to CRISPRi/a screening and Perturb-seq.
+C2  - PMC9380471
+C6  - NIHMS1812939
+DA  - Jul 7
+DO  - 10.1016/j.cell.2022.05.013
+DP  - Nlm
+ET  - 20220609
+IS  - 14
+KW  - CRISPR-Cas Systems/genetics
+Chromosome Mapping
+*Genomics
+Genotype
+Phenotype
+*Single-Cell Analysis/methods
+Crispr
+Integrator complex
+Perturb-seq
+cell biology
+chromosomal instability
+genetic screens
+genotype-phenotype map
+mitochondrial genome stress response
+single-cell RNA sequencing
+LA  - eng
+N1  - 1097-4172 Replogle, Joseph M Saunders, Reuben A Pogson, Angela N Hussmann, Jeffrey A Lenail, Alexander Guna, Alina Mascibroda, Lauren Wagner, Eric J Adelman, Karen Lithwick-Yanai, Gila Iremadze, Nika Oberstrass, Florian Lipson, Doron Bonnar, Jessica L Jost, Marco Norman, Thomas M Weissman, Jonathan S R44 HG010558/HG/NHGRI NIH HHS/United States R00 GM130964/GM/NIGMS NIH HHS/United States R44 HG011060/HG/NHGRI NIH HHS/United States RM1 HG009490/HG/NHGRI NIH HHS/United States HHMI/Howard Hughes Medical Institute/United States P30 CA008748/CA/NCI NIH HHS/United States T32 GM087237/GM/NIGMS NIH HHS/United States R01 CA129105/CA/NCI NIH HHS/United States F31 NS115380/NS/NINDS NIH HHS/United States DP2 GM140925/GM/NIGMS NIH HHS/United States R01 GM134539/GM/NIGMS NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't United States 2022/06/11 Cell. 2022 Jul 7;185(14):2559-2575.e28. doi: 10.1016/j.cell.2022.05.013. Epub 2022 Jun 9.
+PY  - 2022
+SN  - 0092-8674 (Print) 0092-8674
+SP  - 2559-2575.e28
+ST  - Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq
+T2  - Cell
+TI  - Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq
+VL  - 185
+ID  - 2829
+ER  - 
+
+TY  - JOUR
+AB  - In the United States stroke is the third leading cause of death and the leading cause of disability. Brain injury following stroke results from the complex interplay of multiple pathways including excitotoxicity, acidotoxicity, ionic imbalance, peri-infarct depolarization, oxidative and nitrative stress, inflammation and apoptosis. There are very few treatments for stroke and the development of new treatments requires a comprehensive understanding of the diverse mechanisms of ischemic brain damage that are responsible for neuronal death. Here, we discuss the underlying pathophysiology of this devastating disease and reveal the intertwined pathways that are the target of therapeutic intervention.
+AD  - Department of Molecular Microbiology and Immunology, Oregon Health & Science University, Portland, OR 97239, USA.
+AN  - 18308346
+AU  - Doyle, K. P.
+AU  - Simon, R. P.
+AU  - Stenzel-Poore, M. P.
+C2  - PMC2603601
+C6  - NIHMS68082
+DA  - Sep
+DO  - 10.1016/j.neuropharm.2008.01.005
+DP  - Nlm
+ET  - 20080125
+IS  - 3
+KW  - Animals
+Apoptosis/physiology
+Brain/*pathology/physiopathology
+Brain Ischemia/*pathology/physiopathology
+Humans
+Inflammation/pathology/physiopathology
+Oxidative Stress/physiology
+Reactive Nitrogen Species/physiology
+Stroke/pathology/physiopathology
+LA  - eng
+N1  - Doyle, Kristian P Simon, Roger P Stenzel-Poore, Mary P R01 NS050567/NS/NINDS NIH HHS/United States R41 NS046827/NS/NINDS NIH HHS/United States R42 NS046827/NS/NINDS NIH HHS/United States
+PY  - 2008
+SN  - 0028-3908 (Print) 0028-3908
+SP  - 310-8
+ST  - Mechanisms of ischemic brain damage
+T2  - Neuropharmacology
+TI  - Mechanisms of ischemic brain damage
+VL  - 55
+ID  - 2801
+ER  - 
+
+TY  - JOUR
+AB  - The developmental process of myelination and the adult regenerative process of remyelination share the common objective of investing nerve axons with myelin sheaths. A central question in myelin biology is the extent to which the mechanisms of these two processes are conserved, a concept encapsulated in the recapitulation hypothesis of remyelination. This question also has relevance for translating myelin biology into a better understanding of and eventual treatments for human myelin disorders. Here we review the current evidence for the recapitulation hypothesis and discuss recent findings in the development and regeneration of myelin in the context of human neurological disease.
+AD  - Departments of Pediatrics and Neurosurgery, Eli and Edyth Broad Institute for Stem Cell Research and Regeneration Medicine and Howard Hughes Medical Institute, University of California, San Francisco, California 94143, USA.
+AN  - 21692657
+AU  - Fancy, S. P.
+AU  - Chan, J. R.
+AU  - Baranzini, S. E.
+AU  - Franklin, R. J.
+AU  - Rowitch, D. H.
+DO  - 10.1146/annurev-neuro-061010-113629
+DP  - Nlm
+KW  - Animals
+Body Patterning/physiology
+Demyelinating Diseases/*pathology/*physiopathology
+Humans
+Leukoencephalopathies/genetics/pathology/physiopathology
+Models, Biological
+Myelin Sheath/*physiology
+Nerve Regeneration/*physiology
+Oligodendroglia/physiology
+Signal Transduction/physiology
+Stem Cells/physiology
+LA  - eng
+N1  - 1545-4126 Fancy, Stephen P J Chan, Jonah R Baranzini, Sergio E Franklin, Robin J M Rowitch, David H R01 NS062796/NS/NINDS NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Review United States 2011/06/23 Annu Rev Neurosci. 2011;34:21-43. doi: 10.1146/annurev-neuro-061010-113629.
+PY  - 2011
+SN  - 0147-006x
+SP  - 21-43
+ST  - Myelin regeneration: a recapitulation of development?
+T2  - Annu Rev Neurosci
+TI  - Myelin regeneration: a recapitulation of development?
+VL  - 34
+ID  - 2805
+ER  - 
+
+TY  - JOUR
+AB  - The myelination of axons by glial cells was the last major step in the evolution of cells in the vertebrate nervous system, and white-matter tracts are key to the architecture of the mammalian brain. Cell biology and mouse genetics have provided insight into axon-glia signalling and the molecular architecture of the myelin sheath. Glial cells that myelinate axons were found to have a dual role by also supporting the long-term integrity of those axons. This function may be independent of myelin itself. Myelin abnormalities cause a number of neurological diseases, and may also contribute to complex neuropsychiatric disorders.
+AD  - Department of Neurogenetics, Max Planck Institute of Experimental Medicine, Hermann-Rein-Strasse 3, 37075 Göttingen, Germany. nave@em.mpg.de
+AN  - 21068833
+AU  - Nave, K. A.
+DA  - Nov 11
+DO  - 10.1038/nature09614
+DP  - Nlm
+IS  - 7321
+KW  - Animals
+Axons/*physiology
+Cell Communication
+Cognition/physiology
+Demyelinating Diseases/pathology/physiopathology
+Humans
+Inflammation/pathology/physiopathology
+Myelin Sheath/*metabolism
+Neuroglia/*physiology
+LA  - eng
+N1  - 1476-4687 Nave, Klaus-Armin Journal Article Research Support, Non-U.S. Gov't Review England 2010/11/12 Nature. 2010 Nov 11;468(7321):244-52. doi: 10.1038/nature09614.
+PY  - 2010
+SN  - 0028-0836
+SP  - 244-52
+ST  - Myelination and support of axonal integrity by glia
+T2  - Nature
+TI  - Myelination and support of axonal integrity by glia
+VL  - 468
+ID  - 2824
+ER  - 
+
+TY  - JOUR
+AB  - Gene expression is a fundamentally stochastic process, with randomness in transcription and translation leading to cell-to-cell variations in mRNA and protein levels. This variation appears in organisms ranging from microbes to metazoans, and its characteristics depend both on the biophysical parameters governing gene expression and on gene network structure. Stochastic gene expression has important consequences for cellular function, being beneficial in some contexts and harmful in others. These situations include the stress response, metabolism, development, the cell cycle, circadian rhythms, and aging.
+AD  - Department of Physics, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.
+AN  - 18957198
+AU  - Raj, A.
+AU  - van Oudenaarden, A.
+C2  - PMC3118044
+C6  - NIHMS302179
+DA  - Oct 17
+DO  - 10.1016/j.cell.2008.09.050
+DP  - Nlm
+IS  - 2
+KW  - Animals
+Bacteria/metabolism
+Eukaryotic Cells/metabolism
+*Gene Expression
+Humans
+Stochastic Processes
+*Transcription, Genetic
+LA  - eng
+N1  - 1097-4172 Raj, Arjun van Oudenaarden, Alexander R01 GM068957/GM/NIGMS NIH HHS/United States R01 GM077183/GM/NIGMS NIH HHS/United States R01-GM077183/GM/NIGMS NIH HHS/United States R01-GM068957/GM/NIGMS NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, U.S. Gov't, Non-P.H.S. Review United States 2008/10/30 Cell. 2008 Oct 17;135(2):216-26. doi: 10.1016/j.cell.2008.09.050.
+PY  - 2008
+SN  - 0092-8674 (Print) 0092-8674
+SP  - 216-26
+ST  - Nature, nurture, or chance: stochastic gene expression and its consequences
+T2  - Cell
+TI  - Nature, nurture, or chance: stochastic gene expression and its consequences
+VL  - 135
+ID  - 2827
+ER  - 
+
+TY  - JOUR
+AB  - We previously piloted the concept of a Connectivity Map (CMap), whereby genes, drugs, and disease states are connected by virtue of common gene-expression signatures. Here, we report more than a 1,000-fold scale-up of the CMap as part of the NIH LINCS Consortium, made possible by a new, low-cost, high-throughput reduced representation expression profiling method that we term L1000. We show that L1000 is highly reproducible, comparable to RNA sequencing, and suitable for computational inference of the expression levels of 81% of non-measured transcripts. We further show that the expanded CMap can be used to discover mechanism of action of small molecules, functionally annotate genetic variants of disease genes, and inform clinical trials. The 1.3 million L1000 profiles described here, as well as tools for their analysis, are available at https://clue.io.
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA. Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Department of Medical Oncology, Dana-Farber Cancer Institute, Boston, MA 02215, USA; Harvard Medical School, Boston, MA 02115, USA. Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Harvard Medical School, Boston, MA 02115, USA; Department of Cancer Biology, Dana-Farber Cancer Institute, Boston, MA 02215, USA. Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Harvard Medical School, Boston, MA 02115, USA; Department of Neurology, Massachusetts General Hospital, Boston, MA 02114, USA. Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Department of Chemistry and Chemical Biology, Harvard University, Cambridge, MA 02138, USA; Howard Hughes Medical Institute, Chevy Chase, MD 20815, USA. Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Harvard Medical School, Boston, MA 02115, USA; Howard Hughes Medical Institute, Chevy Chase, MD 20815, USA; Department of Pediatric Oncology, Dana-Farber Cancer Institute, Boston, MA 02215, USA. Electronic address: golub@broadinstitute.org.
+AN  - 29195078
+AU  - Subramanian, A.
+AU  - Narayan, R.
+AU  - Corsello, S. M.
+AU  - Peck, D. D.
+AU  - Natoli, T. E.
+AU  - Lu, X.
+AU  - Gould, J.
+AU  - Davis, J. F.
+AU  - Tubelli, A. A.
+AU  - Asiedu, J. K.
+AU  - Lahr, D. L.
+AU  - Hirschman, J. E.
+AU  - Liu, Z.
+AU  - Donahue, M.
+AU  - Julian, B.
+AU  - Khan, M.
+AU  - Wadden, D.
+AU  - Smith, I. C.
+AU  - Lam, D.
+AU  - Liberzon, A.
+AU  - Toder, C.
+AU  - Bagul, M.
+AU  - Orzechowski, M.
+AU  - Enache, O. M.
+AU  - Piccioni, F.
+AU  - Johnson, S. A.
+AU  - Lyons, N. J.
+AU  - Berger, A. H.
+AU  - Shamji, A. F.
+AU  - Brooks, A. N.
+AU  - Vrcic, A.
+AU  - Flynn, C.
+AU  - Rosains, J.
+AU  - Takeda, D. Y.
+AU  - Hu, R.
+AU  - Davison, D.
+AU  - Lamb, J.
+AU  - Ardlie, K.
+AU  - Hogstrom, L.
+AU  - Greenside, P.
+AU  - Gray, N. S.
+AU  - Clemons, P. A.
+AU  - Silver, S.
+AU  - Wu, X.
+AU  - Zhao, W. N.
+AU  - Read-Button, W.
+AU  - Wu, X.
+AU  - Haggarty, S. J.
+AU  - Ronco, L. V.
+AU  - Boehm, J. S.
+AU  - Schreiber, S. L.
+AU  - Doench, J. G.
+AU  - Bittker, J. A.
+AU  - Root, D. E.
+AU  - Wong, B.
+AU  - Golub, T. R.
+C2  - PMC5990023
+C6  - NIHMS917441
+DA  - Nov 30
+DO  - 10.1016/j.cell.2017.10.049
+DP  - Nlm
+IS  - 6
+KW  - Cell Line, Tumor
+Drug Resistance, Neoplasm
+Gene Expression Profiling/economics/*methods
+Humans
+Neoplasms/drug therapy
+Organ Specificity
+Pharmaceutical Preparations/metabolism
+Sequence Analysis, RNA/economics/methods
+Small Molecule Libraries
+Functional genomics
+chemical biology
+gene expression profiling
+LA  - eng
+N1  - 1097-4172 Subramanian, Aravind Narayan, Rajiv Corsello, Steven M Peck, David D Natoli, Ted E Lu, Xiaodong Gould, Joshua Davis, John F Tubelli, Andrew A Asiedu, Jacob K Lahr, David L Hirschman, Jodi E Liu, Zihan Donahue, Melanie Julian, Bina Khan, Mariya Wadden, David Smith, Ian C Lam, Daniel Liberzon, Arthur Toder, Courtney Bagul, Mukta Orzechowski, Marek Enache, Oana M Piccioni, Federica Johnson, Sarah A Lyons, Nicholas J Berger, Alice H Shamji, Alykhan F Brooks, Angela N Vrcic, Anita Flynn, Corey Rosains, Jacqueline Takeda, David Y Hu, Roger Davison, Desiree Lamb, Justin Ardlie, Kristin Hogstrom, Larson Greenside, Peyton Gray, Nathanael S Clemons, Paul A Silver, Serena Wu, Xiaoyun Zhao, Wen-Ning Read-Button, Willis Wu, Xiaohua Haggarty, Stephen J Ronco, Lucienne V Boehm, Jesse S Schreiber, Stuart L Doench, John G Bittker, Joshua A Root, David E Wong, Bang Golub, Todd R KL2 TR001100/TR/NCATS NIH HHS/United States U54 HG006093/HG/NHGRI NIH HHS/United States T32 CA009172/CA/NCI NIH HHS/United States U01 HG008699/HG/NHGRI NIH HHS/United States U54 HL127366/HL/NHLBI NIH HHS/United States Journal Article United States 2017/12/02 Cell. 2017 Nov 30;171(6):1437-1452.e17. doi: 10.1016/j.cell.2017.10.049.
+PY  - 2017
+SN  - 0092-8674 (Print) 0092-8674
+SP  - 1437-1452.e17
+ST  - A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles
+T2  - Cell
+TI  - A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles
+VL  - 171
+ID  - 2834
+ER  - 
+
+TY  - JOUR
+AB  - Oligodendrocytes produce myelin for rapid transmission and saltatory conduction of action potentials in the vertebrate central nervous system. Activation of the myelination program requires several transcription factors including Sox10, Olig2, and Nkx2.2. Functional interactions among them are poorly understood and important components of the regulatory network are still unknown. Here, we identify Nfat proteins as Sox10 targets and regulators of oligodendroglial differentiation in rodents and humans. Overall levels and nuclear fraction increase during differentiation. Inhibition of Nfat activity impedes oligodendrocyte differentiation in vitro and in vivo. On a molecular level, Nfat proteins cooperate with Sox10 to relieve reciprocal repression of Olig2 and Nkx2.2 as precondition for oligodendroglial differentiation and myelination. As Nfat activity depends on calcium-dependent activation of calcineurin signaling, regulatory network and oligodendroglial differentiation become sensitive to calcium signals. NFAT proteins are also detected in human oligodendrocytes, downregulated in active multiple sclerosis lesions and thus likely relevant in demyelinating disease.
+AD  - Institut für Biochemie, Emil-Fischer-Zentrum, Friedrich-Alexander-Universität Erlangen-Nürnberg, D-91054, Erlangen, Germany. Institute of Neuropathology, University Hospital Münster, D-48149, Münster, Germany. Department of Cell and Developmental Biology, Max Planck Institute for Molecular Biomedicine, D-48149, Münster, Germany. Department of Molecular Neurology, University Hospital Erlangen, Friedrich-Alexander-Universität Erlangen-Nürnberg, D-91054, Erlangen, Germany. Institute of Neuropathology, University Hospital Münster, D-48149, Münster, Germany. Tanja.Kuhlmann@ukmuenster.de. Institut für Biochemie, Emil-Fischer-Zentrum, Friedrich-Alexander-Universität Erlangen-Nürnberg, D-91054, Erlangen, Germany. michael.wegner@fau.de.
+AN  - 29500351
+AU  - Weider, M.
+AU  - Starost, L. J.
+AU  - Groll, K.
+AU  - Küspert, M.
+AU  - Sock, E.
+AU  - Wedel, M.
+AU  - Fröb, F.
+AU  - Schmitt, C.
+AU  - Baroti, T.
+AU  - Hartwig, A. C.
+AU  - Hillgärtner, S.
+AU  - Piefke, S.
+AU  - Fadler, T.
+AU  - Ehrlich, M.
+AU  - Ehlert, C.
+AU  - Stehling, M.
+AU  - Albrecht, S.
+AU  - Jabali, A.
+AU  - Schöler, H. R.
+AU  - Winkler, J.
+AU  - Kuhlmann, T.
+AU  - Wegner, M.
+C1  - The authors declare no competing interests.
+C2  - PMC5834605
+DA  - Mar 2
+DO  - 10.1038/s41467-018-03336-3
+DP  - Nlm
+ET  - 20180302
+IS  - 1
+KW  - Animals
+Calcineurin/*metabolism
+*Cell Differentiation
+Conserved Sequence
+Evolution, Molecular
+Gene Expression Regulation
+Homeobox Protein Nkx-2.2
+Homeodomain Proteins/metabolism
+Humans
+Mice
+Myelin Sheath/*metabolism
+NFATC Transcription Factors/*metabolism
+Nuclear Proteins
+Oligodendrocyte Transcription Factor 2/metabolism
+Oligodendroglia/*cytology/*metabolism
+Rats
+SOXE Transcription Factors/metabolism
+*Signal Transduction
+Transcription Factors/metabolism
+Zebrafish Proteins
+LA  - eng
+N1  - 2041-1723 Weider, Matthias Starost, Laura Julia Groll, Katharina Küspert, Melanie Sock, Elisabeth Wedel, Miriam Fröb, Franziska Schmitt, Christian Baroti, Tina Hartwig, Anna C Hillgärtner, Simone Piefke, Sandra Fadler, Tanja Ehrlich, Marc Ehlert, Corinna Stehling, Martin Albrecht, Stefanie Jabali, Ammar Schöler, Hans R Winkler, Jürgen Kuhlmann, Tanja Wegner, Michael Orcid: 0000-0002-4586-3294 Journal Article Research Support, Non-U.S. Gov't England 2018/03/04 Nat Commun. 2018 Mar 2;9(1):899. doi: 10.1038/s41467-018-03336-3.
+PY  - 2018
+SN  - 2041-1723
+SP  - 899
+ST  - Nfat/calcineurin signaling promotes oligodendrocyte differentiation and myelination by transcription factor network tuning
+T2  - Nat Commun
+TI  - Nfat/calcineurin signaling promotes oligodendrocyte differentiation and myelination by transcription factor network tuning
+VL  - 9
+ID  - 2837
+ER  - 
+
+TY  - JOUR
+AB  - Computational methods that model how gene expression of a cell is influenced by interacting cells are lacking. We present NicheNet (https://github.com/saeyslab/nichenetr), a method that predicts ligand-target links between interacting cells by combining their expression data with prior knowledge on signaling and gene regulatory networks. We applied NicheNet to tumor and immune cell microenvironment data and demonstrate that NicheNet can infer active ligands and their gene regulatory effects on interacting cells.
+AD  - Data Mining and Modeling for Biomedicine, VIB Center for Inflammation Research, Ghent, Belgium. Department of Applied Mathematics, Computer Science and Statistics, Ghent University, Ghent, Belgium. Data Mining and Modeling for Biomedicine, VIB Center for Inflammation Research, Ghent, Belgium. yvan.saeys@ugent.be. Department of Applied Mathematics, Computer Science and Statistics, Ghent University, Ghent, Belgium. yvan.saeys@ugent.be.
+AN  - 31819264
+AU  - Browaeys, R.
+AU  - Saelens, W.
+AU  - Saeys, Y.
+DA  - Feb
+DO  - 10.1038/s41592-019-0667-5
+DP  - Nlm
+ET  - 20191209
+IS  - 2
+KW  - Animals
+*Cell Communication
+Gene Regulatory Networks
+Humans
+Ligands
+Mice
+*Models, Theoretical
+Receptors, Cell Surface/metabolism
+Sequence Analysis, RNA/methods
+Signal Transduction
+Single-Cell Analysis/methods
+Transcriptome
+Tumor Microenvironment
+LA  - eng
+N1  - 1548-7105 Browaeys, Robin Orcid: 0000-0003-2934-5195 Saelens, Wouter Orcid: 0000-0002-7114-6248 Saeys, Yvan Orcid: 0000-0002-0415-1506 Journal Article Research Support, Non-U.S. Gov't United States 2019/12/11 Nat Methods. 2020 Feb;17(2):159-162. doi: 10.1038/s41592-019-0667-5. Epub 2019 Dec 9.
+PY  - 2020
+SN  - 1548-7091
+SP  - 159-162
+ST  - NicheNet: modeling intercellular communication by linking ligands to target genes
+T2  - Nat Methods
+TI  - NicheNet: modeling intercellular communication by linking ligands to target genes
+VL  - 17
+ID  - 2798
+ER  - 
+
+TY  - JOUR
+AB  - Understanding cellular responses to genetic perturbation is central to numerous biomedical applications, from identifying genetic interactions involved in cancer to developing methods for regenerative medicine. However, the combinatorial explosion in the number of possible multigene perturbations severely limits experimental interrogation. Here, we present graph-enhanced gene activation and repression simulator (GEARS), a method that integrates deep learning with a knowledge graph of gene-gene relationships to predict transcriptional responses to both single and multigene perturbations using single-cell RNA-sequencing data from perturbational screens. GEARS is able to predict outcomes of perturbing combinations consisting of genes that were never experimentally perturbed. GEARS exhibited 40% higher precision than existing approaches in predicting four distinct genetic interaction subtypes in a combinatorial perturbation screen and identified the strongest interactions twice as well as prior approaches. Overall, GEARS can predict phenotypically distinct effects of multigene perturbations and thus guide the design of perturbational experiments.
+AD  - Department of Biomedical Data Science, Stanford University, Stanford, CA, USA. Department of Computer Science, Stanford University, Stanford, CA, USA. Department of Computer Science, Stanford University, Stanford, CA, USA. jure@cs.stanford.edu.
+AN  - 37592036
+AU  - Roohani, Y.
+AU  - Huang, K.
+AU  - Leskovec, J.
+C1  - The authors declare no competing interests.
+C2  - PMC11180609
+DA  - Jun
+DO  - 10.1038/s41587-023-01905-6
+DP  - Nlm
+ET  - 20230817
+IS  - 6
+KW  - Humans
+*Deep Learning
+Computational Biology/methods
+Gene Regulatory Networks/genetics
+Single-Cell Analysis/methods
+Transcription, Genetic/genetics
+Sequence Analysis, RNA/methods
+Computer Simulation
+LA  - eng
+N1  - 1546-1696 Roohani, Yusuf Orcid: 0000-0002-9577-5014 Huang, Kexin Leskovec, Jure Orcid: 0000-0002-5411-923x U54 HG010426/HG/NHGRI NIH HHS/United States 3U54HG010426-04S1/U.S. Department of Health & Human Services | NIH | Center for Information Technology (Center for Information Technology, National Institutes of Health)/ Journal Article United States 2023/08/18 Nat Biotechnol. 2024 Jun;42(6):927-935. doi: 10.1038/s41587-023-01905-6. Epub 2023 Aug 17.
+PY  - 2024
+SN  - 1087-0156 (Print) 1087-0156
+SP  - 927-935
+ST  - Predicting transcriptional outcomes of novel multigene perturbations with GEARS
+T2  - Nat Biotechnol
+TI  - Predicting transcriptional outcomes of novel multigene perturbations with GEARS
+VL  - 42
+ID  - 2830
+ER  - 
+
+TY  - JOUR
+AB  - Understanding cellular responses to genetic perturbation is central to numerous biomedical applications, from identifying genetic interactions involved in cancer to developing methods for regenerative medicine. However, the combinatorial explosion in the number of possible multigene perturbations severely limits experimental interrogation. Here, we present graph-enhanced gene activation and repression simulator (GEARS), a method that integrates deep learning with a knowledge graph of gene-gene relationships to predict transcriptional responses to both single and multigene perturbations using single-cell RNA-sequencing data from perturbational screens. GEARS is able to predict outcomes of perturbing combinations consisting of genes that were never experimentally perturbed. GEARS exhibited 40% higher precision than existing approaches in predicting four distinct genetic interaction subtypes in a combinatorial perturbation screen and identified the strongest interactions twice as well as prior approaches. Overall, GEARS can predict phenotypically distinct effects of multigene perturbations and thus guide the design of perturbational experiments.
+AD  - Department of Biomedical Data Science, Stanford University, Stanford, CA, USA. Department of Computer Science, Stanford University, Stanford, CA, USA. Department of Computer Science, Stanford University, Stanford, CA, USA. jure@cs.stanford.edu.
+AN  - 37592036
+AU  - Roohani, Y.
+AU  - Huang, K.
+AU  - Leskovec, J.
+C1  - The authors declare no competing interests.
+C2  - PMC11180609
+DA  - Jun
+DO  - 10.1038/s41587-023-01905-6
+DP  - Nlm
+ET  - 20230817
+IS  - 6
+KW  - Humans
+*Deep Learning
+Computational Biology/methods
+Gene Regulatory Networks/genetics
+Single-Cell Analysis/methods
+Transcription, Genetic/genetics
+Sequence Analysis, RNA/methods
+Computer Simulation
+LA  - eng
+N1  - 1546-1696 Roohani, Yusuf Orcid: 0000-0002-9577-5014 Huang, Kexin Leskovec, Jure Orcid: 0000-0002-5411-923x U54 HG010426/HG/NHGRI NIH HHS/United States 3U54HG010426-04S1/U.S. Department of Health & Human Services | NIH | Center for Information Technology (Center for Information Technology, National Institutes of Health)/ Journal Article United States 2023/08/18 Nat Biotechnol. 2024 Jun;42(6):927-935. doi: 10.1038/s41587-023-01905-6. Epub 2023 Aug 17.
+PY  - 2024
+SN  - 1087-0156 (Print) 1087-0156
+SP  - 927-935
+ST  - Predicting transcriptional outcomes of novel multigene perturbations with GEARS
+T2  - Nat Biotechnol
+TI  - Predicting transcriptional outcomes of novel multigene perturbations with GEARS
+VL  - 42
+ID  - 2831
+ER  - 
+
+TY  - JOUR
+AB  - Cell fate transitions are driven by regulatory circuitry, yet RNA velocity models cellular dynamics without explicitly accounting for gene regulatory interactions, limiting mechanistic insight. Conversely, gene regulatory network (GRN) inference methods largely neglect the dynamic nature of biological systems. To overcome this conceptual disconnect, we present RegVelo, a bottom-up, actionable, and interpretable deep learning framework that jointly models splicing kinetics and gene regulatory interactions. Across diverse biological systems, RegVelo provides reliable predictive power for terminal states, gene interactions, and perturbation simulations. By applying RegVelo to zebrafish neural crest development using full-length Smart-seq3 and shared gene expression and chromatin accessibility measurements, we delineate regulatory programs underlying fate specification. Guided by in silico perturbations and validated by CRISPR-Cas9 knockout and single-cell Perturb-seq, we establish tfec as an early driver and elf1 as a regulator of pigment cell fate. RegVelo establishes a quantitative framework for bridging gene regulation and cell fate decisions.
+AD  - Institute of Computational Biology, Computational Health Center, Helmholtz Munich, Munich, Germany; TUM School of Life Sciences Weihenstephan, Technical University of Munich, Munich, Germany. MRC Weatherall Institute of Molecular Medicine, Radcliffe Department of Medicine, University of Oxford, Oxford, UK; Reproductive Medicine Center, Medical Research Institute, Frontier Science Center for Immunology and Metabolism, Zhongnan Hospital, Wuhan University, Wuhan, China. Institute of Computational Biology, Computational Health Center, Helmholtz Munich, Munich, Germany; TUM School of Life Sciences Weihenstephan, Technical University of Munich, Munich, Germany; School of Computation, Information and Technology, Technical University of Munich, Munich, Germany. MRC Weatherall Institute of Molecular Medicine, Radcliffe Department of Medicine, University of Oxford, Oxford, UK. Institute of Computational Biology, Computational Health Center, Helmholtz Munich, Munich, Germany; Department of Biosystems Science and Engineering, ETH Zürich, Basel, Switzerland. Stowers Institute for Medical Research, Kansas City, MO, USA. Institute for Systems Genetics, NYU Grossman School of Medicine, New York, NY, USA; Department of Biology, New York University, New York, NY, USA. School of Computation, Information and Technology, Technical University of Munich, Munich, Germany; Institute of Translational Genomics, Helmholtz Munich, Munich, Germany. MRC Weatherall Institute of Molecular Medicine, Radcliffe Department of Medicine, University of Oxford, Oxford, UK; Stowers Institute for Medical Research, Kansas City, MO, USA; MRC WIMM Centre for Computational Biology, MRC Weatherall Institute of Molecular Medicine, University of Oxford, Oxford, UK. Electronic address: tsauka-spengler@stowers.org. Institute of Computational Biology, Computational Health Center, Helmholtz Munich, Munich, Germany; TUM School of Life Sciences Weihenstephan, Technical University of Munich, Munich, Germany; School of Computation, Information and Technology, Technical University of Munich, Munich, Germany. Electronic address: fabian.theis@helmholtz-munich.de.
+AN  - 42119563
+AU  - Wang, W.
+AU  - Hu, Z.
+AU  - Weiler, P.
+AU  - Mayes, S.
+AU  - Lange, M.
+AU  - Fountain, D. M.
+AU  - Haug, J. O.
+AU  - Wang, J.
+AU  - Xue, Z.
+AU  - Sauka-Spengler, T.
+AU  - Theis, F. J.
+C1  - Declaration of interests F.J.T. consults for Immunai Inc., CytoReason Ltd, Cellarity, and BioTuring Inc. and has an ownership interest in Dermagnostix GmbH and Cellarity.
+DA  - Jun 11
+DO  - 10.1016/j.cell.2026.04.022
+DP  - Nlm
+ET  - 20260512
+IS  - 12
+KW  - Animals
+Zebrafish/genetics/embryology
+*Gene Regulatory Networks/genetics
+Neural Crest/metabolism/cytology
+*Single-Cell Analysis/methods
+Gene Expression Regulation, Developmental
+Zebrafish Proteins/metabolism/genetics
+Cell Differentiation/genetics
+Transcription Factors/metabolism/genetics
+Single-Cell Gene Expression Analysis
+cell fate decision
+deep generative modeling
+early drivers
+gene regulatory network
+in silico perturbation
+in vivo Perturb-seq
+mechanistic modeling
+regulatory dynamics
+transcriptional dynamics
+zebrafish neural crest
+LA  - eng
+N1  - 1097-4172 Wang, Weixu Hu, Zhiyuan Weiler, Philipp Mayes, Sarah Lange, Marius Fountain, Daniel M Haug, Julianna O Wang, Jingye Xue, Zhengyuan Sauka-Spengler, Tatjana Theis, Fabian J Journal Article United States 2026/05/13 Cell. 2026 Jun 11;189(12):3773-3800.e44. doi: 10.1016/j.cell.2026.04.022. Epub 2026 May 12.
+PY  - 2026
+SN  - 0092-8674
+SP  - 3773-3800.e44
+ST  - RegVelo: Gene-regulatory-informed dynamics of single cells
+T2  - Cell
+TI  - RegVelo: Gene-regulatory-informed dynamics of single cells
+VL  - 189
+ID  - 2836
+ER  - 
+
+TY  - JOUR
+AB  - Single-cell RNA-seq analysis coupled with CRISPR-based perturbation has enabled the inference of gene regulatory networks with causal relationships. However, a snapshot of single-cell CRISPR data may not lead to an accurate inference, since a gene knockout can influence multi-layered downstream over time. Here, we developed RENGE, a computational method that infers gene regulatory networks using a time-series single-cell CRISPR dataset. RENGE models the propagation process of the effects elicited by a gene knockout on its regulatory network. It can distinguish between direct and indirect regulations, which allows for the inference of regulations by genes that are not knocked out. RENGE therefore outperforms current methods in the accuracy of inferring gene regulatory networks. When used on a dataset we derived from human-induced pluripotent stem cells, RENGE yielded a network consistent with multiple databases and literature. Accurate inference of gene regulatory networks by RENGE would enable the identification of key factors for various biological systems.
+AD  - Institute for Life and Medical Sciences, Kyoto University, Kyoto, 606-8507, Japan. ishikawa.masato.7v@kyoto-u.ac.jp. Institute for Life and Medical Sciences, Kyoto University, Kyoto, 606-8507, Japan. Laboratory of Computational Life Science, National Cancer Center Research Institute, Tokyo, 104-0045, Japan. Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba, 277-8561, Japan. Institute for the Advanced Study of Human Biology (WPI-ASHBi), Kyoto University, Kyoto, 606-8507, Japan.
+AN  - 38155269
+AU  - Ishikawa, M.
+AU  - Sugino, S.
+AU  - Masuda, Y.
+AU  - Tarumoto, Y.
+AU  - Seto, Y.
+AU  - Taniyama, N.
+AU  - Wagai, F.
+AU  - Yamauchi, Y.
+AU  - Kojima, Y.
+AU  - Kiryu, H.
+AU  - Yusa, K.
+AU  - Eiraku, M.
+AU  - Mochizuki, A.
+C1  - The authors declare no competing interests.
+C2  - PMC10754834
+DA  - Dec 28
+DO  - 10.1038/s42003-023-05594-4
+DP  - Nlm
+ET  - 20231228
+IS  - 1
+KW  - Humans
+*Gene Regulatory Networks
+*Single-Cell Gene Expression Analysis
+Gene Knockout Techniques
+Time Factors
+LA  - eng
+N1  - 2399-3642 Ishikawa, Masato Orcid: 0009-0009-6057-8959 Sugino, Seiichi Masuda, Yoshie Tarumoto, Yusuke Orcid: 0000-0001-6652-9618 Seto, Yusuke Taniyama, Nobuko Wagai, Fumi Yamauchi, Yuhei Kojima, Yasuhiro Orcid: 0000-0002-1363-7153 Kiryu, Hisanori Yusa, Kosuke Orcid: 0000-0002-3442-021x Eiraku, Mototsugu Orcid: 0000-0002-9433-9085 Mochizuki, Atsushi JP20K15714/MEXT | Japan Society for the Promotion of Science (JSPS)/ JP22K06237/MEXT | Japan Society for the Promotion of Science (JSPS)/ 17K00398/MEXT | Japan Society for the Promotion of Science (JSPS)/ 20K12059/MEXT | Japan Society for the Promotion of Science (JSPS)/ JPMJCR1922/MEXT | JST | Core Research for Evolutional Science and Technology (CREST)/ JP17K20146/MEXT | Japan Society for the Promotion of Science (JSPS)/ JP21H04959/MEXT | Japan Society for the Promotion of Science (JSPS)/ 19H03196/MEXT | Japan Society for the Promotion of Science (JSPS)/ Journal Article Research Support, Non-U.S. Gov't England 2023/12/29 Commun Biol. 2023 Dec 28;6(1):1290. doi: 10.1038/s42003-023-05594-4.
+PY  - 2023
+SN  - 2399-3642
+SP  - 1290
+ST  - RENGE infers gene regulatory networks using time-series single-cell RNA-seq data with CRISPR perturbations
+T2  - Commun Biol
+TI  - RENGE infers gene regulatory networks using time-series single-cell RNA-seq data with CRISPR perturbations
+VL  - 6
+ID  - 2811
+ER  - 
+
+TY  - JOUR
+AB  - The stunning possibility of "reprogramming" differentiated somatic cells to express a pluripotent stem cell phenotype (iPS, induced pluripotent stem cell) and the "ground state" character of pluripotency reveal fundamental features of cell fate regulation that lie beyond existing paradigms. The rarity of reprogramming events appears to contradict the robustness with which the unfathomably complex phenotype of stem cells can reliably be generated. This apparent paradox, however, is naturally explained by the rugged "epigenetic landscape" with valleys representing "preprogrammed" attractor states that emerge from the dynamical constraints of the gene regulatory network. This article provides a pedagogical primer to the fundamental principles of gene regulatory networks as integrated dynamic systems and reviews recent insights in gene expression noise and fate determination, thereby offering a formal framework that may help us to understand why cell fate reprogramming events are inherently rare and yet so robust.
+AD  - Institute for Biocomplexity and Informatics, University of Calgary, Calgary, AB, Canada. Sui.huang@ucalgary.ca
+AN  - 19319911
+AU  - Huang, S.
+DA  - May
+DO  - 10.1002/bies.200800189
+DP  - Nlm
+IS  - 5
+KW  - Animals
+Cellular Reprogramming
+Epigenesis, Genetic/genetics/physiology
+Gene Regulatory Networks/genetics/*physiology
+Humans
+Models, Biological
+Stem Cells/cytology/*physiology
+LA  - eng
+N1  - 1521-1878 Huang, Sui Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, Non-P.H.S. United States 2009/03/26 Bioessays. 2009 May;31(5):546-60. doi: 10.1002/bies.200800189.
+PY  - 2009
+SN  - 0265-9247
+SP  - 546-60
+ST  - Reprogramming cell fates: reconciling rarity with robustness
+T2  - Bioessays
+TI  - Reprogramming cell fates: reconciling rarity with robustness
+VL  - 31
+ID  - 2810
+ER  - 
+
+TY  - JOUR
+AB  - We present SCENIC, a computational method for simultaneous gene regulatory network reconstruction and cell-state identification from single-cell RNA-seq data (http://scenic.aertslab.org). On a compendium of single-cell data from tumors and brain, we demonstrate that cis-regulatory analysis can be exploited to guide the identification of transcription factors and cell states. SCENIC provides critical biological insights into the mechanisms driving cellular heterogeneity.
+AD  - VIB Center for Brain & Disease Research, Laboratory of Computational Biology, Leuven, Belgium.
+AN  - 28991892
+AU  - Aibar, S.
+AU  - González-Blas, C. B.
+AU  - Moerman, T.
+AU  - Huynh-Thu, V. A.
+AU  - Imrichova, H.
+AU  - Hulselmans, G.
+AU  - Rambow, F.
+AU  - Marine, J. C.
+AU  - Geurts, P.
+AU  - Aerts, J.
+AU  - van den Oord, J.
+AU  - Atak, Z. K.
+AU  - Wouters, J.
+AU  - Aerts, S.
+C1  - Competing financial interests The authors declare no competing financial interests.
+C2  - PMC5937676
+C6  - EMS74166
+DA  - Nov
+DO  - 10.1038/nmeth.4463
+DP  - Nlm
+ET  - 20171009
+IS  - 11
+KW  - Algorithms
+Animals
+Brain/metabolism
+Cluster Analysis
+Gene Expression Profiling
+*Gene Regulatory Networks
+Humans
+Mice
+*Single-Cell Analysis
+LA  - eng
+N1  - 1548-7105 Aibar, Sara Orcid: 0000-0001-6104-7134 González-Blas, Carmen Bravo Orcid: 0000-0003-0973-9410 Moerman, Thomas Orcid: 0000-0003-2445-1001 Huynh-Thu, Vân Anh Imrichova, Hana Orcid: 0000-0003-0385-1823 Hulselmans, Gert Orcid: 0000-0003-2205-1899 Rambow, Florian Marine, Jean-Christophe Geurts, Pierre Aerts, Jan Orcid: 0000-0002-6416-2717 van den Oord, Joost Atak, Zeynep Kalender Orcid: 0000-0003-4761-8169 Wouters, Jasper Orcid: 0000-0002-7129-2990 Aerts, Stein Orcid: 0000-0002-8006-0315 724226/ERC_/European Research Council/International Journal Article United States 2017/10/11 Nat Methods. 2017 Nov;14(11):1083-1086. doi: 10.1038/nmeth.4463. Epub 2017 Oct 9.
+PY  - 2017
+SN  - 1548-7091 (Print) 1548-7091
+SP  - 1083-1086
+ST  - SCENIC: single-cell regulatory network inference and clustering
+T2  - Nat Methods
+TI  - SCENIC: single-cell regulatory network inference and clustering
+VL  - 14
+ID  - 2792
+ER  - 
+
+TY  - JOUR
+AB  - We present SCENIC, a computational method for simultaneous gene regulatory network reconstruction and cell-state identification from single-cell RNA-seq data (http://scenic.aertslab.org). On a compendium of single-cell data from tumors and brain, we demonstrate that cis-regulatory analysis can be exploited to guide the identification of transcription factors and cell states. SCENIC provides critical biological insights into the mechanisms driving cellular heterogeneity.
+AD  - VIB Center for Brain & Disease Research, Laboratory of Computational Biology, Leuven, Belgium.
+AN  - 28991892
+AU  - Aibar, S.
+AU  - González-Blas, C. B.
+AU  - Moerman, T.
+AU  - Huynh-Thu, V. A.
+AU  - Imrichova, H.
+AU  - Hulselmans, G.
+AU  - Rambow, F.
+AU  - Marine, J. C.
+AU  - Geurts, P.
+AU  - Aerts, J.
+AU  - van den Oord, J.
+AU  - Atak, Z. K.
+AU  - Wouters, J.
+AU  - Aerts, S.
+C1  - Competing financial interests The authors declare no competing financial interests.
+C2  - PMC5937676
+C6  - EMS74166
+DA  - Nov
+DO  - 10.1038/nmeth.4463
+DP  - Nlm
+ET  - 20171009
+IS  - 11
+KW  - Algorithms
+Animals
+Brain/metabolism
+Cluster Analysis
+Gene Expression Profiling
+*Gene Regulatory Networks
+Humans
+Mice
+*Single-Cell Analysis
+LA  - eng
+N1  - 1548-7105 Aibar, Sara Orcid: 0000-0001-6104-7134 González-Blas, Carmen Bravo Orcid: 0000-0003-0973-9410 Moerman, Thomas Orcid: 0000-0003-2445-1001 Huynh-Thu, Vân Anh Imrichova, Hana Orcid: 0000-0003-0385-1823 Hulselmans, Gert Orcid: 0000-0003-2205-1899 Rambow, Florian Marine, Jean-Christophe Geurts, Pierre Aerts, Jan Orcid: 0000-0002-6416-2717 van den Oord, Joost Atak, Zeynep Kalender Orcid: 0000-0003-4761-8169 Wouters, Jasper Orcid: 0000-0002-7129-2990 Aerts, Stein Orcid: 0000-0002-8006-0315 724226/ERC_/European Research Council/International Journal Article United States 2017/10/11 Nat Methods. 2017 Nov;14(11):1083-1086. doi: 10.1038/nmeth.4463. Epub 2017 Oct 9.
+PY  - 2017
+SN  - 1548-7091 (Print) 1548-7091
+SP  - 1083-1086
+ST  - SCENIC: single-cell regulatory network inference and clustering
+T2  - Nat Methods
+TI  - SCENIC: single-cell regulatory network inference and clustering
+VL  - 14
+ID  - 2793
+ER  - 
+
+TY  - JOUR
+AB  - Joint profiling of chromatin accessibility and gene expression in individual cells provides an opportunity to decipher enhancer-driven gene regulatory networks (GRNs). Here we present a method for the inference of enhancer-driven GRNs, called SCENIC+. SCENIC+ predicts genomic enhancers along with candidate upstream transcription factors (TFs) and links these enhancers to candidate target genes. To improve both recall and precision of TF identification, we curated and clustered a motif collection with more than 30,000 motifs. We benchmarked SCENIC+ on diverse datasets from different species, including human peripheral blood mononuclear cells, ENCODE cell lines, melanoma cell states and Drosophila retinal development. Next, we exploit SCENIC+ predictions to study conserved TFs, enhancers and GRNs between human and mouse cell types in the cerebral cortex. Finally, we use SCENIC+ to study the dynamics of gene regulation along differentiation trajectories and the effect of TF perturbations on cell state. SCENIC+ is available at scenicplus.readthedocs.io .
+AD  - VIB Center for Brain & Disease Research, Leuven, Belgium. Department of Human Genetics, KU Leuven, Leuven, Belgium. VIB Tech Watch, VIB Headquarters, Ghent, Belgium. VIB Center for Brain & Disease Research, Leuven, Belgium. stein.aerts@kuleuven.be. Department of Human Genetics, KU Leuven, Leuven, Belgium. stein.aerts@kuleuven.be.
+AN  - 37443338
+AU  - Bravo González-Blas, C.
+AU  - De Winter, S.
+AU  - Hulselmans, G.
+AU  - Hecker, N.
+AU  - Matetovici, I.
+AU  - Christiaens, V.
+AU  - Poovathingal, S.
+AU  - Wouters, J.
+AU  - Aibar, S.
+AU  - Aerts, S.
+C1  - The authors declare no competing interests.
+C2  - PMC10482700
+DA  - Sep
+DO  - 10.1038/s41592-023-01938-4
+DP  - Nlm
+ET  - 20230713
+IS  - 9
+KW  - Animals
+Humans
+Mice
+*Gene Regulatory Networks
+*Multiomics
+Leukocytes, Mononuclear
+Gene Expression Regulation
+Chromatin/genetics
+Drosophila/genetics
+Enhancer Elements, Genetic
+LA  - eng
+N1  - 1548-7105 Bravo González-Blas, Carmen De Winter, Seppe Orcid: 0000-0001-7907-1247 Hulselmans, Gert Hecker, Nikolai Orcid: 0000-0003-1693-4257 Matetovici, Irina Orcid: 0000-0002-4873-0040 Christiaens, Valerie Poovathingal, Suresh Wouters, Jasper Orcid: 0000-0002-7129-2990 Aibar, Sara Aerts, Stein Orcid: 0000-0002-8006-0315 Journal Article Research Support, Non-U.S. Gov't United States 2023/07/14 Nat Methods. 2023 Sep;20(9):1355-1367. doi: 10.1038/s41592-023-01938-4. Epub 2023 Jul 13.
+PY  - 2023
+SN  - 1548-7091 (Print) 1548-7091
+SP  - 1355-1367
+ST  - SCENIC+: single-cell multiomic inference of enhancers and gene regulatory networks
+T2  - Nat Methods
+TI  - SCENIC+: single-cell multiomic inference of enhancers and gene regulatory networks
+VL  - 20
+ID  - 2797
+ER  - 
+
+TY  - JOUR
+AB  - Accurately modeling cellular response to perturbations is a central goal of computational biology. While such modeling has been based on statistical, mechanistic and machine learning models in specific settings, no generalization of predictions to phenomena absent from training data (out-of-sample) has yet been demonstrated. Here, we present scGen (https://github.com/theislab/scgen), a model combining variational autoencoders and latent space vector arithmetics for high-dimensional single-cell gene expression data. We show that scGen accurately models perturbation and infection response of cells across cell types, studies and species. In particular, we demonstrate that scGen learns cell-type and species-specific responses implying that it captures features that distinguish responding from non-responding genes and cells. With the upcoming availability of large-scale atlases of organs in a healthy state, we envision scGen to become a tool for experimental design through in silico screening of perturbation response in the context of disease and drug treatment.
+AD  - Helmholtz Zentrum München - German Research Center for Environmental Health, Institute of Computational Biology, Neuherberg, Germany. School of Life Sciences Weihenstephan, Technical University of Munich, Munich, Germany. Helmholtz Zentrum München - German Research Center for Environmental Health, Institute of Computational Biology, Neuherberg, Germany. alex.wolf@helmholtz-muenchen.de. Helmholtz Zentrum München - German Research Center for Environmental Health, Institute of Computational Biology, Neuherberg, Germany. fabian.theis@helmholtz-muenchen.de. School of Life Sciences Weihenstephan, Technical University of Munich, Munich, Germany. fabian.theis@helmholtz-muenchen.de. Department of Mathematics, Technical University of Munich, Munich, Germany. fabian.theis@helmholtz-muenchen.de.
+AN  - 31363220
+AU  - Lotfollahi, M.
+AU  - Wolf, F. A.
+AU  - Theis, F. J.
+DA  - Aug
+DO  - 10.1038/s41592-019-0494-8
+DP  - Nlm
+ET  - 20190729
+IS  - 8
+KW  - *Algorithms
+Animals
+Computational Biology/*methods
+Computer Simulation
+Gene Expression Profiling
+Humans
+Leukocytes, Mononuclear/cytology/*metabolism
+*Machine Learning
+Mice
+Phagocytes/cytology/*metabolism
+Single-Cell Analysis/*methods
+Species Specificity
+*Transcriptome
+LA  - eng
+N1  - 1548-7105 Lotfollahi, Mohammad Orcid: 0000-0001-6858-7985 Wolf, F Alexander Orcid: 0000-0002-8760-7838 Theis, Fabian J Orcid: 0000-0002-2419-1943 Journal Article Research Support, Non-U.S. Gov't United States 2019/08/01 Nat Methods. 2019 Aug;16(8):715-721. doi: 10.1038/s41592-019-0494-8. Epub 2019 Jul 29.
+PY  - 2019
+SN  - 1548-7091
+SP  - 715-721
+ST  - scGen predicts single-cell perturbation responses
+T2  - Nat Methods
+TI  - scGen predicts single-cell perturbation responses
+VL  - 16
+ID  - 2821
+ER  - 
+
+TY  - JOUR
+AB  - Generative pretrained models have achieved remarkable success in various domains such as language and computer vision. Specifically, the combination of large-scale diverse datasets and pretrained transformers has emerged as a promising approach for developing foundation models. Drawing parallels between language and cellular biology (in which texts comprise words; similarly, cells are defined by genes), our study probes the applicability of foundation models to advance cellular biology and genetic research. Using burgeoning single-cell sequencing data, we have constructed a foundation model for single-cell biology, scGPT, based on a generative pretrained transformer across a repository of over 33 million cells. Our findings illustrate that scGPT effectively distills critical biological insights concerning genes and cells. Through further adaptation of transfer learning, scGPT can be optimized to achieve superior performance across diverse downstream applications. This includes tasks such as cell type annotation, multi-batch integration, multi-omic integration, perturbation response prediction and gene network inference.
+AD  - Peter Munk Cardiac Centre, University Health Network, Toronto, Ontartio, Canada. Department of Computer Science, University of Toronto, Toronto, Ontario, Canada. Vector Institute, Toronto, Ontario, Canada. Department of Medical Biophysics, University of Toronto, Toronto, Ontario, Canada. Microsoft Research, Redmond, WA, USA. Peter Munk Cardiac Centre, University Health Network, Toronto, Ontartio, Canada. bowang@vectorinstitute.ai. Department of Computer Science, University of Toronto, Toronto, Ontario, Canada. bowang@vectorinstitute.ai. Vector Institute, Toronto, Ontario, Canada. bowang@vectorinstitute.ai. Department of Medical Biophysics, University of Toronto, Toronto, Ontario, Canada. bowang@vectorinstitute.ai. Department of Laboratory Medicine and Pathobiology, University of Toronto, Toronto, Ontario, Canada. bowang@vectorinstitute.ai.
+AN  - 38409223
+AU  - Cui, H.
+AU  - Wang, C.
+AU  - Maan, H.
+AU  - Pang, K.
+AU  - Luo, F.
+AU  - Duan, N.
+AU  - Wang, B.
+DA  - Aug
+DO  - 10.1038/s41592-024-02201-0
+DP  - Nlm
+ET  - 20240226
+IS  - 8
+KW  - *Single-Cell Analysis/methods
+Humans
+Computational Biology/methods
+Artificial Intelligence
+Gene Regulatory Networks
+Algorithms
+Multiomics
+LA  - eng
+N1  - 1548-7105 Cui, Haotian Orcid: 0000-0001-8119-9485 Wang, Chloe Maan, Hassaan Orcid: 0000-0002-3830-7177 Pang, Kuan Orcid: 0000-0003-3338-1738 Luo, Fengning Duan, Nan Orcid: 0000-0002-3387-4674 Wang, Bo Orcid: 0000-0002-9620-3413 RGPIN-2020-06189/Canadian Network for Research and Innovation in Machining Technology, Natural Sciences and Engineering Research Council of Canada (NSERC Canadian Network for Research and Innovation in Machining Technology)/ DGECR-2020-00294/Canadian Network for Research and Innovation in Machining Technology, Natural Sciences and Engineering Research Council of Canada (NSERC Canadian Network for Research and Innovation in Machining Technology)/ Doctoral Fellowship/Canadian Network for Research and Innovation in Machining Technology, Natural Sciences and Engineering Research Council of Canada (NSERC Canadian Network for Research and Innovation in Machining Technology)/ Peter Munk Cardiac Centre AI Fund/University Health Network (UHN)/ Journal Article United States 2024/02/27 Nat Methods. 2024 Aug;21(8):1470-1480. doi: 10.1038/s41592-024-02201-0. Epub 2024 Feb 26.
+PY  - 2024
+SN  - 1548-7091
+SP  - 1470-1480
+ST  - scGPT: toward building a foundation model for single-cell multi-omics using generative AI
+T2  - Nat Methods
+TI  - scGPT: toward building a foundation model for single-cell multi-omics using generative AI
+VL  - 21
+ID  - 2800
+ER  - 
+
+TY  - JOUR
+AB  - Analysis across a growing number of single-cell perturbation datasets is hampered by poor data interoperability. To facilitate development and benchmarking of computational methods, we collect a set of 44 publicly available single-cell perturbation-response datasets with molecular readouts, including transcriptomics, proteomics and epigenomics. We apply uniform quality control pipelines and harmonize feature annotations. The resulting information resource, scPerturb, enables development and testing of computational methods, and facilitates comparison and integration across datasets. We describe energy statistics (E-statistics) for quantification of perturbation effects and significance testing, and demonstrate E-distance as a general distance measure between sets of single-cell expression profiles. We illustrate the application of E-statistics for quantifying similarity and efficacy of perturbations. The perturbation-response datasets and E-statistics computation software are publicly available at scperturb.org. This work provides an information resource for researchers working with single-cell perturbation data and recommendations for experimental design, including optimal cell counts and read depth.
+AD  - Institute of Pathology, Charité - Universitätsmedizin Berlin, Corporate Member of Freie Universität Berlin and Humboldt-Universität, Berlin, Germany. stefan.peidli@embl.de. Institute of Biology, Humboldt-Universität, Berlin, Germany. stefan.peidli@embl.de. Department of Systems Biology, Harvard Medical School, Boston, MA, USA. Departments of Cell Biology and Systems Biology, Harvard Medical School, Boston, MA, USA. Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA. Broad Institute, Cambridge, MA, USA. Relation Therapeutics, London, UK. Institute of Biology, Humboldt-Universität, Berlin, Germany. Institute for Computer Science, Humboldt-Universität zu Berlin, Berlin, Germany. Centre for Regenerative Medicine, University of Edinburgh, Edinburgh, UK. Departments of Cell Biology and Systems Biology, Harvard Medical School, Boston, MA, USA. augustin@nih.gov. Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA. augustin@nih.gov. Broad Institute, Cambridge, MA, USA. augustin@nih.gov. Computational Biology Branch, National Library of Medicine and Developmental Therapeutics Branch, National Cancer Institute, Bethesda, MD, USA. augustin@nih.gov. Institute of Pathology, Charité - Universitätsmedizin Berlin, Corporate Member of Freie Universität Berlin and Humboldt-Universität, Berlin, Germany. nils.bluethgen@charite.de. Institute of Biology, Humboldt-Universität, Berlin, Germany. nils.bluethgen@charite.de. Departments of Cell Biology and Systems Biology, Harvard Medical School, Boston, MA, USA. sander.research@gmail.com. Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA. sander.research@gmail.com. Broad Institute, Cambridge, MA, USA. sander.research@gmail.com.
+AN  - 38279009
+AU  - Peidli, S.
+AU  - Green, T. D.
+AU  - Shen, C.
+AU  - Gross, T.
+AU  - Min, J.
+AU  - Garda, S.
+AU  - Yuan, B.
+AU  - Schumacher, L. J.
+AU  - Taylor-King, J. P.
+AU  - Marks, D. S.
+AU  - Luna, A.
+AU  - Blüthgen, N.
+AU  - Sander, C.
+C2  - PMC12220817
+C6  - NIHMS2078751
+DA  - Mar
+DO  - 10.1038/s41592-023-02144-y
+DP  - Nlm
+ET  - 20240126
+IS  - 3
+KW  - *Software
+*Proteomics
+Gene Expression Profiling/methods
+Epigenomics
+Single-Cell Analysis
+LA  - eng
+N1  - 1548-7105 Peidli, Stefan Orcid: 0000-0002-4257-8690 Green, Tessa D Shen, Ciyue Gross, Torsten Min, Joseph Garda, Samuele Yuan, Bo Orcid: 0000-0002-9548-2588 Schumacher, Linus J Orcid: 0000-0003-0797-3406 Taylor-King, Jake P Orcid: 0000-0002-1025-0041 Marks, Debora S Orcid: 0000-0001-9388-2281 Luna, Augustin Orcid: 0000-0001-5709-371x Blüthgen, Nils Orcid: 0000-0002-0171-7447 Sander, Chris Orcid: 0000-0001-6059-6270 WT_/Wellcome Trust/United Kingdom P41 GM103504/GM/NIGMS NIH HHS/United States ZIA LM240126/ImNIH/Intramural NIH HHS/United States RTG2424/Deutsche Forschungsgemeinschaft (German Research Foundation)/ Journal Article United States 2024/01/27 Nat Methods. 2024 Mar;21(3):531-540. doi: 10.1038/s41592-023-02144-y. Epub 2024 Jan 26.
+PY  - 2024
+SN  - 1548-7091 (Print) 1548-7091
+SP  - 531-540
+ST  - scPerturb: harmonized single-cell perturbation data
+T2  - Nat Methods
+TI  - scPerturb: harmonized single-cell perturbation data
+VL  - 21
+ID  - 2825
+ER  - 
+
+TY  - JOUR
+AB  - Ischemic stroke (IS) is a detrimental neurological disease with limited treatments options. It has been challenging to define the roles of brain cell subsets in IS onset and progression due to cellular heterogeneity in the CNS. Here, we employed single-cell RNA sequencing (scRNA-seq) to comprehensively map the cell populations in the mouse model of MCAO (middle cerebral artery occlusion). We identified 17 principal brain clusters with cell-type specific gene expression patterns as well as specific cell subpopulations and their functions in various pathways. The CNS inflammation triggered upregulation of key cell type-specific genes unpublished before. Notably, microglia displayed a cell differentiation diversity after stroke among its five distinct subtypes. Importantly, we found the potential trajectory branches of the monocytes/macrophage's subsets. Finally, we also identified distinct subclusters among brain vasculature cells, ependymal cells and other glia cells. Overall, scRNA-seq revealed the precise transcriptional changes during neuroinflammation at the single-cell level, opening up a new field for exploration of the disease mechanisms and drug discovery in stroke based on the cell-subtype specific molecules.
+AD  - Department of Neurology, Xuanwu Hospital, Capital Medical University, Beijing, China. Department of Neurology, Tianjin Neurological Institute, Tianjin Medical University General Hospital, Tianjin, China.
+AN  - 34496660
+AU  - Zheng, K.
+AU  - Lin, L.
+AU  - Jiang, W.
+AU  - Chen, L.
+AU  - Zhang, X.
+AU  - Zhang, Q.
+AU  - Ren, Y.
+AU  - Hao, J.
+C1  - Declaration of conflicting interests: The author(s) declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
+C2  - PMC8721774
+DA  - Jan
+DO  - 10.1177/0271678x211026770
+DP  - Nlm
+ET  - 20210909
+IS  - 1
+KW  - Animals
+Disease Models, Animal
+Inflammation
+Ischemic Stroke/*metabolism/pathology
+Mice
+*RNA-Seq
+*Single-Cell Analysis
+*Up-Regulation
+Single cell RNA-seq
+cellular heterogeneity
+ischemic stroke
+mouse model
+neuroinflammation
+LA  - eng
+N1  - 1559-7016 Zheng, Kai Lin, Lingmin Jiang, Wei Chen, Lin Zhang, Xiyue Zhang, Qian Ren, Yi Hao, Junwei Journal Article Research Support, Non-U.S. Gov't United States 2021/09/10 J Cereb Blood Flow Metab. 2022 Jan;42(1):56-73. doi: 10.1177/0271678X211026770. Epub 2021 Sep 9.
+PY  - 2022
+SN  - 0271-678X (Print) 0271-678x
+SP  - 56-73
+ST  - Single-cell RNA-seq reveals the transcriptional landscape in ischemic stroke
+T2  - J Cereb Blood Flow Metab
+TI  - Single-cell RNA-seq reveals the transcriptional landscape in ischemic stroke
+VL  - 42
+ID  - 2840
+ER  - 
+
+TY  - JOUR
+AB  - BACKGROUND: Intracerebral hemorrhage leads to significant morbidity and mortality due to primary mechanical and secondary neurotoxic injury to brain parenchyma. Timing of surgical evacuation to ensure optimal outcomes is controversial, with recent evidence suggesting early intervention improves functional outcome. Here, we characterize the impact of blood-induced secondary injury on diverse brain cell types in a scalable organoid model of intracerebral hemorrhage. METHODS: Human neural organoids consisting of excitatory neurons, inhibitory neurons, neural progenitor cells, astrocytes, endothelial cells, and microglia were generated from induced pluripotent stem cell-derived cells and treated with 5% blood for either 6 or 24 hours. Organoids were dissociated and analyzed by single-cell RNA sequencing. RESULTS: Single-cell sequencing of 96 725 cells across 18 organoids resolved intermediate progenitors, neural progenitor cells, microglia, inhibitory neurons, endothelial cells, excitatory neurons, and astrocytes. Twenty-four-hour exposure to blood induced cellular reactivity, whereas 6-hour exposure did not. Intermediate progenitors, endothelial cells, and astrocytes were the most reactive to blood and exhibited gene expression patterns corresponding to astrocyte reactivity, angiogenesis, and progenitor cell ischemic excitotoxicity. Drug repurposing analysis identified neurotransmitter-modulating, vasculature-remodeling, and protein synthesis pathways as potential therapeutic targets, mitigating blood-induced neurotoxicity. CONCLUSIONS: Blood exposure induces transcriptomic changes in a temporal and cell type-specific manner, particularly mediated by astrocyte reactivity, angiogenesis, and impairment of neurogenesis. Early and complete removal of blood after 6 hours of blood exposure mitigates secondary neurotoxicity seen in 24-hour exposure to blood. Transcriptomic signatures of blood-mediated neurotoxicity may potentially be reversed by antiadrenergic, dopamine agonist, and vasodilatory mechanisms.
+AD  - Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, New York, NY (C.S., J.M.V.). Department of Neurosurgery, Mount Sinai Health System, New York, NY (C.S., B.R.S., G.R., C.P.K.). Stem Pharm, Inc, Madison, WI (C.S.L., W.D.R., K.G., K.T.P.).
+AN  - 40905149
+AU  - Seah, C.
+AU  - Schuldt, B. R.
+AU  - Vicari, J. M.
+AU  - Lebakken, C. S.
+AU  - Richards, W. D.
+AU  - Greuel, K.
+AU  - Parham, K. T.
+AU  - Rabinowitz, G.
+AU  - Kellner, C. P.
+C1  - Dr Kellner directs research at Mount Sinai, supported by research grants from Integra, Penumbra, Viz.AI, Siemens, Medtronic, Minnetronix, Longeviti, Irras, ICE Neurosystems, CVAID, Endostream, and Microtransponder; and has equity in Precision Recovery, Borealis, E8, Borvo, and Metis Innovative. Metis Innovative is an investment group that has coordinated investments in Synchron, Proprio, Fluid Biomed, Von Vascular, Precision Recovery, and Phantom Neuro. Dr Lebakken, W.D. Richards, K. Gruel, and K.T. Parham are employees of Stem Pharm and have equity and options in Stem Pharm. Dr Lebakken reports stock options in Stem Pharm, Incorporated; a patent issued for US20220017873A1 Human Pluripotent Stem Cell–Based Models for Predictive Developmental Neural Toxici licensed to Stem Pharm, Incorporated; stock holdings in Stem Pharm, Incorporated; grants from National Institutes of Health to other; a provisional patent for 63/847677 CENTRAL NERVOUS SYSTEM ORGANOIDS; service as Chief Operating Officer for Stem Pharm, Incorporated; employment by Stem Pharm, Incorporated; and securities holdings in Stem Pharm, Incorporated. W.D. Richards reports a patent issued for US20220017873A1 Human Pluripotent Stem Cell-based models for predictive neural toxicity licensed to Stem Pharm, Inc.; a provisional patent for 63/847677 Central Nervous System Organoids; grants from National Institutes of Health to other; and stock options in Stem Pharm, Inc. K. Greuel reports a provisional patent for 63/847677 Central Nervous System Organoids; employment by Stem Pharm, Inc; and a patent issued for US20220017873A1 Human Pluripotent Stem Cell-based models for neural toxicity licensed to Stem Pharm, Inc. K.T. Parham reports a provisional patent for 63/847677 Central Nervous System Organoids; employment by Stem Pharm, Inc; a patent issued for US20220017873A1 Human Pluripotent Stem Cell - Based Models for Predictive Developmental Neurotoxicit licensed to Stem Pharm, Inc; and stock options in Stem Pharm, Inc. The other authors report no conflicts.
+DA  - Nov
+DO  - 10.1161/strokeaha.125.051788
+DP  - Nlm
+ET  - 20250904
+IS  - 11
+KW  - Humans
+*Organoids/metabolism/pathology
+*Cerebral Hemorrhage/pathology/genetics/metabolism
+Single-Cell Analysis/methods
+*Neurons/metabolism/pathology
+Neural Stem Cells/metabolism
+Astrocytes/metabolism
+Endothelial Cells/metabolism
+Induced Pluripotent Stem Cells/metabolism
+astrocytes
+cerebral hemorrhage
+hemorrhagic stroke
+neurons
+organoids
+LA  - eng
+N1  - 1524-4628 Seah, Carina Orcid: 0000-0003-1604-1838 Schuldt, Braxton R Orcid: 0000-0002-1737-707x Vicari, James M Orcid: 0000-0002-4633-9961 Lebakken, Connie S Orcid: 0000-0002-5176-7370 Richards, William D Greuel, Kaylie Parham, Kailyn T Rabinowitz, Grace Orcid: 0000-0002-0494-280x Kellner, Christopher P Orcid: 0000-0003-4604-8205 Journal Article United States 2025/09/04 Stroke. 2025 Nov;56(11):3294-3305. doi: 10.1161/STROKEAHA.125.051788. Epub 2025 Sep 4.
+PY  - 2025
+SN  - 0039-2499
+SP  - 3294-3305
+ST  - Single-Cell Sequencing of Human Neural Organoids in a Model of Intracerebral Hemorrhage Reveals Temporally Dynamic Responses to Blood
+T2  - Stroke
+TI  - Single-Cell Sequencing of Human Neural Organoids in a Model of Intracerebral Hemorrhage Reveals Temporally Dynamic Responses to Blood
+VL  - 56
+ID  - 2832
+ER  - 
+
+TY  - JOUR
+AD  - Department of Neuroscience, Roche Institute of Molecular Biology, Roche Research Center, Nutley, New Jersey 07110.
+AN  - 1903243
+AU  - Morgan, J. I.
+AU  - Curran, T.
+DO  - 10.1146/annurev.ne.14.030191.002225
+DP  - Nlm
+KW  - Animals
+DNA-Binding Proteins/*genetics
+Gene Expression Regulation
+Humans
+Nervous System/*metabolism
+Neuronal Plasticity/genetics
+Proto-Oncogene Proteins/*genetics
+Proto-Oncogene Proteins c-fos
+Proto-Oncogene Proteins c-jun
+Proto-Oncogenes/*genetics
+Transcription Factors/*genetics
+Transcription, Genetic
+LA  - eng
+N1  - Morgan, J I Curran, T Journal Article Review United States 1991/01/01 Annu Rev Neurosci. 1991;14:421-51. doi: 10.1146/annurev.ne.14.030191.002225.
+PY  - 1991
+SN  - 0147-006X (Print) 0147-006x
+SP  - 421-51
+ST  - Stimulus-transcription coupling in the nervous system: involvement of the inducible proto-oncogenes fos and jun
+T2  - Annu Rev Neurosci
+TI  - Stimulus-transcription coupling in the nervous system: involvement of the inducible proto-oncogenes fos and jun
+VL  - 14
+ID  - 2823
+ER  - 
+
+TY  - JOUR
+AB  - The proto-oncogene KRAS is mutated in a wide array of human cancers, most of which are aggressive and respond poorly to standard therapies. Although the identification of specific oncogenes has led to the development of clinically effective, molecularly targeted therapies in some cases, KRAS has remained refractory to this approach. A complementary strategy for targeting KRAS is to identify gene products that, when inhibited, result in cell death only in the presence of an oncogenic allele. Here we have used systematic RNA interference to detect synthetic lethal partners of oncogenic KRAS and found that the non-canonical IkappaB kinase TBK1 was selectively essential in cells that contain mutant KRAS. Suppression of TBK1 induced apoptosis specifically in human cancer cell lines that depend on oncogenic KRAS expression. In these cells, TBK1 activated NF-kappaB anti-apoptotic signals involving c-Rel and BCL-XL (also known as BCL2L1) that were essential for survival, providing mechanistic insights into this synthetic lethal interaction. These observations indicate that TBK1 and NF-kappaB signalling are essential in KRAS mutant tumours, and establish a general approach for the rational identification of co-dependent pathways in cancer.
+AD  - Department of Medical Oncology, Dana-Farber Cancer Institute, 44 Binney Street, Boston, Massachusetts 02115 USA.
+AN  - 19847166
+AU  - Barbie, D. A.
+AU  - Tamayo, P.
+AU  - Boehm, J. S.
+AU  - Kim, S. Y.
+AU  - Moody, S. E.
+AU  - Dunn, I. F.
+AU  - Schinzel, A. C.
+AU  - Sandy, P.
+AU  - Meylan, E.
+AU  - Scholl, C.
+AU  - Fröhling, S.
+AU  - Chan, E. M.
+AU  - Sos, M. L.
+AU  - Michel, K.
+AU  - Mermel, C.
+AU  - Silver, S. J.
+AU  - Weir, B. A.
+AU  - Reiling, J. H.
+AU  - Sheng, Q.
+AU  - Gupta, P. B.
+AU  - Wadlow, R. C.
+AU  - Le, H.
+AU  - Hoersch, S.
+AU  - Wittner, B. S.
+AU  - Ramaswamy, S.
+AU  - Livingston, D. M.
+AU  - Sabatini, D. M.
+AU  - Meyerson, M.
+AU  - Thomas, R. K.
+AU  - Lander, E. S.
+AU  - Mesirov, J. P.
+AU  - Root, D. E.
+AU  - Gilliland, D. G.
+AU  - Jacks, T.
+AU  - Hahn, W. C.
+C2  - PMC2783335
+C6  - NIHMS142035
+DA  - Nov 5
+DO  - 10.1038/nature08460
+DP  - Nlm
+ET  - 20091021
+IS  - 7269
+KW  - Alleles
+Apoptosis
+Cell Line, Tumor
+Cell Survival
+Gene Expression Profiling
+Genes, Lethal
+Genes, ras/*genetics
+Humans
+Lung Neoplasms/genetics/metabolism/pathology
+Neoplasms/genetics/metabolism/pathology
+Oncogene Protein p21(ras)/*genetics/*metabolism
+Protein Serine-Threonine Kinases/antagonists & inhibitors/*metabolism
+Proto-Oncogene Mas
+Proto-Oncogene Proteins c-rel/metabolism
+*RNA Interference
+Signal Transduction
+bcl-X Protein/metabolism
+LA  - eng
+N1  - 1476-4687 Barbie, David A Tamayo, Pablo Boehm, Jesse S Kim, So Young Moody, Susan E Dunn, Ian F Schinzel, Anna C Sandy, Peter Meylan, Etienne Scholl, Claudia Fröhling, Stefan Chan, Edmond M Sos, Martin L Michel, Kathrin Mermel, Craig Silver, Serena J Weir, Barbara A Reiling, Jan H Sheng, Qing Gupta, Piyush B Wadlow, Raymond C Le, Hanh Hoersch, Sebastian Wittner, Ben S Ramaswamy, Sridhar Livingston, David M Sabatini, David M Meyerson, Matthew Thomas, Roman K Lander, Eric S Mesirov, Jill P Root, David E Gilliland, D Gary Jacks, Tyler Hahn, William C R01 CA103866/CA/NCI NIH HHS/United States R33 CA128625/CA/NCI NIH HHS/United States T32 GM007753/GM/NIGMS NIH HHS/United States T32 CA009172/CA/NCI NIH HHS/United States R01 CA130988/CA/NCI NIH HHS/United States T32 CA09172-33/CA/NCI NIH HHS/United States R01 CA129105/CA/NCI NIH HHS/United States Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, Non-P.H.S. England 2009/10/23 Nature. 2009 Nov 5;462(7269):108-12. doi: 10.1038/nature08460. Epub 2009 Oct 21.
+PY  - 2009
+SN  - 0028-0836 (Print) 0028-0836
+SP  - 108-12
+ST  - Systematic RNA interference reveals that oncogenic KRAS-driven cancers require TBK1
+T2  - Nature
+TI  - Systematic RNA interference reveals that oncogenic KRAS-driven cancers require TBK1
+VL  - 462
+ID  - 2794
+ER  - 
+
+TY  - JOUR
+AB  - International efforts have yielded extensive single-cell time-series atlas datasets, such as those on mouse embryogenesis, providing a reference for mapping disease models across biomedical research. However, effectively using such data for temporal analysis of individual datasets is challenging due to the intricate nature of cell states and the tight coupling between time stamps and experimental batches. Here we introduce TemporalVAE, a deep generative model in a dual-objective setting that infers the biological time of each cell from a compressed latent space, even in a zero-shot setting. With a mouse development atlas, we demonstrated its scalability with millions of cells, accuracy in atlas-based cell staging across platforms and interpretability by identifying temporally sensitive genes with in silico perturbation. TemporalVAE effectively stages cells during human peri-implantation under both in vivo and in vitro conditions, and supports cross-primate comparisons among human, cynomolgus and marmoset embryos, highlighting its potential for broad biomedical applications.
+AD  - School of Biomedical Sciences, The University of Hong Kong, Hong Kong SAR, China. School of Artificial Intelligence, Jilin University, Changchun, China. InnoHK-Centre for Translational Stem Cell Biology, Hong Kong SAR, China. Wellcome-MRC Cambridge Stem Cell Institute, University of Cambridge, Cambridge, UK. School of Artificial Intelligence, Jilin University, Changchun, China. yichang@jlu.edu.cn. Shenzhen Key Laboratory of Fertility Regulation, Reproductive Medicine Center, The University of Hong Kong-Shenzhen Hospital, Shenzhen, China. caodd@hku-szh.org. School of Biomedical Sciences, The University of Hong Kong, Hong Kong SAR, China. yuanhua@hku.hk. InnoHK-Centre for Translational Stem Cell Biology, Hong Kong SAR, China. yuanhua@hku.hk. Department of Statistics and Actuarial Science, The University of Hong Kong, Hong Kong SAR, China. yuanhua@hku.hk.
+AN  - 41152557
+AU  - Liu, Y.
+AU  - Cai, F.
+AU  - Barile, M.
+AU  - Chang, Y.
+AU  - Cao, D.
+AU  - Huang, Y.
+C1  - Competing interests: The authors declare no competing interests.
+DA  - Nov
+DO  - 10.1038/s41556-025-01787-7
+DP  - Nlm
+ET  - 20251028
+IS  - 11
+KW  - Animals
+*Single-Cell Analysis/methods
+*Embryonic Development/genetics
+Humans
+Mice
+*Transcriptome/genetics
+Gene Expression Regulation, Developmental
+Embryo, Mammalian/metabolism/cytology
+Female
+Gene Expression Profiling/methods
+Callithrix
+Time Factors
+LA  - eng
+N1  - 1476-4679 Liu, Yijun Orcid: 0000-0001-7752-1611 Cai, Fangxin Barile, Melania Chang, Yi Orcid: 0000-0003-2697-8093 Cao, Dandan Orcid: 0000-0003-2899-8813 Huang, Yuanhua Orcid: 0000-0003-3124-9186 Journal Article England 2025/10/29 Nat Cell Biol. 2025 Nov;27(11):1982-1992. doi: 10.1038/s41556-025-01787-7. Epub 2025 Oct 28.
+PY  - 2025
+SN  - 1465-7392
+SP  - 1982-1992
+ST  - TemporalVAE: atlas-assisted temporal mapping of time-series single-cell transcriptomes during embryogenesis
+T2  - Nat Cell Biol
+TI  - TemporalVAE: atlas-assisted temporal mapping of time-series single-cell transcriptomes during embryogenesis
+VL  - 27
+ID  - 2819
+ER  - 
+
+TY  - JOUR
+AB  - Sox10 is a high-mobility-group transcriptional regulator in early neural crest. Without Sox10, no glia develop throughout the peripheral nervous system. Here we show that Sox10 is restricted in the central nervous system to myelin-forming oligodendroglia. In Sox10-deficient mice progenitors develop, but terminal differentiation is disrupted. No myelin was generated upon transplantation of Sox10-deficient neural stem cells into wild-type hosts showing the permanent, cell-autonomous nature of the defect. Sox10 directly regulates myelin gene expression in oligodendrocytes, but does not control erbB3 expression as in peripheral glia. Sox10 thus functions in peripheral and central glia at different stages and through different mechanisms.
+AD  - Institut für Biochemie, Universität Erlangen-Nürnberg, 91054 Erlangen, Germany.
+AN  - 11799060
+AU  - Stolt, C. C.
+AU  - Rehberg, S.
+AU  - Ader, M.
+AU  - Lommes, P.
+AU  - Riethmacher, D.
+AU  - Schachner, M.
+AU  - Bartsch, U.
+AU  - Wegner, M.
+C2  - PMC155320
+DA  - Jan 15
+DO  - 10.1101/gad.215802
+DP  - Nlm
+IS  - 2
+KW  - Animals
+Cell Differentiation/*physiology
+DNA-Binding Proteins/genetics/*physiology
+Genotype
+High Mobility Group Proteins/genetics/*physiology
+Mice
+Mice, Inbred C57BL
+Mutation
+Oligodendroglia/*cytology
+SOXE Transcription Factors
+Transcription Factors
+LA  - eng
+N1  - Stolt, C Claus Rehberg, Stephan Ader, Marius Lommes, Petra Riethmacher, Dieter Schachner, Melitta Bartsch, Udo Wegner, Michael Journal Article Research Support, Non-U.S. Gov't United States 2002/01/19 Genes Dev. 2002 Jan 15;16(2):165-70. doi: 10.1101/gad.215802.
+PY  - 2002
+SN  - 0890-9369 (Print) 0890-9369
+SP  - 165-70
+ST  - Terminal differentiation of myelin-forming oligodendrocytes depends on the transcription factor Sox10
+T2  - Genes Dev
+TI  - Terminal differentiation of myelin-forming oligodendrocytes depends on the transcription factor Sox10
+VL  - 16
+ID  - 2833
+ER  - 
+
+TY  - JOUR
+AB  - Sox10 is a high-mobility-group transcriptional regulator in early neural crest. Without Sox10, no glia develop throughout the peripheral nervous system. Here we show that Sox10 is restricted in the central nervous system to myelin-forming oligodendroglia. In Sox10-deficient mice progenitors develop, but terminal differentiation is disrupted. No myelin was generated upon transplantation of Sox10-deficient neural stem cells into wild-type hosts showing the permanent, cell-autonomous nature of the defect. Sox10 directly regulates myelin gene expression in oligodendrocytes, but does not control erbB3 expression as in peripheral glia. Sox10 thus functions in peripheral and central glia at different stages and through different mechanisms.
+AD  - Institut für Biochemie, Universität Erlangen-Nürnberg, 91054 Erlangen, Germany.
+AN  - 11799060
+AU  - Stolt, C. C.
+AU  - Rehberg, S.
+AU  - Ader, M.
+AU  - Lommes, P.
+AU  - Riethmacher, D.
+AU  - Schachner, M.
+AU  - Bartsch, U.
+AU  - Wegner, M.
+C2  - PMC155320
+DA  - Jan 15
+DO  - 10.1101/gad.215802
+DP  - NLM
+IS  - 2
+KW  - Animals
+Cell Differentiation/*physiology
+DNA-Binding Proteins/genetics/*physiology
+Genotype
+High Mobility Group Proteins/genetics/*physiology
+Mice
+Mice, Inbred C57BL
+Mutation
+Oligodendroglia/*cytology
+SOXE Transcription Factors
+Transcription Factors
+LA  - eng
+N1  - Stolt, C Claus
+Rehberg, Stephan
+Ader, Marius
+Lommes, Petra
+Riethmacher, Dieter
+Schachner, Melitta
+Bartsch, Udo
+Wegner, Michael
+Journal Article
+Research Support, Non-U.S. Gov't
+United States
+2002/01/19
+Genes Dev. 2002 Jan 15;16(2):165-70. doi: 10.1101/gad.215802.
+PY  - 2002
+SN  - 0890-9369 (Print)
+0890-9369
+SP  - 165-70
+ST  - Terminal differentiation of myelin-forming oligodendrocytes depends on the transcription factor Sox10
+T2  - Genes Dev
+TI  - Terminal differentiation of myelin-forming oligodendrocytes depends on the transcription factor Sox10
+VL  - 16
+ID  - 2841
+ER  - 
+
+TY  - JOUR
+AB  - Myelin-forming oligodendrocytes in the vertebrate nervous system co-express the transcription factor Sox10 and its paralog Sox8. While Sox10 plays crucial roles throughout all stages of oligodendrocyte development, including terminal differentiation, the loss of Sox8 results in only mild and transient perturbations. Here, we aimed to elucidate the roles and interrelationships of these transcription factors in fully differentiated oligodendrocytes and myelin maintenance in adults. For that purpose, we conducted targeted deletions of Sox10, Sox8, or both in the brains of two-month-old mice. Three weeks post-deletion, none of the resulting mouse mutants exhibited significant alterations in oligodendrocyte numbers, myelin sheath counts, myelin ultrastructure, or myelin protein levels in the corpus callosum, despite efficient gene inactivation. However, differences were observed in the myelin gene expression in mice with Sox10 or combined Sox8/Sox10 deletion. RNA-sequencing analysis on dissected corpus callosum confirmed substantial alterations in the oligodendrocyte expression profile in mice with combined deletion and more subtle changes in mice with Sox10 deletion alone. Notably, Sox8 deletion did not affect any aspects of the expression profile related to the differentiated state of oligodendrocytes or myelin integrity. These findings extend our understanding of the roles of Sox8 and Sox10 in oligodendrocytes into adulthood and have important implications for the functional relationship between the paralogs and the underlying molecular mechanisms.
+AD  - Institut für Biochemie, Friedrich-Alexander-Universität Erlangen-Nürnberg, D91054 Erlangen, Germany. Department of Ophthalmology, Friedrich-Alexander-Universität Erlangen-Nürnberg, D91054 Erlangen, Germany. Department of Surgery, Division of Orthopaedic Surgery, Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+AN  - 39201442
+AU  - Jörg, L. M.
+AU  - Schlötzer-Schrehardt, U.
+AU  - Lefebvre, V.
+AU  - Sock, E.
+AU  - Wegner, M.
+C1  - The authors declare that there are no conflicts of interest.
+C2  - PMC11354551
+DA  - Aug 11
+DO  - 10.3390/ijms25168754
+DP  - Nlm
+ET  - 20240811
+IS  - 16
+KW  - Animals
+*SOXE Transcription Factors/metabolism/genetics
+*Oligodendroglia/metabolism/cytology
+Mice
+*Myelin Sheath/metabolism
+*Cell Differentiation/genetics
+Corpus Callosum/metabolism
+Mice, Knockout
+SOXC Transcription Factors/metabolism/genetics
+Sox proteins
+functional redundancy
+glia
+myelin
+transcriptional control
+LA  - eng
+N1  - 1422-0067 Jörg, Lisa Mirja Schlötzer-Schrehardt, Ursula Orcid: 0000-0001-8423-7395 Lefebvre, Véronique Orcid: 0000-0003-2225-8267 Sock, Elisabeth Orcid: 0000-0001-9925-3136 Wegner, Michael Orcid: 0000-0002-4586-3294 R01 AR072649/AR/NIAMS NIH HHS/United States 270949263/GRK2162/Deutsche Forschungsgemeinschaft/ R01 AR72649/AR/NIAMS NIH HHS/United States Journal Article Switzerland 2024/08/31 Int J Mol Sci. 2024 Aug 11;25(16):8754. doi: 10.3390/ijms25168754.
+PY  - 2024
+SN  - 1422-0067
+ST  - Transcription Factors Sox8 and Sox10 Contribute with Different Importance to the Maintenance of Mature Oligodendrocytes
+T2  - Int J Mol Sci
+TI  - Transcription Factors Sox8 and Sox10 Contribute with Different Importance to the Maintenance of Mature Oligodendrocytes
+VL  - 25
+ID  - 2815
+ER  - 
+
+TY  - JOUR
+AB  - Myelin-forming oligodendrocytes in the vertebrate nervous system co-express the transcription factor Sox10 and its paralog Sox8. While Sox10 plays crucial roles throughout all stages of oligodendrocyte development, including terminal differentiation, the loss of Sox8 results in only mild and transient perturbations. Here, we aimed to elucidate the roles and interrelationships of these transcription factors in fully differentiated oligodendrocytes and myelin maintenance in adults. For that purpose, we conducted targeted deletions of Sox10, Sox8, or both in the brains of two-month-old mice. Three weeks post-deletion, none of the resulting mouse mutants exhibited significant alterations in oligodendrocyte numbers, myelin sheath counts, myelin ultrastructure, or myelin protein levels in the corpus callosum, despite efficient gene inactivation. However, differences were observed in the myelin gene expression in mice with Sox10 or combined Sox8/Sox10 deletion. RNA-sequencing analysis on dissected corpus callosum confirmed substantial alterations in the oligodendrocyte expression profile in mice with combined deletion and more subtle changes in mice with Sox10 deletion alone. Notably, Sox8 deletion did not affect any aspects of the expression profile related to the differentiated state of oligodendrocytes or myelin integrity. These findings extend our understanding of the roles of Sox8 and Sox10 in oligodendrocytes into adulthood and have important implications for the functional relationship between the paralogs and the underlying molecular mechanisms.
+AD  - Institut für Biochemie, Friedrich-Alexander-Universität Erlangen-Nürnberg, D91054 Erlangen, Germany.
+Department of Ophthalmology, Friedrich-Alexander-Universität Erlangen-Nürnberg, D91054 Erlangen, Germany.
+Department of Surgery, Division of Orthopaedic Surgery, Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+AN  - 39201442
+AU  - Jörg, L. M.
+AU  - Schlötzer-Schrehardt, U.
+AU  - Lefebvre, V.
+AU  - Sock, E.
+AU  - Wegner, M.
+C1  - The authors declare that there are no conflicts of interest.
+C2  - PMC11354551
+DA  - Aug 11
+DO  - 10.3390/ijms25168754
+DP  - NLM
+ET  - 20240811
+IS  - 16
+KW  - Animals
+*SOXE Transcription Factors/metabolism/genetics
+*Oligodendroglia/metabolism/cytology
+Mice
+*Myelin Sheath/metabolism
+*Cell Differentiation/genetics
+Corpus Callosum/metabolism
+Mice, Knockout
+SOXC Transcription Factors/metabolism/genetics
+Sox proteins
+functional redundancy
+glia
+myelin
+transcriptional control
+LA  - eng
+N1  - 1422-0067
+Jörg, Lisa Mirja
+Schlötzer-Schrehardt, Ursula
+Orcid: 0000-0001-8423-7395
+Lefebvre, Véronique
+Orcid: 0000-0003-2225-8267
+Sock, Elisabeth
+Orcid: 0000-0001-9925-3136
+Wegner, Michael
+Orcid: 0000-0002-4586-3294
+R01 AR072649/AR/NIAMS NIH HHS/United States
+270949263/GRK2162/Deutsche Forschungsgemeinschaft/
+R01 AR72649/AR/NIAMS NIH HHS/United States
+Journal Article
+Switzerland
+2024/08/31
+Int J Mol Sci. 2024 Aug 11;25(16):8754. doi: 10.3390/ijms25168754.
+PY  - 2024
+SN  - 1422-0067
+ST  - Transcription Factors Sox8 and Sox10 Contribute with Different Importance to the Maintenance of Mature Oligodendrocytes
+T2  - Int J Mol Sci
+TI  - Transcription Factors Sox8 and Sox10 Contribute with Different Importance to the Maintenance of Mature Oligodendrocytes
+VL  - 25
+ID  - 2843
+ER  - 
+
