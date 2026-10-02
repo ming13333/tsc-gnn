@@ -24,7 +24,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Rectangle
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Patch, Rectangle
 from matplotlib.lines import Line2D
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -50,11 +50,12 @@ plt.rcParams.update({
 })
 
 # palette
-BLUE   = "#2C6FB0"
-RED    = "#C0392B"
-GREEN  = "#27AE60"
-AMBER  = "#E67E22"
-GREY   = "#95A5A6"
+BLUE   = "#1F4E79"
+RED    = "#A93226"
+GREEN  = "#1E8449"
+AMBER  = "#B9770E"
+GREY   = "#5D6D7E"      # was #95A5A6 (2.56:1 on white, below the 3:1 floor);
+                        # #5D6D7E = 5.31:1. Addresses R2's "light gray text" comment.
 DARK   = "#1a1a1a"
 LIGHT  = "#ECF0F1"
 
@@ -119,13 +120,20 @@ def fig2():
     n_better = sum(1 for r in rows if r["sig"] == "better")
     n_ns = sum(1 for r in rows if r["sig"] == "n.s.")
     n_worse = sum(1 for r in rows if r["sig"] == "worse")
-    axA.text(0.5, 0.97, f"{n_better} / 90 configurations beat the linear baseline\n"
+    # NOTE (2026-10-01): this summary box used to sit at the top (0.5, 0.97) in axes
+    # coords. After the global font bump it occluded the four green CI bars — their tops
+    # reach +29.6 while ylim is 32, so there is no headroom up there. The band below the
+    # data is empty (lowest point = -72.3, ylim floor = -90), so the box goes there.
+    axA.text(0.015, 0.025, f"{n_better} / 90 configurations beat the linear baseline\n"
              f"{n_ns} / 90 not significant · {n_worse} worse",
-             transform=axA.transAxes, ha="center", va="top", fontsize=7.4,
+             transform=axA.transAxes, ha="left", va="bottom", fontsize=7.5,
              bbox=dict(boxstyle="round,pad=0.3", fc=LIGHT, ec=GREY, lw=0.6))
     if n_better:
-        axA.annotate("4 above 0\n(CI excludes 0)", xy=(1.5, 19.0), xytext=(0.1, 30.0),
-                     fontsize=7.0, color=GREEN,
+        # The callout is parked in the empty gap between the "random" (x=2) and "0-hop"
+        # (x=4) columns. At its old x=0.1 it was overlapped by the summary box AND it
+        # crossed the k-NN / DoRothEA error bars.
+        axA.annotate("4 above 0\n(CI excludes 0)", xy=(2.02, 19.6), xytext=(2.42, 30.5),
+                     ha="left", va="top", fontsize=7.5, color=GREEN,
                      arrowprops=dict(arrowstyle="->", color=GREEN, lw=0.7))
     # ---- panel B: interpretability vs prediction trade-off schematic ----
     axB = fig.add_axes([0.60, 0.16, 0.36, 0.72])
@@ -135,14 +143,17 @@ def fig2():
     axB.set_title("B.  Contribution reframed", loc="left", fontsize=9.5)
     # diagonal trade-off shading
     axB.plot([0, 10], [0, 10], ls="--", color=GREY, lw=0.8)
+    # Label offsets are per-point (2026-10-01): the single-line "Linear baseline" needed
+    # more clearance from its own marker, because a one-line label's bottom edge sits at
+    # the marker's top edge, whereas the two/three-line labels already clear it.
     pts = [
-        (3.0, 2.2, "Linear baseline", GREY),
-        (7.2, 3.0, "Deep graph\n(GEARS-like)", BLUE),
-        (3.6, 8.2, "Fixed graph +\nlinear readout\n(this work)", RED),
+        (3.0, 2.2, "Linear baseline", GREY, 0.35, 0.38),
+        (7.2, 3.0, "Deep graph\n(GEARS-like)", BLUE, 0.30, 0.20),
+        (3.6, 8.2, "Fixed graph +\nlinear readout\n(this work)", RED, 0.30, 0.20),
     ]
-    for x, y, lab, c in pts:
+    for x, y, lab, c, dx, dy in pts:
         axB.scatter([x], [y], s=90, color=c, edgecolors="white", zorder=5, linewidths=1.2)
-        axB.annotate(lab, (x, y), xytext=(x+0.3, y+0.2), fontsize=7.4, color=c, zorder=6)
+        axB.annotate(lab, (x, y), xytext=(x+dx, y+dy), fontsize=7.4, color=c, zorder=6)
     axB.annotate("", xy=(3.6, 8.2), xytext=(3.0, 2.2),
                  arrowprops=dict(arrowstyle="-|>", color=DARK, lw=1.1,
                                  connectionstyle="arc3,rad=-0.25"))
@@ -164,6 +175,23 @@ def fig3():
         ("sham_14d", "sham→14 d", "D"),
     ]
     edges = {t[0]: [] for t in trans}
+    tested = {t[0]: 0 for t in trans}          # 过滤前显著边数（用于图注 n=X of Y）
+    # ---- 端点检出率过滤（规则与 apply_detection_filter.py 完全一致）----
+    # 必须施加：否则图里会画出已被正文判为 not estimable 的边，与正文结论矛盾。
+    _det = {}
+    with open(os.path.join(HERE, "gene_detection_rates.csv"), newline="") as f:
+        for row in csv.DictReader(f):
+            _det[str(row["gene"]).lower()] = {k: float(row[k])
+                                              for k in ("sham", "24h", "2d", "14d")}
+
+    def _rate(g, t):
+        r = _det.get(str(g).lower())
+        return None if r is None else r[t]
+
+    def _estimable(tf, tg, t1, t2, thr=0.01):
+        v = [_rate(tf, t1), _rate(tf, t2), _rate(tg, t1), _rate(tg, t2)]
+        return all(x is not None for x in v) and min(v) >= thr
+
     with open(os.path.join(HERE, "rewiring_full.csv"), newline="") as f:
         r = csv.DictReader(f)
         for row in r:
@@ -174,16 +202,24 @@ def fig3():
                 except ValueError:
                     qv = 1.0
                 if qv < 0.05:
+                    t1, t2 = key.split("_")          # "sham_24h" -> "sham", "24h"
+                    tested[key] += 1
+                    if not _estimable(row["tf"], row["target"], t1, t2):
+                        continue                     # 端点检出率不足 ⇒ 不可估计
                     try:
                         dW = float(row["dW_" + key])
                     except ValueError:
                         continue
                     edges[key].append((row["tf"], row["target"], dW))
-    # symmetric colour scale
+    # symmetric colour scale, tightened to the 95th percentile so that weak
+    # changes are not compressed into the near-white centre of RdBu_r.
     allv = [e[2] for k in edges for e in edges[k]]
-    vmax = max(abs(min(allv)), abs(max(allv))) if allv else 0.5
+    vmax = float(np.percentile([abs(v) for v in allv], 95)) if allv else 0.25
     vmax = max(vmax, 0.25)
-    fig, axes = plt.subplots(2, 2, figsize=(7.0, 6.2))
+    fig, axes = plt.subplots(2, 2, figsize=(7.2, 7.0))
+    # 旋转 90° 的靶基因标签向下延伸，必须留足行间距，否则下排面板标题会压到上排标签上。
+    fig.subplots_adjust(left=0.08, right=0.88, top=0.93, bottom=0.08,
+                        wspace=0.32, hspace=0.52)
     axes = axes.flatten()
     for i, (key, label, tag) in enumerate(trans):
         ax = axes[i]
@@ -202,23 +238,40 @@ def fig3():
             yy = np.arange(M.shape[0] + 1)
             xx = np.arange(M.shape[1] + 1)
             im = ax.pcolormesh(xx, yy, M, cmap="RdBu_r", vmin=-vmax, vmax=vmax,
-                               edgecolors="none", linewidth=0)
+                               edgecolors="white", linewidth=0.3)
             ax.set_ylim(M.shape[0], 0)        # row 0 at top (match imshow origin)
             ax.set_xlim(0, M.shape[1])
             ax.set_aspect("auto")
             ax.set_xticks(range(len(tgts)))
-            ax.set_xticklabels(tgts, rotation=90, fontsize=5.5)
+            ax.set_xticklabels(tgts, rotation=90, fontsize=7)
             ax.set_yticks(range(len(tfs)))
-            ax.set_yticklabels(tfs, fontsize=5.8)
+            ax.set_yticklabels(tfs, fontsize=7.5)
         else:
             ax.text(0.5, 0.5, "no significant edges", ha="center", va="center")
-        ax.set_title(f"{tag}.  {label}  (n={len(el)})", loc="left", fontsize=9)
+        ax.set_title(f"{tag}.  {label}  (n={len(el)} of {tested[key]} tested)",
+                     loc="left", fontsize=9.5)
+    # ---- vector colour bar ------------------------------------------------
+    # fig.colorbar() renders its gradient through an Agg image, which the SVG
+    # backend then embeds as a base64 PNG -> the figure is no longer fully
+    # editable vector art. Drawing the ramp with pcolormesh keeps it vector,
+    # matching the convention already used in make_cellchat_fig.py (Fig 8).
     cbar_ax = fig.add_axes([0.90, 0.15, 0.03, 0.70])
-    cb = fig.colorbar(im, cax=cbar_ax)
-    cb.set_label("ΔW (rewiring coupling)", fontsize=8)
-    fig.text(0.5, 0.98, "Figure 3.  Temporal rewiring across stroke transitions",
-             ha="center", fontsize=10, weight="bold")
-    fig.text(0.5, 0.94, "Red = coupling enhancement, blue = weakening (pooled q < 0.05)",
+    grad = np.tile(np.linspace(vmax, -vmax, 256).reshape(-1, 1), (1, 2))
+    cbar_ax.pcolormesh([0, 1, 2], np.arange(257), grad,
+                       cmap="RdBu_r", vmin=-vmax, vmax=vmax,
+                       shading="flat", linewidth=0)
+    cbar_ax.set_xlim(0, 1)
+    cbar_ax.set_ylim(0, 256)
+    cbar_ax.invert_yaxis()                 # +vmax at top, -vmax at bottom
+    cbar_ax.set_xticks([])
+    cbar_ax.yaxis.tick_right()             # keep ticks/label clear of the panels
+    cbar_ax.yaxis.set_label_position("right")
+    cbar_ax.set_yticks([0, 64, 128, 192, 255])
+    cbar_ax.set_yticklabels([f"{vmax:.2f}", f"{vmax / 2:.2f}", "0",
+                             f"{-vmax / 2:.2f}", f"{-vmax:.2f}"], fontsize=7.5)
+    cbar_ax.set_ylabel("ΔW (rewiring coupling)", fontsize=8.5, labelpad=6)
+    fig.text(0.5, 0.965, "Red = coupling enhancement, blue = weakening   "
+                         "(pooled q < 0.05 and minimum endpoint detection ≥ 1 %)",
              ha="center", fontsize=8, style="italic")
     save(fig, "figure3_rewiring_heatmaps.png")
 
@@ -257,22 +310,32 @@ def fig4():
         rows.append((tf, ref, OR, lo, hi))
     fig = plt.figure(figsize=(7.2, 3.4))
     # ---- panel A: OR forest ----
-    axA = fig.add_axes([0.34, 0.16, 0.40, 0.72])
+    # Panel widths rebalanced 2026-10-01. Panel B at 0.17 fig width gave each of its four
+    # x tick labels 0.31 in, but "SOX10" at 8 pt is ~0.31 in wide — they ran together as
+    # "SOX10CEBPBGATA2PAX6". B is now 0.22 (0.40 in per category) and A is 0.34.
+    axA = fig.add_axes([0.31, 0.16, 0.34, 0.72])
     ys = list(range(len(rows)))[::-1]
     for y, (tf, ref, OR, lo, hi) in zip(ys, rows):
         axA.plot([lo, hi], [y, y], color=DARK, lw=1.2, zorder=3)
         axA.plot([OR], [y], "o", color=BLUE, ms=7, zorder=4)
-        axA.annotate(f"{OR:.1f}", (hi, y), xytext=(6, 0), textcoords="offset points",
-                     va="center", fontsize=8)
+        # Value label sits ABOVE the marker. Placed 6 pt to the right of `hi` it ran past
+        # the axes edge — SOX10's hi = 66.7, i.e. 0.958 of the log axis — and landed on
+        # panel B's y tick labels ("27.0" butting against "0.6").
+        axA.annotate(f"{OR:.1f}", (OR, y), xytext=(0, 7), textcoords="offset points",
+                     ha="center", va="bottom", fontsize=8)
     axA.axvline(1.0, color=RED, ls="--", lw=1.0)
     axA.set_yticks(ys)
     axA.set_yticklabels([f"{tf}\n→ {ref}" for tf, ref, *_ in rows], fontsize=8)
     axA.set_xscale("log")
     axA.set_xlabel("Odds ratio (log scale)")
     axA.set_xlim(1, 80)
+    # Explicit headroom: the auto ylim was (-0.1, 2.1), so the top row's value label —
+    # now drawn 7 pt above its marker at y=2 — landed outside the axes and butted into the
+    # panel title.
+    axA.set_ylim(-0.5, 2.6)
     axA.set_title("A.  Human ortholog enrichment", loc="left", fontsize=9.5)
     # ---- panel B: human stroke blood activation ----
-    axB = fig.add_axes([0.80, 0.16, 0.17, 0.72])
+    axB = fig.add_axes([0.76, 0.16, 0.22, 0.72])
     gs = json.load(open(os.path.join(HERE, "human_bulk_gsva.json")))
     show = ["SOX10", "CEBPB", "GATA2", "PAX6"]
     labels, sm, cm, sig = [], [], [], []
@@ -284,17 +347,20 @@ def fig4():
     x = np.arange(len(labels)); w = 0.38
     axB.bar(x - w/2, sm, w, label="stroke", color=BLUE)
     axB.bar(x + w/2, cm, w, label="control", color=GREY)
-    axB.set_xticks(x); axB.set_xticklabels(labels, fontsize=8)
+    axB.set_xticks(x); axB.set_xticklabels(labels, fontsize=7.5)
     axB.set_ylabel("AUCell/ssGSEA activity")
     axB.set_title("B.  GSE16561 blood", loc="left", fontsize=9.5)
-    axB.legend(fontsize=7, frameon=False, loc="upper left")
+    # One row of two entries across the top: at "upper left" the second entry ("control")
+    # was overlapped by the SOX10 significance stars drawn at x=0.
+    axB.legend(fontsize=7, frameon=False, loc="upper center", ncol=2, columnspacing=1.0,
+               handlelength=1.0, borderaxespad=0.2)
     # star the three recovered (q ~1e-8); PAX6 is the negative-control caveat
     for i, s in enumerate(sig):
         if not s:
             axB.text(i, max(sm[i], cm[i]) + 0.01, "***", ha="center", fontsize=8, color=GREEN)
     axB.set_ylim(0, 0.62)
     axB.text(0.5, -0.22, "*** q ≈ 1.1×10⁻⁸; PAX6 = negative-control caveat",
-             transform=axB.transAxes, ha="center", fontsize=6.8, style="italic")
+             transform=axB.transAxes, ha="center", fontsize=7.2, style="italic")
     save(fig, "figure4_cross_species.png")
 
 # ============================================================================
@@ -303,7 +369,9 @@ def fig4():
 def fig5():
     fig = plt.figure(figsize=(7.4, 3.4))
     # ---- panel A: top robust L1000 compounds (by reversal breadth) ----
-    axA = fig.add_axes([0.08, 0.22, 0.40, 0.66])
+    # Panel C widened 0.16 -> 0.26 fig width (1.18 -> 1.92 in) and re-laid-out vertically
+    # so its text can obey the >=7 pt floor without colliding (2026-10-01).
+    axA = fig.add_axes([0.075, 0.24, 0.36, 0.64])
     known = {"mevastatin", "vorinostat", "trichostatin", "rosuvastatin"}
     drugs0, hits0, isk0 = [], [], []
     # utf-8-sig strips the BOM on the rank header so all column keys are clean
@@ -326,11 +394,16 @@ def fig5():
     axA.set_xlabel("Reversal hits (cell types)")
     axA.set_title("A.  Top robust L1000 compounds", loc="left", fontsize=9.5)
     axA.set_xlim(0, max(hits) + 1)
-    axA.text(0.98, 0.98, "red = literature-supported\n(neuroprotective / anti-inflammatory)",
-             transform=axA.transAxes, ha="right", va="top", fontsize=6.6,
-             bbox=dict(boxstyle="round,pad=0.3", fc=LIGHT, ec=GREY, lw=0.6))
+    # The key box used to sit at (0.98, 0.98) inside the axes, where it covered the
+    # Vorinostat bar (5.8 hits, second row from the top). With 15 ranked bars there is no
+    # full-width empty band inside this axes, so the key moves below it (2026-10-01).
+    axA.legend(handles=[Patch(fc=RED, ec="none", label="literature-supported"),
+                        Patch(fc=GREY, ec="none", label="not literature-supported")],
+               loc="upper center", bbox_to_anchor=(0.5, -0.20), ncol=2, frameon=False,
+               fontsize=7.0, handlelength=1.1, handleheight=0.9, columnspacing=1.6,
+               borderaxespad=0.0)
     # ---- panel B: permutation distribution ----
-    axB = fig.add_axes([0.55, 0.22, 0.22, 0.66])
+    axB = fig.add_axes([0.50, 0.24, 0.20, 0.64])
     perm = json.load(open(os.path.join(HERE, "drug_perm_result.json")))
     hits = perm["perm_hits"]; observed = perm["real_known_hits"]
     axB.hist(hits, bins=np.arange(-0.5, 7.5, 1), color=BLUE, alpha=0.8, edgecolor="white")
@@ -340,37 +413,46 @@ def fig5():
     axB.set_title("B.  Permutation", loc="left", fontsize=9.5)
     axB.text(observed, axB.get_ylim()[1]*0.9, f" observed={observed}\n emp-p={perm['empirical_p']:.2f} (n.s.)",
              color=RED, fontsize=7, va="top", ha="left")
-    # ---- panel C: cross-level convergence schematic ----
-    axC = fig.add_axes([0.82, 0.22, 0.16, 0.66])
+    # ---- panel C: cross-level convergence schematic (vertical stack) ----
+    # Rebuilt 2026-10-01. The old side-by-side layout put two boxes plus their subtitles
+    # inside a 1.18 in wide axes; at the >=7 pt floor the longest string,
+    # "myelin/remyelination", is 0.97 in on its own, so the left subtitle overflowed into
+    # the right box and the 5.6 pt arrow labels sat on top of both. Stacked vertically the
+    # same content fits at 7-7.5 pt, with the arrows in the gutter between the boxes.
+    axC = fig.add_axes([0.72, 0.24, 0.26, 0.64])
     axC.set_xlim(0, 1); axC.set_ylim(0, 1); axC.axis("off")
     axC.set_title("C.  Convergence", loc="left", fontsize=9.5)
-    # recovered programs (left)
-    axC.add_patch(FancyBboxPatch((0.02, 0.55), 0.40, 0.40, boxstyle="round,pad=0.02",
-                                  fc="#EAF2FB", ec=BLUE, lw=1.0))
-    axC.text(0.22, 0.80, "Rewiring-\nrecovered", ha="center", fontsize=6.8, color=BLUE)
-    axC.text(0.22, 0.66, "inflammatory axis\nmyelin/remyelination\nSox10·Cebpb·Gata2", ha="center",
-             fontsize=6.2, color=DARK)
-    # drugs (right)
-    axC.add_patch(FancyBboxPatch((0.58, 0.55), 0.40, 0.40, boxstyle="round,pad=0.02",
-                                  fc="#FBEAEA", ec=RED, lw=1.0))
-    axC.text(0.78, 0.80, "L1000 drugs", ha="center", fontsize=6.8, color=RED)
-    axC.text(0.78, 0.66, "HDAC inhibitors\nstatins", ha="center", fontsize=6.2, color=DARK)
-    # arrows
-    axC.annotate("", xy=(0.56, 0.74), xytext=(0.44, 0.74),
-                 arrowprops=dict(arrowstyle="-|>", color=GREEN, lw=1.2))
-    axC.text(0.50, 0.80, "anti-\ninflam.", ha="center", fontsize=5.6, color=GREEN)
-    axC.annotate("", xy=(0.56, 0.62), xytext=(0.44, 0.62),
-                 arrowprops=dict(arrowstyle="-|>", color=AMBER, lw=1.2))
-    axC.text(0.50, 0.57, "pro-\nmyelin", ha="center", fontsize=5.6, color=AMBER)
+    # recovered programs (top)
+    axC.add_patch(FancyBboxPatch((0.06, 0.60), 0.88, 0.38, boxstyle="round,pad=0.015",
+                                 fc="#EAF2FB", ec=BLUE, lw=1.0))
+    axC.text(0.50, 0.905, "Rewiring-recovered", ha="center", va="center",
+             fontsize=7.5, color=BLUE, weight="bold")
+    axC.text(0.50, 0.735, "inflammatory axis\nmyelin/remyelination\nSox10 · Cebpb · Gata2",
+             ha="center", va="center", fontsize=7.0, color=DARK, linespacing=1.35)
+    # drugs (bottom)
+    axC.add_patch(FancyBboxPatch((0.06, 0.02), 0.88, 0.38, boxstyle="round,pad=0.015",
+                                 fc="#FBEAEA", ec=RED, lw=1.0))
+    axC.text(0.50, 0.325, "L1000 drugs", ha="center", va="center",
+             fontsize=7.5, color=RED, weight="bold")
+    axC.text(0.50, 0.155, "HDAC inhibitors\nstatins", ha="center", va="center",
+             fontsize=7.0, color=DARK, linespacing=1.35)
+    # two convergence arrows in the gutter; each label sits beside its own arrow, offset
+    # to opposite sides so the two labels cannot share the same row
+    for _xx, _col, _lab, _ha, _tx, _ty in [
+            (0.22, GREEN, "anti-inflammatory", "left", 0.27, 0.555),
+            (0.78, AMBER, "pro-myelin", "right", 0.73, 0.445)]:
+        axC.annotate("", xy=(_xx, 0.405), xytext=(_xx, 0.595),
+                     arrowprops=dict(arrowstyle="-|>", color=_col, lw=1.3))
+        axC.text(_tx, _ty, _lab, ha=_ha, va="center", fontsize=7.0, color=_col)
     save(fig, "figure5_drug_reversal.png")
 
 # ============================================================================
 # FIGURE 6  — L5 three-layer triangulation
 # ============================================================================
 def fig6():
-    fig = plt.figure(figsize=(7.6, 4.2))
-    fig.text(0.5, 0.97, "Figure 6.  L5 three-layer triangulation: cross-modality causal support",
-             ha="center", fontsize=10, weight="bold")
+    fig = plt.figure(figsize=(7.6, 3.9))
+    # NOTE: the in-figure "Figure 6. …" title was removed because the manuscript
+    # legend already carries it — R2 explicitly flagged the duplication.
     # Load L5 values from verified JSONs (audit-confirmed) so the figure stays
     # in sync with the re-analysis instead of carrying hard-coded numbers.
     l5dir = os.path.join(HERE, "l5_perturbation")
@@ -397,33 +479,34 @@ def fig6():
         ], "context boundary (expected)"),
     ]
     x0 = 0.06; w = 0.29; gap = 0.025
-    ytop = 0.86; cardh = 0.17; cardgap = 0.03
+    ytop = 0.90; cardh = 0.17; cardgap = 0.03      # ytop 0.86 -> 0.90 (title row removed)
     for li, (title, col, cards, verdict) in enumerate(layers):
         x = x0 + li * (w + gap)
-        fig.text(x + w/2, ytop + 0.04, title, ha="center", fontsize=9, color=col, weight="bold")
+        fig.text(x + w/2, ytop + 0.05, f"{'ABC'[li]}.  {title}", ha="center",
+                 fontsize=9.5, color=col, weight="bold")
         for ci, (tf, sub, stat, c) in enumerate(cards):
             y = ytop - ci * (cardh + cardgap)
             fig.add_artist(FancyBboxPatch((x, y - cardh), w, cardh,
                              boxstyle="round,pad=0.008", fc="white", ec=c, lw=1.2))
-            fig.text(x + 0.02, y - 0.045, tf, fontsize=8.2, color=DARK, weight="bold")
-            fig.text(x + 0.02, y - 0.095, sub, fontsize=7.2, color=DARK)
-            fig.text(x + 0.02, y - 0.145, stat, fontsize=7.2, color=c, weight="bold")
+            fig.text(x + 0.02, y - 0.045, tf, fontsize=8.5, color=DARK, weight="bold")
+            fig.text(x + 0.02, y - 0.095, sub, fontsize=7.5, color=DARK)
+            fig.text(x + 0.02, y - 0.145, stat, fontsize=7.5, color=c, weight="bold")
         fig.text(x + w/2, ytop - 2*(cardh+cardgap) - 0.02, verdict, ha="center",
-                 fontsize=6.6, style="italic", color=col, wrap=True)
+                 fontsize=7.5, style="italic", color=col, wrap=True)
     # positive-control strip
-    fig.text(0.5, 0.07, "K562 internal positive controls confirm pipeline power:",
-             ha="center", fontsize=7.6, color=DARK)
+    fig.text(0.5, 0.215, "K562 internal positive controls confirm pipeline power:",
+             ha="center", fontsize=7.5, color=DARK)
     pcs = [("MYC", myc, GREEN), ("BCL11A", bcl, GREEN), ("GATA1", gat, GREY)]
     px = 0.30
     for name, rk, c in pcs:
-        fig.text(px, 0.03, f"{name} rank {rk}", ha="center", fontsize=7.2, color=c, weight="bold")
+        fig.text(px, 0.145, f"{name} rank {rk}", ha="center", fontsize=7.5, color=c, weight="bold")
         px += 0.20
     # gradient arrow (context dependence)
-    fig.add_artist(FancyArrowPatch((0.06, 0.12), (0.91, 0.12),
+    fig.add_artist(FancyArrowPatch((0.06, 0.34), (0.91, 0.34),
                    arrowstyle="-|>", mutation_scale=10, color=DARK, lw=1.0,
                    connectionstyle="arc3,rad=-0.15"))
-    fig.text(0.5, 0.15, "causal support is context-gated  (off-context null  →  native-lineage positive)",
-             ha="center", fontsize=7.0, style="italic", color=DARK)
+    fig.text(0.5, 0.375, "causal support is context-gated  (off-context null  →  native-lineage positive)",
+             ha="center", fontsize=7.5, style="italic", color=DARK)
     save(fig, "figure6_L5_triangulation.png")
 
 # ============================================================================

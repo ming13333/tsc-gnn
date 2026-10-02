@@ -1,0 +1,440 @@
+{
+  "csv": "_flagship_audit_full.csv",
+  "thresholds": [
+    0.0,
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "subsample": 2000,
+  "scan": [
+    {
+      "min_detect": 0.0,
+      "implied_nonzero_cells_per_2000": 0.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 11434,
+          "sig_after": 8,
+          "severe_share": 0.0,
+          "wide_share": 0.375,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 11434,
+          "sig_after": 28,
+          "severe_share": 0.0,
+          "wide_share": 0.42857142857142855,
+          "n_zero_detect": 6
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 11434,
+          "sig_after": 19,
+          "severe_share": 0.15789473684210525,
+          "wide_share": 0.5263157894736842,
+          "n_zero_detect": 8
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 11434,
+          "sig_after": 36,
+          "severe_share": 0.0,
+          "wide_share": 0.4722222222222222,
+          "n_zero_detect": 5
+        }
+      },
+      "flagship_estimable": 7,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 91,
+      "severe_share_after": 0.03296703296703297,
+      "wide_share_after": 0.46153846153846156,
+      "n_zero_detect_after": 19,
+      "median_abs_raw_after": 0.1196232140064239,
+      "median_abs_pc_after": 0.1407739669084549
+    },
+    {
+      "min_detect": 0.001,
+      "implied_nonzero_cells_per_2000": 2.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 11308,
+          "sig_after": 5,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 11190,
+          "sig_after": 16,
+          "severe_share": 0.0,
+          "wide_share": 0.1875,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 11171,
+          "sig_after": 7,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 11145,
+          "sig_after": 24,
+          "severe_share": 0.0,
+          "wide_share": 0.4166666666666667,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 52,
+      "severe_share_after": 0.0,
+      "wide_share_after": 0.25,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.12178608030080795,
+      "median_abs_pc_after": 0.13102173805236816
+    },
+    {
+      "min_detect": 0.0025,
+      "implied_nonzero_cells_per_2000": 5.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 11178,
+          "sig_after": 5,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 10893,
+          "sig_after": 12,
+          "severe_share": 0.0,
+          "wide_share": 0.16666666666666666,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 10823,
+          "sig_after": 6,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 10859,
+          "sig_after": 24,
+          "severe_share": 0.0,
+          "wide_share": 0.4166666666666667,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 47,
+      "severe_share_after": 0.0,
+      "wide_share_after": 0.2553191489361702,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.1216483861207962,
+      "median_abs_pc_after": 0.1290138214826584
+    },
+    {
+      "min_detect": 0.005,
+      "implied_nonzero_cells_per_2000": 10.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 10963,
+          "sig_after": 5,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 10344,
+          "sig_after": 12,
+          "severe_share": 0.0,
+          "wide_share": 0.16666666666666666,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 10313,
+          "sig_after": 5,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 10258,
+          "sig_after": 20,
+          "severe_share": 0.0,
+          "wide_share": 0.4,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 42,
+      "severe_share_after": 0.0,
+      "wide_share_after": 0.23809523809523808,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.12178608030080795,
+      "median_abs_pc_after": 0.12865538150072095
+    },
+    {
+      "min_detect": 0.01,
+      "implied_nonzero_cells_per_2000": 20.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 10557,
+          "sig_after": 5,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 9173,
+          "sig_after": 12,
+          "severe_share": 0.0,
+          "wide_share": 0.16666666666666666,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 9061,
+          "sig_after": 4,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 9128,
+          "sig_after": 16,
+          "severe_share": 0.0,
+          "wide_share": 0.375,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 37,
+      "severe_share_after": 0.0,
+      "wide_share_after": 0.21621621621621623,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.1216483861207962,
+      "median_abs_pc_after": 0.1282969415187835
+    },
+    {
+      "min_detect": 0.02,
+      "implied_nonzero_cells_per_2000": 40.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 9852,
+          "sig_after": 5,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 6737,
+          "sig_after": 7,
+          "severe_share": 0.0,
+          "wide_share": 0.2857142857142857,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 6445,
+          "sig_after": 3,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 6744,
+          "sig_after": 12,
+          "severe_share": 0.0,
+          "wide_share": 0.4166666666666667,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 27,
+      "severe_share_after": 0.0,
+      "wide_share_after": 0.25925925925925924,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.1196232140064239,
+      "median_abs_pc_after": 0.121270552277565
+    },
+    {
+      "min_detect": 0.05,
+      "implied_nonzero_cells_per_2000": 100.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 6543,
+          "sig_after": 3,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 2788,
+          "sig_after": 3,
+          "severe_share": 0.0,
+          "wide_share": 0.3333333333333333,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 2737,
+          "sig_after": 1,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 2903,
+          "sig_after": 2,
+          "severe_share": 0.0,
+          "wide_share": 0.5,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 9,
+      "severe_share_after": 0.0,
+      "wide_share_after": 0.2222222222222222,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.1175861656665802,
+      "median_abs_pc_after": 0.1271139532327652
+    },
+    {
+      "min_detect": 0.1,
+      "implied_nonzero_cells_per_2000": 200.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 3235,
+          "sig_after": 2,
+          "severe_share": 0.0,
+          "wide_share": 0.0,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 478,
+          "sig_after": 1,
+          "severe_share": 0.0,
+          "wide_share": 1.0,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 482,
+          "sig_after": 0,
+          "severe_share": null,
+          "wide_share": null,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 705,
+          "sig_after": 1,
+          "severe_share": 0.0,
+          "wide_share": 1.0,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 4,
+      "severe_share_after": 0.0,
+      "wide_share_after": 0.5,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.09974731877446169,
+      "median_abs_pc_after": 0.12478374689817426
+    },
+    {
+      "min_detect": 0.2,
+      "implied_nonzero_cells_per_2000": 400.0,
+      "per_transition": {
+        "sham->24h": {
+          "sig_before": 8,
+          "estimable_edges": 645,
+          "sig_after": 0,
+          "severe_share": null,
+          "wide_share": null,
+          "n_zero_detect": 0
+        },
+        "24h->2d": {
+          "sig_before": 28,
+          "estimable_edges": 97,
+          "sig_after": 1,
+          "severe_share": 0.0,
+          "wide_share": 1.0,
+          "n_zero_detect": 0
+        },
+        "2d->14d": {
+          "sig_before": 19,
+          "estimable_edges": 108,
+          "sig_after": 0,
+          "severe_share": null,
+          "wide_share": null,
+          "n_zero_detect": 0
+        },
+        "sham->14d": {
+          "sig_before": 36,
+          "estimable_edges": 148,
+          "sig_after": 1,
+          "severe_share": 0.0,
+          "wide_share": 1.0,
+          "n_zero_detect": 0
+        }
+      },
+      "flagship_estimable": 0,
+      "flagship_total": 7,
+      "total_sig_before": 91,
+      "total_sig_after": 2,
+      "severe_share_after": 0.0,
+      "wide_share_after": 1.0,
+      "n_zero_detect_after": 0,
+      "median_abs_raw_after": 0.0761836506426334,
+      "median_abs_pc_after": 0.13076062500476832
+    }
+  ]
+}

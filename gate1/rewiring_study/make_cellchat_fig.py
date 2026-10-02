@@ -40,32 +40,41 @@ gy = np.arange(ny + 1)
 from matplotlib.gridspec import GridSpec
 fig = plt.figure(figsize=(6.2, max(5, len(heat) * 0.34)))
 gs = GridSpec(1, 2, width_ratios=[1, 0.045], wspace=0.08,
-              left=0.30, right=0.88, top=0.90, bottom=0.08)
+              left=0.30, right=0.78, top=0.95, bottom=0.08)   # top 0.90 -> 0.95 (title row removed)
 ax = fig.add_subplot(gs[0])
 cax = fig.add_subplot(gs[1])
 
-mesh = ax.pcolormesh(gx, gy, heat.values, cmap="RdBu_r", vmin=-3, vmax=3,
-                     edgecolors="none", shading="flat")
+# 色标范围收紧到 95 分位，避免弱变化被压进 RdBu_r 的近白中心而在白底上不可见
+_v = np.abs(heat.values[np.isfinite(heat.values)])
+vlim = float(np.percentile(_v, 95)) if _v.size else 3.0
+vlim = min(max(vlim, 1.0), 3.0)
+
+mesh = ax.pcolormesh(gx, gy, heat.values, cmap="RdBu_r", vmin=-vlim, vmax=vlim,
+                     edgecolors="white", linewidth=0.3, shading="flat")
 ax.set_xlim(0, nx)
 ax.set_ylim(0, ny)
 ax.set_xticks(np.arange(nx) + 0.5)
-ax.set_xticklabels(heat.columns)
+ax.set_xticklabels(heat.columns, fontsize=8)
 ax.set_yticks(np.arange(ny) + 0.5)
-ax.set_yticklabels(heat.index, fontsize=7)
-ax.set_title("Cell–cell communication (LR) rewiring\nacross stroke transitions", fontsize=10)
-ax.set_ylabel("Ligand → Receptor")
+ax.set_yticklabels(heat.index, fontsize=8)
+# NOTE: 轴内标题已删除——与正文图注重复（R2 对 Fig 6 提出的同类问题，一并处理）。
+ax.set_ylabel("Ligand → Receptor", fontsize=8.5)
 
 # 矢量色条: 用 pcolormesh 画渐变, 不栅格化
-grad = np.tile(np.linspace(3, -3, 256).reshape(-1, 1), (1, 2))
-cax.pcolormesh([0, 1, 2], np.arange(257), grad, cmap="RdBu_r", vmin=-3, vmax=3,
+grad = np.tile(np.linspace(vlim, -vlim, 256).reshape(-1, 1), (1, 2))
+cax.pcolormesh([0, 1, 2], np.arange(257), grad, cmap="RdBu_r", vmin=-vlim, vmax=vlim,
                shading="flat", edgecolors="none")
 cax.set_xlim(0, 1)
 cax.set_ylim(0, 256)
 cax.invert_yaxis()
 cax.set_xticks([])
+cax.yaxis.tick_right()                      # 刻度与标签都放到色条右侧，避免压住热图
+cax.yaxis.set_label_position("right")
 cax.set_yticks([0, 64, 128, 192, 255])
-cax.set_yticklabels(["3", "1.5", "0", "−1.5", "−3"], fontsize=7)
-cax.set_ylabel("log₂(MCAO / sham) communication score", fontsize=8)
-fig.savefig(os.path.join(OUT, "cellchat_rewiring_heatmap.png"), dpi=150)
+cax.set_yticklabels([f"{vlim:g}", f"{vlim/2:g}", "0",
+                     f"−{vlim/2:g}", f"−{vlim:g}"], fontsize=7.5)
+cax.set_ylabel("log₂(MCAO / sham) communication score", fontsize=8.5, labelpad=6)
+fig.savefig(os.path.join(OUT, "cellchat_rewiring_heatmap.png"), dpi=300)
 fig.savefig(os.path.join(OUT, "cellchat_rewiring_heatmap.svg"))
-print(f"Fig 8 saved: {heat.shape[0]} consistent LR pairs × 3 transitions (PNG+SVG, fully vector)")
+print(f"Fig 8 saved: {heat.shape[0]} consistent LR pairs × 3 transitions "
+      f"(PNG 300dpi + SVG, fully vector, vlim=±{vlim:g})")

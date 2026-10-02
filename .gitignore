@@ -21,17 +21,34 @@ envs/
 *.h5ad
 *.h5
 *.npz
+*.npy
 raw_cache/
 data/GSE174574/
 data/GSE225948/
 data/GSE225948_probe/
 data/GSE197731/GSM*/
 gears_validation/
+# Held-out cohort (GSE332910): raw SRA/GEO archives and matrix caches.
+# Several exceed GitHub's 100 MB per-file limit, so they must never be added.
+heldout/GSE332910/
+heldout/*.npy
+*.tar.gz
+*.bak_badstate
+*.bak
 # Keep processed tables that back the figures/tables:
 !gate1/rewiring_study/*_rewiring_full.csv
 # Local temp/intermediate artifacts (not part of the deliverable)
 gate1/output/
+gate1/rewiring_study/output/
 gate1/rewiring_study/_*
+
+# Peer-review confidential: the point-by-point response letter quotes the
+# reviewers' comments verbatim and this repository is public. Keep it local
+# until the paper is accepted and the journal's policy has been checked.
+# If it is ever deliberately published, override with: git add -f <path>
+gate1/rewiring_study/Response_to_Reviewers_*
+gate1/rewiring_study/审稿意见_*
+gate1/rewiring_study/restructure_response_to_submission.py
 
 # OS
 .DS_Store

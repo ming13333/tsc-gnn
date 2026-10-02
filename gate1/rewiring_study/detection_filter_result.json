@@ -1,0 +1,384 @@
+{
+  "min_detect": 0.01,
+  "csv": "_flagship_audit_full.csv",
+  "summary": {
+    "sham->24h": {
+      "before": 8,
+      "estimable_edges": 10557,
+      "after": 5,
+      "dropped": 3,
+      "keep_rate": 0.625
+    },
+    "24h->2d": {
+      "before": 28,
+      "estimable_edges": 9173,
+      "after": 12,
+      "dropped": 16,
+      "keep_rate": 0.42857142857142855
+    },
+    "2d->14d": {
+      "before": 19,
+      "estimable_edges": 9061,
+      "after": 4,
+      "dropped": 15,
+      "keep_rate": 0.21052631578947367
+    },
+    "sham->14d": {
+      "before": 36,
+      "estimable_edges": 9128,
+      "after": 16,
+      "dropped": 20,
+      "keep_rate": 0.4444444444444444
+    }
+  },
+  "flagship": [
+    {
+      "pair": "sham->24h",
+      "edge": "Tbx21->Cxcr3",
+      "claim": -0.21,
+      "dw": -0.2076051533222198,
+      "dw_raw": -0.2194927036762237,
+      "min_detect": 0.0004764173415912339,
+      "q": 0.9156057737813535,
+      "estimable": false,
+      "verdict": "NOT ESTIMABLE"
+    },
+    {
+      "pair": "24h->2d",
+      "edge": "Sox2->Lsamp",
+      "claim": 0.86,
+      "dw": 0.8566829562187195,
+      "dw_raw": -0.3513718843460083,
+      "min_detect": 0.0,
+      "q": 0.0,
+      "estimable": false,
+      "verdict": "NOT ESTIMABLE"
+    },
+    {
+      "pair": "24h->2d",
+      "edge": "Sox10->Ank3",
+      "claim": 0.74,
+      "dw": 0.7348396182060242,
+      "dw_raw": -0.3820305466651916,
+      "min_detect": 0.0,
+      "q": 0.0,
+      "estimable": false,
+      "verdict": "NOT ESTIMABLE"
+    },
+    {
+      "pair": "2d->14d",
+      "edge": "Sox10->Plp1",
+      "claim": 0.51,
+      "dw": 0.5066680312156677,
+      "dw_raw": 0.565186619758606,
+      "min_detect": 0.0,
+      "q": 0.0,
+      "estimable": false,
+      "verdict": "NOT ESTIMABLE"
+    },
+    {
+      "pair": "2d->14d",
+      "edge": "Hey2->Acta2",
+      "claim": 0.59,
+      "dw": 0.5893542170524597,
+      "dw_raw": -0.1679552644491195,
+      "min_detect": 0.0,
+      "q": 0.0,
+      "estimable": false,
+      "verdict": "NOT ESTIMABLE"
+    },
+    {
+      "pair": "sham->14d",
+      "edge": "Sox9->Hapln1",
+      "claim": 0.79,
+      "dw": 0.7882505655288696,
+      "dw_raw": -0.310249775648117,
+      "min_detect": 0.0,
+      "q": 0.0,
+      "estimable": false,
+      "verdict": "NOT ESTIMABLE"
+    },
+    {
+      "pair": "sham->14d",
+      "edge": "Sox10->Plp1",
+      "claim": 0.42,
+      "dw": 0.4181714653968811,
+      "dw_raw": 0.1085214018821716,
+      "min_detect": 0.0006707907878065141,
+      "q": 0.0,
+      "estimable": false,
+      "verdict": "NOT ESTIMABLE"
+    }
+  ],
+  "top_edges": {
+    "sham->24h": [
+      {
+        "tf": "Cebpb",
+        "target": "Il1b",
+        "dw": -0.17909736931324,
+        "q": 0.0606818181818181,
+        "min_detect": 0.015025470004031224,
+        "sig": false
+      },
+      {
+        "tf": "Myc",
+        "target": "Rgs2",
+        "dw": -0.1461887508630752,
+        "q": 0.007,
+        "min_detect": 0.029867702568988897,
+        "sig": true
+      },
+      {
+        "tf": "Cebpa",
+        "target": "Itgb5",
+        "dw": 0.1428934037685394,
+        "q": 0.2212121212121212,
+        "min_detect": 0.1123978451277165,
+        "sig": false
+      },
+      {
+        "tf": "Usf2",
+        "target": "Ppp1r37",
+        "dw": -0.1369993388652801,
+        "q": 0.0504545454545454,
+        "min_detect": 0.04287756074321105,
+        "sig": false
+      },
+      {
+        "tf": "Myc",
+        "target": "Pfkfb3",
+        "dw": 0.1342139989137649,
+        "q": 0.0606818181818181,
+        "min_detect": 0.029867702568988897,
+        "sig": false
+      },
+      {
+        "tf": "Zfp263",
+        "target": "Zmiz1",
+        "dw": 0.1271139532327652,
+        "q": 0.0091666666666666,
+        "min_detect": 0.07622677465459743,
+        "sig": true
+      },
+      {
+        "tf": "Sox9",
+        "target": "Hapln1",
+        "dw": -0.1244695782661438,
+        "q": 0.9410236336779912,
+        "min_detect": 0.014402462711181148,
+        "sig": false
+      },
+      {
+        "tf": "Runx1",
+        "target": "Pip4k2a",
+        "dw": -0.124408021569252,
+        "q": 0.2008695652173913,
+        "min_detect": 0.06406069919323858,
+        "sig": false
+      }
+    ],
+    "24h->2d": [
+      {
+        "tf": "Runx3",
+        "target": "Klrd1",
+        "dw": -0.332847386598587,
+        "q": 0.0023333333333333,
+        "min_detect": 0.016327314636957357,
+        "sig": true
+      },
+      {
+        "tf": "Runx1",
+        "target": "Pou2f2",
+        "dw": 0.1763536930084228,
+        "q": 0.0683333333333333,
+        "min_detect": 0.06401581133592389,
+        "sig": false
+      },
+      {
+        "tf": "Fos",
+        "target": "Hspa1a",
+        "dw": -0.1611022353172302,
+        "q": 0.0,
+        "min_detect": 0.06682969315288757,
+        "sig": true
+      },
+      {
+        "tf": "Egr1",
+        "target": "Bcl2",
+        "dw": 0.1547602713108062,
+        "q": 0.0023333333333333,
+        "min_detect": 0.014705882352941176,
+        "sig": true
+      },
+      {
+        "tf": "Gata2",
+        "target": "Sema3c",
+        "dw": 0.1494492292404174,
+        "q": 0.3559408602150538,
+        "min_detect": 0.01852472196167761,
+        "sig": false
+      },
+      {
+        "tf": "Stat2",
+        "target": "Oasl1",
+        "dw": 0.1366395950317382,
+        "q": 0.4044444444444444,
+        "min_detect": 0.024855956049845907,
+        "sig": false
+      },
+      {
+        "tf": "Gata2",
+        "target": "Syne1",
+        "dw": -0.1310279369354248,
+        "q": 0.2707720588235294,
+        "min_detect": 0.01852472196167761,
+        "sig": false
+      },
+      {
+        "tf": "Runx3",
+        "target": "Cmtm7",
+        "dw": -0.1297670006752014,
+        "q": 0.0085294117647058,
+        "min_detect": 0.024330900243309004,
+        "sig": true
+      }
+    ],
+    "2d->14d": [
+      {
+        "tf": "Erg",
+        "target": "Dock9",
+        "dw": 0.2281492203474044,
+        "q": 0.0267857142857142,
+        "min_detect": 0.020668631917459466,
+        "sig": true
+      },
+      {
+        "tf": "Gata2",
+        "target": "Erg",
+        "dw": 0.1718270778656005,
+        "q": 0.3178125,
+        "min_detect": 0.01852472196167761,
+        "sig": false
+      },
+      {
+        "tf": "Gata2",
+        "target": "Tcf12",
+        "dw": 0.1619981825351715,
+        "q": 0.0497368421052631,
+        "min_detect": 0.01852472196167761,
+        "sig": true
+      },
+      {
+        "tf": "Gata2",
+        "target": "Dlc1",
+        "dw": -0.1565059721469879,
+        "q": 0.3178125,
+        "min_detect": 0.014682865021987032,
+        "sig": false
+      },
+      {
+        "tf": "Mnt",
+        "target": "Rai1",
+        "dw": -0.1503126919269561,
+        "q": 0.792989010989011,
+        "min_detect": 0.011188530081736568,
+        "sig": false
+      },
+      {
+        "tf": "Erg",
+        "target": "Igf1r",
+        "dw": -0.1485161334276199,
+        "q": 0.3674117647058823,
+        "min_detect": 0.020668631917459466,
+        "sig": false
+      },
+      {
+        "tf": "Gata2",
+        "target": "Sorbs1",
+        "dw": -0.147794559597969,
+        "q": 0.4313478260869565,
+        "min_detect": 0.011627040321979578,
+        "sig": false
+      },
+      {
+        "tf": "Ets1",
+        "target": "Ctnna1",
+        "dw": -0.1431833952665329,
+        "q": 0.0458333333333333,
+        "min_detect": 0.06220688731073295,
+        "sig": true
+      }
+    ],
+    "sham->14d": [
+      {
+        "tf": "Cebpb",
+        "target": "Il1b",
+        "dw": -0.2384282052516937,
+        "q": 0.0,
+        "min_detect": 0.015025470004031224,
+        "sig": true
+      },
+      {
+        "tf": "Erg",
+        "target": "Sptbn1",
+        "dw": 0.2185315489768982,
+        "q": 0.0085,
+        "min_detect": 0.023105016024446597,
+        "sig": true
+      },
+      {
+        "tf": "Klf9",
+        "target": "Tns2",
+        "dw": 0.1956608891487121,
+        "q": 0.0463888888888888,
+        "min_detect": 0.01028545874636655,
+        "sig": true
+      },
+      {
+        "tf": "Gata2",
+        "target": "Tcf12",
+        "dw": 0.1812220811843872,
+        "q": 0.0007142857142857,
+        "min_detect": 0.01922933591712007,
+        "sig": true
+      },
+      {
+        "tf": "Epas1",
+        "target": "Slc7a5",
+        "dw": 0.1713934391736984,
+        "q": 0.0251612903225806,
+        "min_detect": 0.023477677573227995,
+        "sig": true
+      },
+      {
+        "tf": "Cebpa",
+        "target": "Itgb5",
+        "dw": 0.1572460234165191,
+        "q": 0.0615217391304347,
+        "min_detect": 0.08891704553924126,
+        "sig": false
+      },
+      {
+        "tf": "Fos",
+        "target": "Cxcl14",
+        "dw": 0.1518575847148895,
+        "q": 0.0,
+        "min_detect": 0.02049638518297682,
+        "sig": true
+      },
+      {
+        "tf": "Runx1",
+        "target": "Hivep3",
+        "dw": 0.1487757116556167,
+        "q": 0.1838356164383561,
+        "min_detect": 0.042557948870835506,
+        "sig": false
+      }
+    ]
+  },
+  "totals": {
+    "before": 91,
+    "after": 37,
+    "keep_rate": 0.4065934065934066
+  }
+}

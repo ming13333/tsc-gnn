@@ -1,0 +1,30 @@
+{
+  "sig_sham_24h": 8,
+  "sig_24h_2d": 28,
+  "sig_2d_14d": 19,
+  "sig_sham_14d": 36,
+  "sig_within_total": 27,
+  "sig_cross_total": 64,
+  "n_within_tr": 2,
+  "n_cross_tr": 2,
+  "flagship_cross": 4,
+  "null_rows": [
+    {
+      "study": "GSE174574",
+      "base_time": "sham",
+      "seed": 0,
+      "n_tested": 11434,
+      "n_sig": 1,
+      "fpr": 8.745845723281441e-05
+    },
+    {
+      "study": "GSE225948",
+      "base_time": "2d",
+      "seed": 0,
+      "n_tested": 11434,
+      "n_sig": 0,
+      "fpr": 0.0
+    }
+  ],
+  "null_mean_sig": 0.5
+}
