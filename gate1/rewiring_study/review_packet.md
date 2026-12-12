@@ -2,7 +2,7 @@
 
 > **用途**：交给任意大模型，请它对本稿做**投稿前外审**（referee report：定位/推断链/统计/可复现/一致性），不是语言润色。
 > **生成**：2026-12-11 ｜ **对应稿件**：`manuscript_bmc_v1.md`（BMC Research article 结构）
-> **源文本（唯一权威）**：`C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md`（383 行 / 133 KB / ≈34k token）
+> **源文本（唯一权威）**：`C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md`（390 行 / 135 KB / ≈35k token）
 > **版本说明**：v1 首版。第 4 节行号以 2026-12-11 21:30 的源文件为准；**改稿后必须重跑 `check_packet.py`**，它会把本包的行号与源文件逐条比对，不一致即报错。
 
 ---
@@ -29,14 +29,14 @@
 
 | 文件（绝对路径） | 大小 | 预估 token | A 档 | B 档 | C 档 |
 |---|---|---|---|---|---|
-| `...\rewiring_study\manuscript_bmc_v1.md` | 133 KB | ≈34,000 | 全文 | **仅 L11–313**（118 KB ≈30.2k，删 References + 图例） | 不投喂 |
+| `...\rewiring_study\manuscript_bmc_v1.md` | 135 KB | ≈35,000 | 全文 | **仅 L11–313**（118 KB ≈30.3k，删 References + 图例） | 不投喂 |
 | `...\rewiring_study\Supplementary_BMC_v1.md` | 18 KB | ≈4,400 | 按需 | 按需（S12/S13 在 L159–200） | 已含于数值卡 |
 | `...\gate1\w3_ec_robustness\W3_robustness.csv` | 10 KB | ≈2,500 | 按需 | 按需 | — |
 | `...\gate1\w2_sample_level\W2_summary.txt` | 1 KB | ≈250 | 按需 | 按需 | — |
 | `...\虚拟敲除\RULES.md` | 1.4 KB | ≈400 | ✓ | 用本包第 3 节 | 用第 3 节 |
 | `review_packet.md`（本文件） | 21 KB | ≈5,500 | ✓ | ✓ | ✓ |
 | `figures\*.png`（8 张） | — | 1–2k **/张** | ✗ | ✗ | ✗ |
-| ~~`.docx`~~ / ~~TIFF~~ / ~~References L320–373（9.0 KB ≈2.3k）~~ | — | — | ✗ | ✗ | ✗ |
+| ~~`.docx`~~ / ~~TIFF~~ / ~~References L320–380（10.3 KB ≈2.6k）~~ | — | — | ✗ | ✗ | ✗ |
 
 **档位合计**：A ≈ 37k ｜ B ≈ 34k ｜ C ≈ 5.5k（按 bytes/4 估，技术文本含大量数字，偏保守）
 
@@ -160,16 +160,16 @@ C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md
 | · AI 使用 | L278–283 | `### Use of generative AI tools` | BMC 要求的披露子节 |
 | 缩写表 | L284–287 | `## List of abbreviations` | — |
 | Declarations | L288–319 | `## Declarations` | 七子节：伦理/同意/可用性/利益/资助/贡献/致谢 |
-| References | L320–373 | `## References` | 51 条 Vancouver，**投喂时删** |
-| 图例 | L374–383 | `## Figure legends` | Fig 1–8 |
+| References | L320–380 | `## References` | 58 条 Vancouver，**投喂时删** |
+| 图例 | L381–390 | `## Figure legends` | Fig 1–8 |
 
 ---
 
 ## 5. 关键数值卡
 
 ### 5.1 稿件规模与格式状态
-- 正文（L1–319）**18,030 词**；Abstract→Conclusions（L11–205）**12,366 词**；参考文献 1,465 词（51 条）
-- 8 图 / 2 表 / 51 文献 / 10 个一级章节；**摘要 340 词**（三段正文 + 三个粗体标签，不计关键词行；上限 350）；关键词 7 个（限 3–10）
+- 正文（L1–319）**18,134 词**；Abstract→Conclusions（L11–205）**12,411 词**；参考文献 1,684 词（58 条）
+- 8 图 / 2 表 / 58 文献 / 10 个一级章节；**摘要 342 词**（三段正文 + 三个粗体标签，不计关键词行；上限 350）；关键词 7 个（限 3–10）
 - 计算规模：预测基准 90 配置（50 single + 40 combo）；敏感性网格 21 配置 × 4 转移；池化 FDR 覆盖 11,434 条测试边；状态条件化后 15,649 边；先验全集 32,529 边
 
 ### 5.2 基准（scoping）
@@ -231,7 +231,7 @@ C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md
 | APC | US$3,090（全 OA） |
 | 评审方式 | 透明评审：接收后审稿报告随文公开，审稿人不具名 |
 | 分区 | JCR Q1（Math & Comp Biol 9/67）；中科院 2025 升级版 **生物学 4 区**，2026 新锐版 3 区 |
-| 代码 | github.com/ming13333/tsc-gnn；Zenodo DOI 10.5281/zenodo.21289784 |
+| 代码 | github.com/ming13333/tsc-gnn；Zenodo concept DOI 10.5281/zenodo.21289783（→ v1.1.0） |
 | 数据 accession | GSE174574 / GSE197731 / GSE225948 / GSE332910 / GSE16561 / GSE269122 / GSE273163；Figshare 20029387 |
 | AI 披露 | 三处：Methods 子节（L278–283）+ Cover Letter + Additional file 明细；工具名待作者最终确认（现写 WorkBuddy 5.3.8） |
 | 转投通道 | 不投 Heliyon transfer（2027-01-09 不点即自动失效） |
@@ -247,8 +247,8 @@ C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md
 3. **图 1 与图 7 都呈现证据阶梯**（一为框架总览，一为阶梯序列），是有意保留的重复。若主张合并，请说明合并后 Figure 1 该承载什么。
 4. **图 2B 是定性示意图**，非实测数据，图注已明示 "no such metric was computed"。不要要求为它补量化指标。
 5. **旧矢量源** `tsc_gnn_conceptual_framework_v4.pos` 仍是 recovery 文案，不影响投稿文件。
-6. **摘要 340 词、关键词 7 个**，均在刊方限内。
-7. **参考文献 51 条已逐条 Crossref 核验**（题名前 6 词、年、卷、首页全命中）；4 条出版商缺页码者已手工回填。增补文献必须给 DOI 或 PMID。
+6. **摘要 342 词、关键词 7 个**，均在刊方限内。
+7. **参考文献 58 条**（原 51 条 + 本轮补的 HGNC/mygene/Seurat/CollecTRI/TRRUST v2/OmniPath/GSE332910 七条）**已逐条 Crossref 核验**（题名前 6 词、年、卷、首页全命中）；4 条出版商缺页码者已手工回填。增补文献必须给 DOI 或 PMID。
 8. **已修（2026-12-11，勿重报）**：L75 原写 GSE332910 "not used elsewhere in this study"，与 Table 2 在该数据集上计算相矛盾 → 已改为 "does not enter the stitched axis"；Methods 数据来源补 Cohort 4；Availability 补 GSE332910 accession。
 9. **篇幅 16,128 词，BMC 无硬限，作者不打算压缩。** 不要以"太长"作为主要意见，除非指出具体冗余段落并给出删哪句。
 10. **L4 置换不显著（p ≈ 0.33）与 L5 离语境 null 是主动披露的阴性结果**，不是遗漏或疏忽。
@@ -267,8 +267,8 @@ C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md
 | 稳健性与 21 配置 | 同文件 L128–165（Table 2 表体 L138–164） |
 | 局限九段 | 同文件 L186–202 |
 | 方法全貌 | 同文件 L206–283 |
-| 图例（要审图先读这里） | 同文件 L374–383 |
-| 参考文献（**建议删除**） | 同文件 L320–373 |
+| 图例（要审图先读这里） | 同文件 L381–390 |
+| 参考文献（**建议删除**） | 同文件 L320–380 |
 | 补充表 S12/S13（库级与稳健性原始数） | `Supplementary_BMC_v1.md` L159–205 |
 | 库级与 EC 稳健性原始 CSV | `..\w3_ec_robustness\W3_robustness.csv`（89 run）、`..\w2_sample_level\W2_summary.txt` |
 | 库级预注册规则（冻结于看数之前） | `..\w2_sample_level\FROZEN_RULES.md`、`..\w3_ec_robustness\W3_FROZEN_RULES.md` |

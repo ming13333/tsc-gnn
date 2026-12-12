@@ -16,12 +16,37 @@
 | Integrated vs cohort 1 | 251 | +0.517 | 1.5 × 10⁻¹⁸ |
 | Integrated vs cohort 2 | 235 | +0.548 | 8.8 × 10⁻²⁰ |
 | Cohort 1 vs cohort 2 | 242 | +0.482 | 1.7 × 10⁻¹⁵ |
-**Table S2.** Cross-species regulatory convergence: structural enrichment of human ortholog targets
-| **TF (human)** | **Reference set** | **k/n** | **OR** | **Hypergeom. p** | **Emp. p (perm)** |
-| --- | --- | --- | --- | --- | --- |
-| SOX10 | myelin/oligo | 7/22 | 27.0 | 6.0 × 10⁻⁸ | 0.0005 |
-| CEBPB | neuroinflammation | 8/23 | 16.5 | 3.2 × 10⁻⁷ | 0.024 |
-| GATA2 | neuroinflammation | 15/23 | 4.6 | 3.3 × 10⁻⁴ | 0.047 |
+**Table S2.** Cross-species regulatory convergence: structural enrichment of human ortholog targets, all 24 tests (12 reproducible core TFs × 2 literature-curated reference sets). The three hypothesis-directed links (SOX10–myelin, CEBPB–neuroinflammation, GATA2–neuroinflammation) are reported in the main text; the remaining 21 are listed so that any multiplicity correction can be applied by the reader.
+
+| **TF (human)** | **Reference set** | **k/n** | **OR** | **Hypergeom. p** | **Emp. p (perm)** | **Overlapping genes** |
+| --- | --- | --- | ---: | ---: | ---: | --- |
+| SOX10 | myelin/oligo | 7/22 | 27.00 | 6.0 × 10⁻⁸ | 5.0 × 10⁻⁴ | GJC2, MAG, MBP, MPZ, PDGFRA, PLP1, PMP22 |
+| SOX10 | neuroinflammation | 0/23 | — | — | — | — |
+| CEBPB | myelin/oligo | 1/22 | 1.45 | 0.5082 | 0.3913 | ST18 |
+| CEBPB | neuroinflammation | 8/23 | 16.49 | 3.2 × 10⁻⁷ | 0.02349 | CCL3, CCL5, IL1B, IL6, NOS2, PTGS2, STAT3, TNF |
+| GATA2 | myelin/oligo | 6/22 | 0.92 | 0.6467 | 0.5452 | CLDN11, MBP, MOBP, OLIG2, ST18, TSPAN2 |
+| GATA2 | neuroinflammation | 15/23 | 4.62 | 3.3 × 10⁻⁴ | 0.04648 | CCL2, CCL5, CXCL1, CXCL2, HMGB1, IL1B, IL6, NFKB1, NFKBIA, NOS2, PTGS2, STAT1, STAT3, TLR2, TLR4 |
+| AR | myelin/oligo | 0/22 | — | — | — | — |
+| AR | neuroinflammation | 6/23 | 6.34 | 0.001012 | 0.3153 | IL6, NFKB1, NFKBIA, PTGS2, RELA, STAT3 |
+| E2F1 | myelin/oligo | 6/22 | 0.81 | 0.7466 | 0.7481 | CLDN11, MBP, PDGFRA, PMP22, ST18, TSPAN2 |
+| E2F1 | neuroinflammation | 12/23 | 2.35 | 0.03332 | 0.2559 | CCL3, CCL5, HMGB1, IL1B, IRF1, NFKB1, NFKBIA, NOS2, RELA, STAT3, TLR2, TNF |
+| ERG | myelin/oligo | 1/22 | 1.60 | 0.4766 | 0.3808 | MBP |
+| ERG | neuroinflammation | 0/23 | — | — | — | — |
+| GATA3 | myelin/oligo | 8/22 | 0.90 | 0.6713 | 0.7286 | ASPA, CLDN11, MAL, MBP, MOBP, ST18, TSPAN2, UGT8 |
+| GATA3 | neuroinflammation | 11/23 | 1.44 | 0.2491 | 0.4423 | CEBPA, CXCL1, HMGB1, IL1B, IL6, NFKB1, NFKBIA, NOS2, RELA, STAT3, TLR4 |
+| NR2F2 | myelin/oligo | 0/22 | — | — | — | — |
+| NR2F2 | neuroinflammation | 0/23 | — | — | — | — |
+| PAX5 | myelin/oligo | 1/22 | 1.73 | 0.4511 | 0.3388 | MBP |
+| PAX5 | neuroinflammation | 1/23 | 1.65 | 0.4658 | 0.6467 | STAT3 |
+| RUNX3 | myelin/oligo | 1/22 | 1.75 | 0.4464 | 0.2949 | MBP |
+| RUNX3 | neuroinflammation | 2/23 | 3.51 | 0.1232 | 0.3443 | NFKB1, STAT3 |
+| SOX2 | myelin/oligo | 6/22 | 1.77 | 0.1748 | 0.2304 | CLDN11, MBP, PLP1, ST18, TSPAN2, UGT8 |
+| SOX2 | neuroinflammation | 1/23 | 0.21 | 0.9881 | 0.962 | IL6 |
+| SOX9 | myelin/oligo | 0/22 | — | — | — | — |
+| SOX9 | neuroinflammation | 1/23 | 1.63 | 0.4692 | 0.6432 | HMGB1 |
+
+*Notes.* `k/n` is the number of human ortholog targets of the TF that fall in the reference set, over the reference-set size; `OR` is the odds ratio of the 2 × 2 table and is undefined (—) when k = 0. `Hypergeom. p` is the one-sided hypergeometric tail; `Emp. p (perm)` is the empirical p from 2,000 size-matched random target sets and is the more conservative of the two. Under a Benjamini–Hochberg correction across all 24 tests, the hypergeometric p-values leave the three main-text links significant (largest adjusted p = 2.6 × 10⁻³), whereas the permutation p-values leave only SOX10–myelin significant (adjusted p = 0.012; CEBPB 0.28, GATA2 0.37). Both outcomes are reported; the weaker of the two inflammatory links should not be read as established. Non-significant results are consistent with biology rather than with a failure of the test: AR, ERG, NR2F2, PAX5, RUNX3 and SOX9 show no tissue-specific enrichment (emp. p = 0.29–0.65), and SOX2, E2F1 and GATA3 target both reference sets too broadly to enrich for either.
+
 **Table S3.** Human stroke blood (GSE16561) module activation
 | **Module** | **targets (present/total)** | **Δ (stroke−control)** | **Cliff's δ** | **p** |
 | --- | --- | --- | --- | --- |
@@ -164,7 +189,7 @@ Negative values indicate weakened communication; direction reversal details are 
 | 2 d stroke vs 14 d stroke (time) | 4,289 | 166 | 122.5 | 1.35× | 18/70 = 0.26 | 8.7×10⁻⁵ | 0 | 4,241 (98.9 %) | 0.870 |
 | 2 d sham vs 14 d stroke (injury, 14 d node) | 3,745 | 747 | 107.0 | 6.98× | 2/70 = 0.029 | ≈0 | 0 | 2,529 (67.5 %) | 0.945 |
 
-*Notes.* The cell-level analytic test (two-sample Fisher–z on pooled cells) is reported only to quantify how far a cell-level null inflates evidence; it is not used for inference. With 3,697 tests and a minimum attainable p of 0.0286, the 965 edges at the floor share p = 0.0286 and the smallest attainable Benjamini–Hochberg q is 0.0286 × 3,697 / 965 = 0.110; the full p-vector therefore rejects at no rank. The same argument applies to the other two comparisons, in which no edge reaches q < 0.05 either. The third row is the only other within-cohort 4 versus 4 the dataset affords (sham 2 d versus stroke 14 d); it was run under the same frozen rules and confounds elapsed time with the evolution of injury, but not with batch. Its cell-level comparator and ranking correlation are reported on the same footing as the other two rows, and reproduce the same pattern, so the unit-sensitivity caveat is not an artefact of either particular contrast. The binomial column is the tail of an independence model that the shared-TF dependence structure violates by design (the permutation null of the floor count is up to 15.5× wider than independence implies); it is retained for continuity with the analysis archive and is not used for inference. The time contrast makes the point: its binomial tail is 8.7×10⁻⁵ while its exact joint p is 0.26, and the discrepancy measures the dependence that the binomial ignores rather than an effect. Full per-edge output is provided as `W2_edges_sham2d_vs_stroke2d.csv`, `W2_edges_stroke2d_vs_14d.csv` and `W2c_edges_sham2d_vs_14dstroke.csv`.
+*Notes.* The cell-level analytic test (two-sample Fisher–z on pooled cells) is reported only to quantify how far a cell-level null inflates evidence; it is not used for inference. With 3,697 tests and a minimum attainable p of 0.0286, the 965 edges at the floor share p = 0.0286 and the smallest attainable Benjamini–Hochberg q is 0.0286 × 3,697 / 965 = 0.110; the full p-vector therefore rejects at no rank. The same argument applies to the other two comparisons, in which no edge reaches q < 0.05 either. The third row is the only other within-cohort 4 versus 4 the dataset affords (sham 2 d versus stroke 14 d); it was run under the same frozen rules and confounds elapsed time with the evolution of injury, but not with batch. Its cell-level comparator and ranking correlation are reported on the same footing as the other two rows, and reproduce the same pattern, so the unit-sensitivity caveat is not an artefact of either particular contrast. The binomial column is the tail of an independence model that the shared-TF dependence structure violates by design (the permutation null of the floor count is up to 15.5× wider than independence implies); it is retained for continuity with the analysis archive and is not used for inference. The time contrast makes the point: its binomial tail is 8.7×10⁻⁵ while its exact joint p is 0.26, and the discrepancy measures the dependence that the binomial ignores rather than an effect. Full per-edge output is provided as Additional files 2–4 (`Additional_file_2_edges_2d_sham_vs_2d_stroke.csv`, `Additional_file_3_edges_2d_stroke_vs_14d_stroke.csv`, `Additional_file_4_edges_2d_sham_vs_14d_stroke.csv`); each row carries the per-library correlations (r_A, r_B), the Fisher-z group means, ΔW on both the z and r scales, the pooled-cell ΔW, the exact 70-allocation permutation p, BH q, and the cell-level analytic p and q reported as a comparator.
 
 **Table S13. Composition-held strata, detection-threshold sweep and leave-one-library-out stability.**
 
@@ -205,7 +230,36 @@ Negative values indicate weakened communication; direction reversal details are 
 
 ## Supplementary Text
 
-- **Supplementary Text S1.** Cross-species enrichment detail (related to 3.5a–b).
-- **Supplementary Text S2.** L5 cross-dataset and modality detail (related to 3.7a–c).
-- **Supplementary Text S3.** Cell–cell communication detail (related to 3.9).
-- **Supplementary Text S4.** Extended methods detail (related to 2.1, 2.3, 2.7).
+**Supplementary Text S1. Cross-species structural enrichment, detail.** *(Results, cross-species convergence; Table S2.)*
+
+Three links were significantly conserved (Table S2). SOX10 → human myelin/oligodendrocyte, overlapping PLP1, MBP, MAG, MPZ, PMP22 (major myelin structural proteins) plus GJC2 (oligodendrocyte gap junction) and PDGFRA (oligodendrocyte-precursor marker): the top rewired mouse TF projects precisely onto the human myelin-regeneration program, which links it to the rewired edge Sox10→Plp1. CEBPB → human neuroinflammation, overlapping IL1B, IL6, TNF, CCL3, CCL5, NOS2, PTGS2 and STAT3. GATA2 → human neuroinflammation, overlapping TLR2, TLR4, NFKB1, NFKBIA and the CCL/CXCL chemokines, i.e. the TLR/NF-κB innate-immune module. The remaining 21 of the 24 tests are listed in Table S2 and are reported as they stand: AR, ERG, NR2F2, PAX5, RUNX3 and SOX9 show no tissue-specific enrichment (emp. p = 0.29–0.65), and SOX2, E2F1 and GATA3 target both reference sets too broadly to enrich for either, which is biologically expected rather than a defect of the test. The multiplicity outcome under both p-value conventions is given in the Table S2 notes.
+
+**Supplementary Text S2. L5 cross-dataset and cross-modality detail.** *(Methods, public TF-perturbation re-analysis; Results, context-gated causal support; Tables S4–S9.)*
+
+*Cross-dataset specificity (L5a).* The Sox10 program is down only where Sox10 itself is perturbed (rank 46 of 412 in GSE269122 versus 278 of 404 in GSE273163, where Sox10 is not perturbed); the Cebpb program is down in both knockouts, because oligodendrocyte-maturation and inflammatory programs are co-regulated, but most down where Cebpb itself is perturbed (rank 149 of 404).
+
+*SigCom LINCS (L5b).* For each focal TF we submitted its human DoRothEA target program (up-gene query, ≤ 500 targets) to the SigCom LINCS `l1000_xpr` and `l1000_oe` libraries and recorded the percentile rank of the TF's own perturbation signature as a reverser (knockdown) or mimicker (overexpression), together with its self-versus-cross specificity (Table S6). GATA2 overexpression mimics its own target program at rank 3 of 33,782 with self-specificity 0.01 % (best cross-signature 4.98 %); the CRISPR-knockdown reverser ranks for SOX10, CEBPB and GATA2 are directionally correct but not self-specific (Table S6).
+
+*Replogle K562 sc-CRISPRi (L5c).* From the genome-scale CRISPRi pseudo-bulk (11,258 perturbations, 585 non-targeting controls, gemgroup-Z; `anndata` backed mode, Ensembl identifiers mapped to symbols with `mygene`) we take the TF's own perturbation row, baseline-correct against the non-targeting-control mean (`np.nan_to_num` to neutralise gemgroup-Z infinities from constant-variance genes), and test whether the specific DoRothEA target set is shifted down: mean target Z, one-sided Mann–Whitney U, Fisher odds ratio on bottom-quartile genes, and rank among all 332 candidate programs (Table S7). SOX10's locus is absent from the K562 gene space (the TF is not expressed in myeloid K562); CEBPB and GATA2 show on-target knockdown yet their target programs are not co-down-regulated. Two K562-internal positives (MYC rank 19/332, BCL11A rank 29/332) show that the test detects reactions present in that line, and the in-context erythroid master GATA1 fails the same test (rank 187/332) despite strong on-target knockdown, which bounds how far a regulon-response test can be read even in context (Table S8).
+
+**Supplementary Text S3. Cell–cell communication, cohort coverage and detail.** *(Results, cell–cell communication rewiring; Fig. 8, Fig. S2, Table S10.)*
+
+*Cohort coverage and time resolution.* Of 117 curated high-confidence mouse ligand–receptor pairs, 46 passed the minimum-fraction gate across the two remodelling cohorts: GSE225948 (2 d and 14 d) contributed 44 pairs and 83 pair–transition records, 61 of them significant, and GSE174574 (24 h) contributed 2 further pairs and 3 records, 2 significant. GSE197731 extends the layer to 24 h and 48 h: its wild-type arm contributed 108 records (80 significant; 59 at 24 h with 38 significant, 49 at 48 h with 42 significant), and the GSE174574 24 h arm contributed 3 records (2 significant).
+
+*Cross-cohort agreement at 24 h.* Comparing the two 24 h cohorts at the pair level gives a Jaccard of 0.00 (GSE174574: 2 significant pairs, Egfr→Egfr and Thbs2→Cd47; GSE197731 wild type: 38 significant pairs), which is expected given the power asymmetry by construction. The comparison is therefore assessed at pathway and cell-type resolution: 1 of the 2 cohort-1 pathways (Thrombospondin; the other is EGF) is recovered among the 14 pathways implicated at 24 h in GSE197731 wild type (pathway Jaccard = 0.067), and Pericyte→Pericyte is present in both significant sets (2 pairs versus 25). Both are shown in Fig. S2.
+
+*The 48 h node.* GSE197731's 48 h arm (42 significant pairs) is the only sub-acute point between 24 h and 2 d and is dominated by the same chemokine, complement, ECM and cytokine axes.
+
+*Genotype effect (secondary, not used for any claim).* At 24 h the wild-type arm shows 38 significant pairs and the Prdx1-knockout arm 45; 30 (79 %) are shared, 8 are wild-type-specific and 15 knockout-specific. The knockout-specific pairs (Cx3cl1→Cx3cr1, Ccl5→Ccr5, Vegfa→Kdr, Mif→Cd74) point to oxidative-stress-dependent rewiring of the microglial/endothelial axis, consistent with the antioxidant role of Peroxiredoxin-1.
+
+*Sign reversals between 2 d and 14 d.* For several cross-time-consistent pairs the sign reverses: Thbs1→Cd47 strengthens at 2 d (+2.62) and weakens by 14 d (−3.19), Cxcl2→Cxcr2 moves from +1.74 to −4.11, and Cxcl12→Cxcr4 from −0.87 to +3.54, tracing the transition from subacute immune recruitment to repair and remodelling (Table S10).
+
+**Supplementary Text S4. Extended methods detail.** *(Methods: data sources; gene-regulatory network construction; public TF-perturbation re-analysis.)*
+
+*Pre-processing.* Count matrices were loaded and processed with library-size normalisation (×10⁴) followed by log1p, under a fixed environment (numpy 2.2.6 / scipy 1.15.3 / pandas 2.3.3; `environment.yml` in the code archive). Cell-type composition was retained per cell for composition correction, and every cohort was processed under an identical protocol.
+
+*Permutation test and multiplicity control.* For each transition we permute the time labels (`n_perm` = 200, seed = 2) and recompute ΔW to build a per-edge null; the per-edge two-sided p-value is p_e = (1 + #{perm : |ΔW_null,e| ≥ |ΔW_obs,e|}) / (n_perm + 1). We chose n_perm = 200 as a balance between cost and the minimum attainable p-value (0.005); in the archived run on a single CPU core with the expression cache preloaded, all four transitions of the stitched axis completed in 495 s (≈ 2 min per transition). Because the smallest attainable p is far above the threshold needed for per-edge control, edge-level multiplicity correction is not usable at this design and the inferential statistics are the edge-set tests described under Methods (replicate-level re-estimation). The permutation pooled-FDR standardises each edge's |ΔW| by its null standard deviation, pools null z-scores across edges and permutations, and computes q-values without depending on p-resolution; it is reported for the archived cell-level run only.
+
+*SigCom LINCS query.* The `database` parameter was passed as the string library name; for each TF we submitted its human DoRothEA target program (up to 500 targets).
+
+*Replogle parsing.* Variant identifiers (Ensembl) were mapped to gene symbols with `mygene` (querymany, species = human); for each TF we (i) extracted its own perturbation row(s); (ii) computed the non-targeting-control baseline mean with `np.nan_to_num` to neutralise gemgroup-Z infinities; (iii) computed effect = perturbation mean − control mean; and (iv) tested target-gene down-shift with a one-sided Mann–Whitney U (alternative = "less"), Fisher odds ratio on bottom-quartile genes, and rank among all 332 candidate programs.

@@ -4,7 +4,7 @@ channels:
   - bioconda
   - defaults
 dependencies:
-  - python=3.11
+  - python=3.10.20
   - numpy=2.2.6
   - scipy=1.15.3
   - pandas=2.3.3
@@ -16,6 +16,6 @@ dependencies:
       - mygene
       - decoupler
       - requests
-# CellChat (§5.4) is used via the R package; run the R CellChat step
-# separately and feed its output back into the Python pipeline.
+# CellChat scoring is re-implemented in Python (gate1/rewiring_study/cellchat_py.py,
+# cc_diag.py); the R package is not required for any number in the manuscript.
 # GEARS comparison (gate1/gears_validation) requires torch + the GEARS repo.
