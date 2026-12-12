@@ -1,0 +1,90 @@
+# REPRODUCE.md — reviewer's quick check
+
+This page lists every *inferential* number the manuscript relies on, the single
+script that produces it, and the value that must come out. All analysis scripts
+live under `gate1/`; each writes a CSV whose columns the manuscript quotes
+directly. Nothing here needs a GPU and nothing needs the 2.8 GB stitched cache
+except the last item.
+
+If a number below does not reproduce, the manuscript is wrong, not the script —
+please report it in an issue.
+
+## 0. Environment
+
+```bash
+conda env create -f environment.yml     # numpy 2.2.6 / scipy 1.15.3 / pandas 2.3.3
+conda activate tsc-gnn
+```
+
+R is not required: CellChat scoring is re-implemented in Python
+(`gate1/rewiring_study/cc_*.py`) and validated against CellChat's published
+definitions.
+
+## 1. Inputs
+
+Only public accessions are used: GSE174574, GSE197731, GSE225948 (mouse stroke
+scRNA-seq), GSE332910 (mouse striatal snRNA-seq), GSE16561 (human whole-blood
+microarray), GSE269122 / GSE273163 (TF knockouts), Figshare 20029387 (K562
+genome-scale CRISPRi). Raw counts and derived matrices are **not** stored in this
+repository; the scripts build them from the accessions.
+
+If you were given the derived caches out of band, verify them first:
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `gate1/rewiring_study/rewiring_doro_cache_ct_X.npy` | 2,808,237,824 | `6292ee4af4af4d3a20ff492202a658029a38024cd68fc149a71c5dad6cb21d82` |
+| `gate1/rewiring_study/rewiring_doro_cache_ct_meta.npz` | 23,572,420 | `cb96e5c88a266176b028c78fb7f3a40f2ea3a99bd9464c9921b1cd316896e1d7` |
+| `gate1/rewiring_study/gse174_cache.npz` | 2,046,547,738 | `c7810afaeac4d867e1cf111ac5bea08ad21477c32fbb2774ed414a5c8e0f1a6e` |
+
+## 2. The five numbers that carry the argument
+
+All five are edge-set-level statements about a 4-versus-4 contrast of sequencing
+libraries. The independent unit is the library, so the permutation space is
+C(8,4) = 70 allocations and the smallest attainable two-sided p is 2/70 = 0.0286.
+
+| # | Claim in the manuscript | Command (from `gate1/`) | Output | Expected |
+|---|---|---|---|---|
+| 1 | Treatment contrast, 2 d sham vs 2 d stroke: 9.14× over exchangeability, p = 2/70 | `python w2_sample_level/run_w2_sample_level.py` | `w2_sample_level/W2_summary.txt`, `W2_edges_sham2d_vs_stroke2d.csv` | 3,697 estimable edges; 965 at the floor; 105.6 expected; 9.14×; p = 2/70 |
+| 2 | Time contrast, 2 d stroke vs 14 d stroke: 1.35×, p = 0.26 (null) | `python w9_joint_null/run_w10b_time.py` | `w9_joint_null/W10b_time.csv` | 4,289 estimable; 166 at the floor; 122.5 expected; 1.35×; p = 18/70 = 0.26 |
+| 3 | Injury contrast at the second stroke node, 2 d sham vs 14 d stroke: 6.98×, p = 2/70 | `python w2_sample_level/run_w2c_sham2d_vs_14dstroke.py` | `w2_sample_level/W2c_summary.csv`, `W2c_edges_sham2d_vs_14dstroke.csv` | 3,745 estimable; 747 at the floor; 107.0 expected; 6.98×; p = 2/70 |
+| 4 | Stratum excesses and the failed composition control | `python w3_ec_robustness/run_w3_ec_robustness.py` | `w3_ec_robustness/W3_robustness.csv` | microglia 6.78× (p = 2/70); endothelium all subtypes 2.45× (p = 2/70); EC1 alone 1.79× (p = 4/70 = 0.057, i.e. not significant) |
+| 5 | Joint null of the floor count, treatment contrast | `python w9_joint_null/run_w10_fixed.py` | `w9_joint_null/W10_fixed.csv`, `W10_k_distribution.csv` | null mean 105.6, null s.d. ≈ 15.5× the independence value; observed 965 above all but one of the 70 allocations |
+
+Rows 1–4 run in minutes on one CPU. Row 5 takes longer (it recomputes ΔW for
+every allocation); the archived output is included so it need not be re-run.
+
+## 3. The stitched-axis value (needs the 2.8 GB cache)
+
+The 14 d node of the stitched axis (`sham → 14 d`) is not a within-cohort 4v4:
+it pairs GSE174574 sham libraries with GSE225948 14 d libraries. The archived
+value for the five flagship edges (including `Cebpb → Il1b`, ΔW = −0.2384) was
+verified from scratch:
+
+```bash
+python w9_joint_null/repro_stitched_sham14d.py    # 495 s total for four transitions
+```
+
+Output `w9_joint_null/_flagship_audit_repro.csv` must match
+`gate1/rewiring_study/_flagship_audit_full.csv` to machine precision (largest
+observed difference 9.0e-17). This script loads the cache in §1 and needs
+≈ 3 GB of RAM.
+
+## 4. Deprecated scripts
+
+`w9_joint_null/run_w9_joint_null.py` is **superseded** and kept for the record
+only: it indexed gene rows by ASCII sort position instead of loading position,
+which mis-aligned the sufficient statistics against the expression matrix
+(`gate1/缺陷报告_索引错位_2026-12-11.md`). Use `run_w10_fixed.py`. The pooled
+cell-level contrast that the manuscript treats as a *comparator only* was
+affected by the same bug and was re-estimated after the fix; the library-level
+numbers in §2 never were.
+
+## 5. What is deliberately not in this archive
+
+- Raw GEO/Figshare downloads and the large `.npy` / `.npz` caches (see §1 for
+  hashes).
+- Journal figure deliverables (EPS/TIFF); these are regenerated by
+  `gate1/rewiring_study/make_submission_figures.py` from the PNG/SVG sources
+  that are included.
+- The held-out cohort working directory (`gate1/rewiring_study/heldout/`,
+  ≈ 11 GB); its scripts are included, its caches are not.

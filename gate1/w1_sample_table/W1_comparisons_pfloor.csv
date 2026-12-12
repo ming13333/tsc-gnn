@@ -1,0 +1,9 @@
+﻿comparison,n_units_A,n_units_B,min_two_sided_p_exact,identifiability
+brain Aged 2d: Sham(1) vs Stroke(2),1,2,0.6667,组内处理效应（可识别）
+brain Aged NA: Sham(1) vs Stroke(1),1,1,1.0,组内处理效应（可识别）
+brain Aged: Stroke 14d(1) vs 2d(2),1,2,0.6667,同臂时间变化（无同期 sham 对照）
+brain Aged: Stroke 14d(1) vs NA(1),1,1,1.0,同臂时间变化（无同期 sham 对照）
+brain Aged: Stroke 2d(2) vs NA(1),2,1,0.6667,同臂时间变化（无同期 sham 对照）
+brain Aged: Sham 2d(1) vs NA(1),1,1,1.0,纯时间漂移对照（无卒中）
+brain Young 2d: Sham(4) vs Stroke(4),4,4,0.0286,组内处理效应（可识别）
+brain Young: Stroke 14d(4) vs 2d(4),4,4,0.0286,同臂时间变化（无同期 sham 对照）

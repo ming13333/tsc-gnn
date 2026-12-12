@@ -1,0 +1,5 @@
+﻿transition,n_pooled_q05,estimable_at_library,at_floor_at_library,sign_agree,median_abs_dW_library,reference
+2d_14d,19,1.0,0.0,1.0,0.09,W2 2d stroke vs 14d stroke (4v4)
+sham_14d,36,5.0,0.0,2.0,0.0468,"W2c 2d sham vs 14d stroke (4v4, 同队列)"
+sham_24h,8,,,,,无同队列 4v4 对照（拼接轴，不可复现）
+24h_2d,28,,,,,无同队列 4v4 对照（拼接轴，不可复现）

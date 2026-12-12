@@ -1,0 +1,19 @@
+﻿gsm,study_ident,tissue,age,age_group,sex,treatment,arm,timepoint,replicate,n_cells,sample_desc,file
+GSM7060815,GR180716,brain,W8,Young,male,Sham,Sham,2d,1,3465,2d sham; hemisphere; CD45hi + MG + EC,GSM7060815_Brain_GR180716_counts.csv.gz
+GSM7060816,GR181128,brain,W8,Young,male,Sham,Sham,2d,2,4714,2d sham; hemisphere; CD45hi + MG + EC,GSM7060816_Brain_GR181128_counts.csv.gz
+GSM7060817,GR181212,brain,W10,Young,male,Sham,Sham,2d,3,3048,2d sham; hemisphere; CD45hi + MG + EC,GSM7060817_Brain_GR181212_counts.csv.gz
+GSM7060818,GR190110,brain,W8,Young,male,Sham,Sham,2d,4,3802,2d sham; hemisphere; CD45hi + MG + EC,GSM7060818_Brain_GR190110_counts.csv.gz
+GSM7060819,GR180426,brain,W8,Young,male,D02,Stroke,2d,1,3540,2d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060819_Brain_GR180426_counts.csv.gz
+GSM7060820,GR180614,brain,W8,Young,male,D02,Stroke,2d,2,3335,2d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060820_Brain_GR180614_counts.csv.gz
+GSM7060821,GR180919,brain,W8,Young,male,D02,Stroke,2d,3,3457,2d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060821_Brain_GR180919_counts.csv.gz
+GSM7060822,GR181024,brain,W8,Young,male,D02,Stroke,2d,4,4491,2d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060822_Brain_GR181024_counts.csv.gz
+GSM7060823,GR180125,brain,W10,Young,male,D14,Stroke,14d,1,2983,14d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060823_Brain_GR180125_counts.csv.gz
+GSM7060824,GR180613,brain,W8,Young,male,D14,Stroke,14d,2,2648,14d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060824_Brain_GR180613_counts.csv.gz
+GSM7060825,GR180905,brain,W8,Young,male,D14,Stroke,14d,3,2665,14d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060825_Brain_GR180905_counts.csv.gz
+GSM7060826,GR181114,brain,W8,Young,male,D14,Stroke,14d,4,5121,14d stroke; ipsilateral hemisphere; CD45hi + MG + EC,GSM7060826_Brain_GR181114_counts.csv.gz
+GSM7060827,GR210708,brain,M20,Aged,male,Sham,Sham,NA,1,1143,EC (54K); MG(52K); CD45hi(27k);,GSM7060827_Brain_aged_GR210708_counts.csv.gz
+GSM7060828,GR200728,brain,M18,Aged,female,Sham,Sham,2d,1,3069,2d sham; ipsilateral hemisphere; CD45hi MG + EC,GSM7060828_Brain_aged_GR200728_counts.csv.gz
+GSM7060829,GR200723,brain,M17,Aged,male,D02,Stroke,2d,1,1147,2d stroke; ipsilateral hemisphere; CD45hi MG + EC,GSM7060829_Brain_aged_GR200723_counts.csv.gz
+GSM7060830,GR200716,brain,M18,Aged,female,D02,Stroke,2d,1,2535,2d stroke; ipsilateral hemisphere; CD45hi MG + EC,GSM7060830_Brain_aged_GR200716_counts.csv.gz
+GSM7060831,GR210225,brain,M18,Aged,female,D02,Stroke,NA,2,1469,EC (20K); MG(20K); CD45hi(120k);,GSM7060831_Brain_aged_GR210225_counts.csv.gz
+GSM7060832,GR200812,brain,M18,Aged,female,D14,Stroke,14d,1,2636,14d stroke; ipsilateral hemisphere; CD45hi MG + EC,GSM7060832_Brain_aged_GR200812_counts.csv.gz

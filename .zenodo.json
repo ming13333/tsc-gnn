@@ -1,23 +1,17 @@
 {
-  "title": "TSC-GNN: Temporal/cell-State-Conditioned Graph Neural Network for Interpretable Gene-Regulatory Rewiring",
+  "title": "TSC-GNN: code and analysis archive for a fixed-prior framework for TF-target coupling change in single-cell data",
   "upload_type": "software",
-  "description": "TSC-GNN is a fixed-graph, linear-readout framework for recovering edge-level transcriptional rewiring (ΔW with permutation significance) from multi-timepoint, multi-condition single-cell RNA-seq. It is built as a recovery engine rather than a prediction engine: a fixed literature-curated causal gene-regulatory network (DoRothEA) is combined with a linear decoder so that the \"which edge changed and why\" question stays interpretable. The repository contains the analysis code for the accompanying manuscript, including GRN construction, edge-level rewiring with permutation testing, cell–cell communication analysis, cross-species and drug-repurposing validation, and public TF-perturbation re-analysis. All inputs are public; the pipeline runs fully offline after an initial mapping cache.",
+  "description": "TSC-GNN is a fixed-graph, linear-readout framework for recovering edge-level transcriptional rewiring (differential TF-target coupling, dW, with permutation significance) from multi-timepoint, multi-condition single-cell RNA-seq. It is built as a recovery engine rather than a prediction engine: a fixed literature-curated causal gene-regulatory network (DoRothEA) is combined with a linear decoder so that the question of which edge changed, and why, stays interpretable. The archive contains the analysis code for the accompanying manuscript, including GRN construction, edge-level rewiring with permutation testing, the replicate-level (library-unit) re-estimation used for all inferential claims, cell-cell communication analysis, cross-species and drug-repurposing analyses, and public TF-perturbation re-analysis. Version v1.1.0 adds the replicate-level re-analysis scripts (sample table, 4v4 exact permutation, joint null of the floor count, composition-held strata, detection-threshold sweep and leave-one-library-out stability), the fix for the cell-index alignment bug that affected the pooled cell-level contrast, and a one-page reproduction guide (REPRODUCE.md). Version v1.0.0 (2026-07-10) contained the earlier pooled cell-level pipeline only. All inputs are public; no new sequencing data were generated; the pipeline runs fully offline after an initial mapping cache.",
   "creators": [
     {
-      "name": "Luo, Ming",
-      "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Wenzhou Medical University (Lishui Central Hospital), Lishui, Zhejiang, China"
-    },
-    {
-      "name": "Mei, Yimin",
-      "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Wenzhou Medical University (Lishui Central Hospital), Lishui, Zhejiang, China"
-    },
-    {
-      "name": "Ye, Wangyang",
-      "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Wenzhou Medical University (Lishui Central Hospital), Lishui, Zhejiang, China"
-    },
-    {
       "name": "Huang, Wenwu",
-      "affiliation": "Department of Neurosurgery, The Fifth Affiliated Hospital of Wenzhou Medical University (Lishui Central Hospital), Lishui, Zhejiang, China"
+      "affiliation": "Department of Neurosurgery, Lishui Central Hospital, the Fifth Affiliated Hospital of Wenzhou Medical University, Lishui 323000, Zhejiang, China",
+      "orcid": "0009-0008-8080-8777"
+    },
+    {
+      "name": "Luo, Ming",
+      "affiliation": "Department of Neurosurgery, Lishui Central Hospital, the Fifth Affiliated Hospital of Wenzhou Medical University, Lishui 323000, Zhejiang, China",
+      "orcid": "0009-0005-4834-179X"
     }
   ],
   "license": "mit",
@@ -25,14 +19,23 @@
     "gene regulatory network",
     "single-cell RNA-seq",
     "stroke",
-    "perturbation modelling",
-    "graph neural network",
-    "interpretability",
     "transcriptional rewiring",
-    "DoRothEA"
+    "differential correlation",
+    "replicate-level inference",
+    "evidence grading",
+    "DoRothEA",
+    "interpretability"
   ],
   "access_right": "open",
-  "version": "v1.0.0",
-  "publication_date": "2026-07-10",
-  "notes": "Ming Luo and Yimin Mei contributed equally to this work. Wenwu Huang is the corresponding author (hwenwu321@gmail.com). This archive accompanies the manuscript \"TSC-GNN: ...\" and provides the analysis code; no new sequencing data were generated."
+  "version": "v1.1.0",
+  "publication_date": "2026-12-12",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ming13333/tsc-gnn/tree/v1.1.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Ming Luo is the corresponding author (lm962272@gmail.com). This archive accompanies the manuscript 'Decomposing TF-target coupling change in single-cell data: a fixed-prior framework with evidence grading, applied to ischemic stroke'. Cite the concept DOI 10.5281/zenodo.21289783, which always resolves to the latest version. No new sequencing data were generated."
 }

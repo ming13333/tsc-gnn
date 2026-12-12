@@ -1,0 +1,7 @@
+﻿stratum,status,E,pmin,n_floor,expected,xfold,binom_p,cells,med_abs_dW
+all cells (mixed),ok,2416,0.0286,788,69.0,11.42,0.00e+00,3465/4714/3048/3802/3540/3335/3457/4491,0.037
+MdC,skip(<150 cells in some lib),0,,,,,,,
+Mg,skip(<150 cells in some lib),0,,,,,,,
+EC,ok,1337,0.0286,234,38.2,6.13,4.03e-108,546/617/321/295/360/458/502/1171,0.055
+DC,skip(<150 cells in some lib),0,,,,,,,
+Gran,skip(<150 cells in some lib),0,,,,,,,

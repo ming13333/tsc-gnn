@@ -113,7 +113,7 @@ def _load_dorothea(species, confidence_levels, data_dir=None):
 
 def build_dorothea_grn(genes, species="mouse", confidence_levels=("A", "B", "C"),
                        id_to_symbol=None, X=None, state=None, n_sub=4000,
-                       seed=0, data_dir=None, add_self=True):
+                       seed=0, data_dir=None, add_self=True, prior_df=None):
     """构建 DoRothEA 因果方向 GRN（TF -> target 有向，边权含方向/置信）。
 
     返回 dict（与 build_grn 同接口）：
@@ -126,8 +126,18 @@ def build_dorothea_grn(genes, species="mouse", confidence_levels=("A", "B", "C")
     genes         : scRNA var 名列表（按数据顺序）
     id_to_symbol  : 可选 gene_id->symbol 映射；None 则 genes 本身当作 symbol
     X, state      : 可选，用于估计有向 state-affinity（与 k-NN 同协议）
+    prior_df      : 可选，外部先验表（列 source/target/weight[/confidence]）。
+                    给了就用它替代 DoRothEA 文件；若含 confidence 列则仍按
+                    confidence_levels 过滤。默认 None ⇒ 行为与旧版逐位一致。
     """
-    df = _load_dorothea(species, confidence_levels, data_dir=data_dir)
+    if prior_df is not None:
+        df = prior_df
+        if "confidence" in df.columns:
+            df = df[df["confidence"].isin(list(confidence_levels))]
+        prior_tag = "external"
+    else:
+        df = _load_dorothea(species, confidence_levels, data_dir=data_dir)
+        prior_tag = str(confidence_levels)
     G = len(genes)
     # 每基因索引对应的 symbol（统一 upper，跨物种/大小写鲁棒）
     if id_to_symbol is not None:
@@ -150,7 +160,7 @@ def build_dorothea_grn(genes, species="mouse", confidence_levels=("A", "B", "C")
     A = sp.csr_matrix((ww, (su, tv)), shape=(G, G))
     A.data = np.clip(A.data, -1.0, 1.0)
     print(f"  [dorothea] {species}: 基因覆盖 {len(sym2idx)}/{G}；"
-          f"保留边 {A.nnz}（confidence={confidence_levels}）")
+          f"保留边 {A.nnz}（prior={prior_tag}）")
 
     # 可选：有向 state-affinity（边活性 X_TF*X_target 对 state 回归）
     A_aff = sp.csr_matrix((G, G))

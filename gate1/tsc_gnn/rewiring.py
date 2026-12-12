@@ -45,6 +45,38 @@ def _residualize_pcs(Xu, Xv, X_full, n_pc=10):
     return Xu, Xv
 
 
+def _residualize_pcs_local(Xu, Xv, X_full, time_label, time_points, n_pc=10):
+    """**按时间点分别**估 PC 并残差化（消除跨时间点泄漏）。in-place 修改 Xu, Xv。
+
+    与 `_residualize_pcs` 的唯一差别：PC 只在**当前时间点的细胞**上估计，
+    因此残差化与求相关使用**同一个细胞子集**，不存在「用全局结构重建局部窗口」。
+
+    关键性质：若某端点在时间点 t 完全零检出，该列在 mask 内恒为 0
+    ⇒ 回归系数为 0 ⇒ 残差仍为 0 ⇒ **零方差被保留**，不会产生伪相关。
+    （`_residualize_pcs` 的全局版会把该窗口重建成非零值，见
+     `pc_artifact_empirical.py` 在真实数据上的实证。）
+    """
+    lab = np.asarray(time_label)
+    for t in time_points:
+        m = (lab == t)
+        n_t = int(m.sum())
+        if n_t <= n_pc + 1:
+            continue
+        Xt = np.ascontiguousarray(X_full[m], dtype=np.float32)
+        Xt -= Xt.mean(0, keepdims=True)
+        U_svd, S_svd, _ = spla.svd(
+            Xt, full_matrices=False, overwrite_a=True, check_finite=False)
+        PCs = (U_svd[:, :n_pc] * S_svd[:n_pc]).astype(np.float32)
+        del U_svd, S_svd, Xt
+        W = np.column_stack([np.ones(n_t, dtype=np.float32), PCs])
+        WtW_inv = np.linalg.inv(W.T @ W)
+        for M in (Xu, Xv):
+            sub = M[m]
+            beta = WtW_inv @ (W.T @ sub)
+            M[m] = sub - W @ beta
+    return Xu, Xv
+
+
 def _coupling_sums(Xu, Xv, Xuv, Xu2, Xv2, mask):
     """用 sgemv（m @ M）计算组内 Pearson r，无行拷贝。
 
@@ -188,7 +220,7 @@ def pooled_fdr(obs_dw, null_dw, transitions):
 
 def rewiring_table(grn, genes, X, time_label, state=None,
                    transitions=None, n_perm=200, seed=2,
-                   a_aff_threshold=None, n_pc=10):
+                   a_aff_threshold=None, n_pc=10, pc_mode="global"):
     """端到端 rewiring 分析 v2。
 
     参数
@@ -202,6 +234,8 @@ def rewiring_table(grn, genes, X, time_label, state=None,
     seed   : 随机种子。
     a_aff_threshold : 筛选 |A_aff| 超过该分位的边（None=全部）。
     n_pc   : PC 回归维数（0=不做组成校正，10=默认）。
+    pc_mode: "global"（默认，与旧版逐位一致）= 在全库矩阵上估 PC；
+             "local" = 在每个时间点掩码内单独估 PC（消除跨时间点泄漏）。
 
     返回 (df, transitions, time_points, manifest)。
     """
@@ -265,11 +299,14 @@ def rewiring_table(grn, genes, X, time_label, state=None,
 
     # ── PC 残差化（组成校正）──
     if n_pc > 0:
-        print(f"  [rewire] PC 回归组成校正 (n_pc={n_pc}) ...")
-        Xu, Xv = _residualize_pcs(
-            Xu, Xv,
-            np.ascontiguousarray(np.asarray(X, dtype=np.float32)),
-            n_pc=n_pc)
+        Xfull = np.ascontiguousarray(np.asarray(X, dtype=np.float32))
+        if pc_mode == "local":
+            print(f"  [rewire] local-PC 组成校正 (n_pc={n_pc}, 逐时间点) ...")
+            Xu, Xv = _residualize_pcs_local(
+                Xu, Xv, Xfull, time_label, time_points, n_pc=n_pc)
+        else:
+            print(f"  [rewire] 全局 PC 回归组成校正 (n_pc={n_pc}) ...")
+            Xu, Xv = _residualize_pcs(Xu, Xv, Xfull, n_pc=n_pc)
 
     # ── 预计算残差化后的乘积矩阵 ──
     Xuv = np.ascontiguousarray(Xu * Xv)
@@ -322,6 +359,7 @@ def rewiring_table(grn, genes, X, time_label, state=None,
         "n_perm": int(n_perm),
         "p_min": float(1 / (n_perm + 1)),
         "n_pc": int(n_pc),
+        "pc_mode": str(pc_mode),
         "seed_perm": int(seed),
         "a_aff_threshold": (float(a_aff_threshold)
                             if a_aff_threshold is not None else None),

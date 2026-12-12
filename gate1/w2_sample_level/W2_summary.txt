@@ -1,0 +1,16 @@
+### 2d Sham vs 2d Stroke
+estimable edges = 3697, p 分辨率下限 = 0.0286
+p <= pmin : 965  (零假设下期望 105.6, 二项检验 p=0.00e+00)
+q_BH<0.05 : 0   p<0.10 : 1658
+细胞级 q<0.05（对照，仅量化膨胀）: 3682
+sample-level vs pooled-cell ΔW 排序 Spearman ρ = 0.937
+TF 候选（max|ΔW_r|, 边数≥5）: Fos(0.3703,159), Stat2(0.2708,20), Cebpb(0.2678,14), Hif1a(0.2652,88), Spi1(0.249,255), Ets1(0.2411,277), Stat1(0.2393,353), Jun(0.2352,42), Trp53(0.1979,183), Nfe2l2(0.1622,5), Ctcf(0.1545,178), Bach1(0.1468,16)
+
+### 2d Stroke vs 14d Stroke
+estimable edges = 4289, p 分辨率下限 = 0.0286
+p <= pmin : 166  (零假设下期望 122.5, 二项检验 p=8.66e-05)
+q_BH<0.05 : 0   p<0.10 : 478
+细胞级 q<0.05（对照，仅量化膨胀）: 4241
+sample-level vs pooled-cell ΔW 排序 Spearman ρ = 0.870
+TF 候选（max|ΔW_r|, 边数≥5）: Jun(0.2512,50), Egr1(0.2108,279), Ets1(0.2004,301), Fos(0.1929,179), Hif1a(0.1736,95), Spi1(0.1464,282), Mef2c(0.1404,6), Epas1(0.1257,23), Stat2(0.1054,30), Stat1(0.1035,409), Cebpd(0.098,10), Cebpa(0.098,254)
+

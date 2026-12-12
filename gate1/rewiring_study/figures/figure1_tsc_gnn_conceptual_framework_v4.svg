@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4470" height="2799" viewBox="0 0 1620 1074">
+<title>tsc_gnn_conceptual_framework_v4.pos</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker></defs>
+<rect x="1175.0" y="511.0" width="345.0" height="154.0" rx="4" ry="4" fill="#C8E6C9" stroke="none" stroke-width="0"/>
+<text x="1347.5" y="562.4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#212121" text-anchor="middle"><tspan x="1347.5" dy="0">Native-lineage KO: direction consistent</tspan><tspan x="1347.5" dy="20.8">GATA2 OE → strong self-specific mimicker</tspan><tspan x="1347.5" dy="20.8">sc-CRISPR K562 null: context boundary</tspan><tspan x="1347.5" dy="20.8">Causal support is context-gated</tspan></text>
+<rect x="80.0" y="810.0" width="1440.0" height="28.0" rx="4" ry="4" fill="#F9A825" stroke="none" stroke-width="0"/>
+<text x="800.0" y="828.9" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="800.0" dy="0">⚠ Scope &amp; Interpretation</tspan></text>
+<rect x="810.0" y="511.0" width="345.0" height="154.0" rx="4" ry="4" fill="#C8E6C9" stroke="none" stroke-width="0"/>
+<text x="982.5" y="562.4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#212121" text-anchor="middle"><tspan x="982.5" dy="0">HDAC inhibitors &amp; statins emerge</tspan><tspan x="982.5" dy="20.8">LINCS reverse mapping yields candidates</tspan><tspan x="982.5" dy="20.8">Permutation test: non-significant</tspan><tspan x="982.5" dy="20.8">→ Proof-of-concept only, not drug efficacy</tspan></text>
+<rect x="920.0" y="133.0" width="600.0" height="52.0" rx="4" ry="4" fill="#E3F2FD" stroke="none" stroke-width="0"/>
+<text x="1220.0" y="154.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#1565C0" text-anchor="middle"><tspan x="1220.0" dy="0">Decompose coupling change</tspan><tspan x="1220.0" dy="20.8">against a fixed prior</tspan></text>
+<rect x="80.0" y="485.0" width="345.0" height="26.0" rx="4" ry="4" fill="#4CAF50" stroke="none" stroke-width="0"/>
+<text x="252.5" y="502.6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="252.5" dy="0">L2 — Known biology</tspan></text>
+<rect x="580.0" y="705.0" width="440.0" height="90.0" rx="4" ry="4" fill="#81C784" stroke="none" stroke-width="0"/>
+<text x="800.0" y="745.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="800.0" dy="0">Drug Repurposing</tspan><tspan x="800.0" dy="20.8">Hypotheses</tspan></text>
+<rect x="80.0" y="185.0" width="600.0" height="30.0" rx="4" ry="4" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="380.0" y="203.8" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#9E9E9E" text-anchor="middle"><tspan x="380.0" dy="0">Prediction-oriented: gene-level association testing</tspan></text>
+<path d="M380.0,215.0 L380.0,230.0 L800.0,230.0 L800.0,245.0" fill="none" stroke="#333333" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="80.0" y="133.0" width="600.0" height="52.0" rx="4" ry="4" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="380.0" y="154.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#616161" text-anchor="middle"><tspan x="380.0" dy="0">Static disease snapshot → Differential expression</tspan><tspan x="380.0" dy="20.8">Cannot identify which coupling changes are supportable</tspan></text>
+<rect x="80.0" y="511.0" width="345.0" height="154.0" rx="4" ry="4" fill="#C8E6C9" stroke="none" stroke-width="0"/>
+<text x="252.5" y="562.4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#212121" text-anchor="middle"><tspan x="252.5" dy="0">Sox10/Sox2/Sox9 programs reproduced</tspan><tspan x="252.5" dy="20.8">Remyelination &amp; inflammation modules</tspan><tspan x="252.5" dy="20.8">Sox10→Plp1 axis at repair peak</tspan><tspan x="252.5" dy="20.8">Biological plausibility confirmed</tspan></text>
+<rect x="80.0" y="705.0" width="440.0" height="90.0" rx="4" ry="4" fill="#C8E6C9" stroke="none" stroke-width="0"/>
+<text x="300.0" y="745.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#2E7D32" text-anchor="middle"><tspan x="300.0" dy="0">Ranked Master</tspan><tspan x="300.0" dy="20.8">Regulatory Programs</tspan></text>
+<path d="M520.0,750.0 L550.0,750.0 L550.0,750.0 L580.0,750.0" fill="none" stroke="#333333" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1080.0" y="705.0" width="440.0" height="90.0" rx="4" ry="4" fill="#1B5E20" stroke="none" stroke-width="0"/>
+<text x="1300.0" y="745.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="1300.0" dy="0">Candidate Targets</tspan><tspan x="1300.0" dy="20.8">(hypothesis only)</tspan></text>
+<path d="M680.0,159.0 L800.0,159.0 L800.0,159.0 L920.0,159.0" fill="none" stroke="#333333" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="800.0" y="40.8" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#212121" text-anchor="middle"><tspan x="800.0" dy="0">An evidence-graded framework for prior-anchored coupling decomposition</tspan></text>
+<rect x="445.0" y="485.0" width="345.0" height="26.0" rx="4" ry="4" fill="#4CAF4F" stroke="none" stroke-width="0"/>
+<text x="617.5" y="502.6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#212121" text-anchor="middle"><tspan x="617.5" dy="0">L1 — Reproducible discovery</tspan></text>
+<rect x="920.0" y="105.0" width="600.0" height="28.0" rx="4" ry="4" fill="#1565C0" stroke="none" stroke-width="0"/>
+<text x="1220.0" y="123.9" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="1220.0" dy="0">TSC-GNN Conceptual Advance  </tspan></text>
+<rect x="820.0" y="318.0" width="680.0" height="89.7" rx="4" ry="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1160.0" y="337.3" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#212121" text-anchor="middle"><tspan x="1160.0" dy="0">Independent human stroke blood activation confirms core programs</tspan><tspan x="1160.0" dy="20.8"></tspan><tspan x="1160.0" dy="20.8">  GSE16561 bulk: SOX10 / CEBPB / GATA2 modules all activated</tspan><tspan x="1160.0" dy="20.8">  (Boundary: peripheral blood, not brain)</tspan></text>
+<rect x="80.0" y="245.0" width="1440.0" height="172.7" rx="4" ry="4" fill="#E8F5E9" stroke="none" stroke-width="0"/>
+<rect x="445.0" y="511.0" width="345.0" height="154.0" rx="4" ry="4" fill="#C8E6C9" stroke="none" stroke-width="0"/>
+<text x="617.5" y="562.4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#212121" text-anchor="middle"><tspan x="617.5" dy="0">Cross-cohort TF rankings reproduce</tspan><tspan x="617.5" dy="20.8">Spearman ρ = 0.48–0.55</tspan><tspan x="617.5" dy="20.8">Technical robustness validated</tspan><tspan x="617.5" dy="20.8">Edge identities dataset-specific</tspan></text>
+<rect x="80.0" y="105.0" width="600.0" height="28.0" rx="4" ry="4" fill="#9E9E9E" stroke="none" stroke-width="0"/>
+<text x="380.0" y="123.9" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="380.0" dy="0">Existing Paradigm  </tspan></text>
+<rect x="920.0" y="185.0" width="600.0" height="30.0" rx="4" ry="4" fill="#E3F2FD" stroke="none" stroke-width="0"/>
+<text x="1220.0" y="203.8" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#1976D2" text-anchor="middle"><tspan x="1220.0" dy="0">Evidence-graded: temporal-state-conditioned coupling decomposition</tspan></text>
+<path d="M1220.0,215.0 L1220.0,230.0 L800.0,230.0 L800.0,245.0" fill="none" stroke="#333333" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80.0" y="56.0" width="1440.0" height="34.0" rx="4" ry="4" fill="#FFF8E1" stroke="none" stroke-width="0"/>
+<text x="800.0" y="78.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#B8860B" text-anchor="middle"><tspan x="800.0" dy="0">From temporal coupling contrasts to evidence-graded interpretation</tspan></text>
+<rect x="1175.0" y="485.0" width="345.0" height="26.0" rx="4" ry="4" fill="#4CAF4F" stroke="none" stroke-width="0"/>
+<text x="1347.5" y="502.6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#212121" text-anchor="middle"><tspan x="1347.5" dy="0">L5 — Directional causal support</tspan></text>
+<rect x="80.0" y="678.0" width="1435.7" height="22.0" rx="4" ry="4" fill="#00695C" stroke="none" stroke-width="0"/>
+<text x="797.9" y="692.9" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="797.9" dy="0">Clinical Translation</tspan></text>
+<rect x="810.0" y="485.0" width="345.0" height="26.0" rx="4" ry="4" fill="#4CAF50" stroke="none" stroke-width="0"/>
+<text x="982.5" y="502.6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="982.5" dy="0">L4 — Hypothesis generation</tspan></text>
+<rect x="820.0" y="290.0" width="680.0" height="28.0" rx="4" ry="4" fill="#4CAF50" stroke="none" stroke-width="0"/>
+<text x="1160.0" y="308.6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="1160.0" dy="0">L3b: Expression Convergence</tspan></text>
+<rect x="100.0" y="318.0" width="680.0" height="89.7" rx="4" ry="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="440.0" y="347.7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#212121" text-anchor="middle"><tspan x="440.0" dy="0">Mouse programs project onto human regulatory architecture</tspan><tspan x="440.0" dy="20.8"></tspan><tspan x="440.0" dy="20.8">  SOX10 → myelin / oligodendrocyte       CEBPB / GATA2 → neuroinflammation</tspan></text>
+<path d="M1020.0,750.0 L1050.0,750.0 L1050.0,750.0 L1080.0,750.0" fill="none" stroke="#333333" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80.0" y="245.0" width="1440.0" height="32.0" rx="4" ry="4" fill="#1B5E20" stroke="none" stroke-width="0"/>
+<text x="800.0" y="266.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="800.0" dy="0">★  Cross-species Regulatory Convergence (L3) — Core Conceptual Innovation  ★</tspan></text>
+<rect x="100.0" y="290.0" width="680.0" height="28.0" rx="4" ry="4" fill="#4CAF50" stroke="none" stroke-width="0"/>
+<text x="440.0" y="308.6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle"><tspan x="440.0" dy="0">L3a: Structural Convergence</tspan></text>
+<text x="770.7" y="175.8" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="bold" fill="#212121" text-anchor="middle"><tspan x="770.7" dy="0">→</tspan></text>
+<rect x="80.0" y="838.0" width="1440.0" height="56.0" rx="4" ry="4" fill="#FFFDE7" stroke="none" stroke-width="0"/>
+<text x="800.0" y="871.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#212121" text-anchor="middle"><tspan x="800.0" dy="0">This framework prioritizes interpretability over prediction accuracy.  Edge-level results describe coupling patterns, not gene-level causal validation.</tspan></text>
+<rect x="80.0" y="432.0" width="1440.0" height="36.0" rx="4" ry="4" fill="#E8F5E9" stroke="none" stroke-width="0"/>
+<text x="800.0" y="455.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1B5E20" text-anchor="middle"><tspan x="800.0" dy="0">Dynamic regulatory programs are conserved across species, confirmed by independent human activation, and consistent with perturbation data.</tspan></text>
+</svg>
