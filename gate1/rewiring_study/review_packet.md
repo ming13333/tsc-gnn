@@ -168,7 +168,7 @@ C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md
 ## 5. 关键数值卡
 
 ### 5.1 稿件规模与格式状态
-- 正文（L1–319）**18,134 词**；Abstract→Conclusions（L11–205）**12,411 词**；参考文献 1,684 词（58 条）
+- 正文（L1–319）**18,138 词**；Abstract→Conclusions（L11–205）**12,410 词**；参考文献 1,684 词（58 条）
 - 8 图 / 2 表 / 58 文献 / 10 个一级章节；**摘要 342 词**（三段正文 + 三个粗体标签，不计关键词行；上限 350）；关键词 7 个（限 3–10）
 - 计算规模：预测基准 90 配置（50 single + 40 combo）；敏感性网格 21 配置 × 4 转移；池化 FDR 覆盖 11,434 条测试边；状态条件化后 15,649 边；先验全集 32,529 边
 
@@ -231,7 +231,7 @@ C:\D\workbuddy\科研\虚拟敲除\gate1\rewiring_study\manuscript_bmc_v1.md
 | APC | US$3,090（全 OA） |
 | 评审方式 | 透明评审：接收后审稿报告随文公开，审稿人不具名 |
 | 分区 | JCR Q1（Math & Comp Biol 9/67）；中科院 2025 升级版 **生物学 4 区**，2026 新锐版 3 区 |
-| 代码 | github.com/ming13333/tsc-gnn；Zenodo concept DOI 10.5281/zenodo.21289783（→ v1.1.0） |
+| 代码 | github.com/ming13333/tsc-gnn；Zenodo concept DOI 10.5281/zenodo.21289783（→ v1.1.1） |
 | 数据 accession | GSE174574 / GSE197731 / GSE225948 / GSE332910 / GSE16561 / GSE269122 / GSE273163；Figshare 20029387 |
 | AI 披露 | 三处：Methods 子节（L278–283）+ Cover Letter + Additional file 明细；工具名待作者最终确认（现写 WorkBuddy 5.3.8） |
 | 转投通道 | 不投 Heliyon transfer（2027-01-09 不点即自动失效） |

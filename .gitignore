@@ -72,3 +72,26 @@ gate1/rewiring_study/figures/submission/
 gate1/rewiring_study/**/*.docx
 !gate1/rewiring_study/manuscript_bmc_v1.docx
 *.pdf
+
+# ---- Archive hygiene (v1.1.1) ----
+# Submission paperwork that must not travel with the code archive: cover letters and
+# reviewer lists addressed to other journals, declarations, and internal checklists
+# that quote confidential reviewer reports.
+gate1/rewiring_study/Cover_Letter_*
+gate1/rewiring_study/Suggested_Reviewers_*
+gate1/rewiring_study/Declaration_of_Interests*
+gate1/rewiring_study/Patterns_submission_package/
+gate1/rewiring_study/manuscript_v4_*
+gate1/rewiring_study/manuscript_v[5-9]*
+gate1/rewiring_study/manuscript_v1[0-9]*
+gate1/rewiring_study/manuscript_r1*
+gate1/rewiring_study/manuscript_R1*
+gate1/rewiring_study/manuscript_0802*
+gate1/rewiring_study/审稿意见逐条答复核对_*
+gate1/rewiring_study/外审意见处置_*
+gate1/rewiring_study/RE_REVIEW_*
+gate1/rewiring_study/Journal_Recommendation_Report*
+gate1/rewiring_study/figures/graphical_abstract*
+# One-off sync helpers from the v6 era; they target files that no longer exist
+/sync_manuscript.py
+/sync_manually.bat

@@ -1,7 +1,7 @@
 {
   "title": "TSC-GNN: code and analysis archive for a fixed-prior framework for TF-target coupling change in single-cell data",
   "upload_type": "software",
-  "description": "TSC-GNN is a fixed-graph, linear-readout framework for recovering edge-level transcriptional rewiring (differential TF-target coupling, dW, with permutation significance) from multi-timepoint, multi-condition single-cell RNA-seq. It is built as a recovery engine rather than a prediction engine: a fixed literature-curated causal gene-regulatory network (DoRothEA) is combined with a linear decoder so that the question of which edge changed, and why, stays interpretable. The archive contains the analysis code for the accompanying manuscript, including GRN construction, edge-level rewiring with permutation testing, the replicate-level (library-unit) re-estimation used for all inferential claims, cell-cell communication analysis, cross-species and drug-repurposing analyses, and public TF-perturbation re-analysis. Version v1.1.0 adds the replicate-level re-analysis scripts (sample table, 4v4 exact permutation, joint null of the floor count, composition-held strata, detection-threshold sweep and leave-one-library-out stability), the fix for the cell-index alignment bug that affected the pooled cell-level contrast, and a one-page reproduction guide (REPRODUCE.md). Version v1.0.0 (2026-07-10) contained the earlier pooled cell-level pipeline only. All inputs are public; no new sequencing data were generated; the pipeline runs fully offline after an initial mapping cache.",
+  "description": "TSC-GNN is a fixed-graph, linear-readout framework for recovering edge-level transcriptional rewiring (differential TF-target coupling, dW, with permutation significance) from multi-timepoint, multi-condition single-cell RNA-seq. It is built as a recovery engine rather than a prediction engine: a fixed literature-curated causal gene-regulatory network (DoRothEA) is combined with a linear decoder so that the question of which edge changed, and why, stays interpretable. The archive contains the analysis code for the accompanying manuscript, including GRN construction, edge-level rewiring with permutation testing, the replicate-level (library-unit) re-estimation used for all inferential claims, cell-cell communication analysis, cross-species and drug-repurposing analyses, and public TF-perturbation re-analysis. Version v1.1.0 adds the replicate-level re-analysis scripts (sample table, 4v4 exact permutation, joint null of the floor count, composition-held strata, detection-threshold sweep and leave-one-library-out stability), the fix for the cell-index alignment bug that affected the pooled cell-level contrast, and a one-page reproduction guide (REPRODUCE.md). Version v1.1.1 (2026-12-13) is identical in code to v1.1.0 and only removes submission paperwork that must not travel with a code archive (cover letters and reviewer lists addressed to other journals, superseded manuscript binaries, and internal checklists that quote confidential reviewer reports); the archive shrinks from 52 MB to about 18 MB. Version v1.0.0 (2026-07-10) contained the earlier pooled cell-level pipeline only. All inputs are public; no new sequencing data were generated; the pipeline runs fully offline after an initial mapping cache.",
   "creators": [
     {
       "name": "Huang, Wenwu",
@@ -27,11 +27,10 @@
     "interpretability"
   ],
   "access_right": "open",
-  "version": "v1.1.0",
-  "publication_date": "2026-12-12",
+  "version": "v1.1.1",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/ming13333/tsc-gnn/tree/v1.1.0",
+      "identifier": "https://github.com/ming13333/tsc-gnn/tree/v1.1.1",
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"
