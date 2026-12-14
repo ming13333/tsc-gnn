@@ -27,6 +27,7 @@ PAIRS = [
     ("Fig6", "figure6_L5_triangulation.svg", "figure6_L5_triangulation.png"),
     ("Fig7", "figure7_evidence_ladder_bmc.svg", "figure7_evidence_ladder_bmc.png"),
     ("Fig8", "cellchat_rewiring_heatmap.svg", "cellchat_rewiring_heatmap.png"),
+    ("Fig9", "figure9_prior_audit.svg", "figure9_prior_audit.png"),
     ("FigS1", "figureS1_pc_correction.svg", "figureS1_pc_correction.png"),
     ("FigS2", "supp_fig_s2_cellchat_24h_48h.svg", "supp_fig_s2_cellchat_24h_48h.png"),
 ]

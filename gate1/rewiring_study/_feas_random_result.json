@@ -1,0 +1,65 @@
+[
+ {
+  "tag": "real(AB)",
+  "E": 3697,
+  "floor": 965,
+  "exp": 105.6,
+  "fold": 9.136
+ },
+ {
+  "tag": "rand1",
+  "E": 3697,
+  "floor": 1025,
+  "exp": 105.6,
+  "fold": 9.704
+ },
+ {
+  "tag": "rand2",
+  "E": 3697,
+  "floor": 961,
+  "exp": 105.6,
+  "fold": 9.098
+ },
+ {
+  "tag": "rand3",
+  "E": 3697,
+  "floor": 943,
+  "exp": 105.6,
+  "fold": 8.928
+ },
+ {
+  "tag": "rand4",
+  "E": 3697,
+  "floor": 962,
+  "exp": 105.6,
+  "fold": 9.107
+ },
+ {
+  "tag": "shufPair1",
+  "E": 3697,
+  "floor": 973,
+  "exp": 105.6,
+  "fold": 9.212
+ },
+ {
+  "tag": "shufPair2",
+  "E": 3697,
+  "floor": 913,
+  "exp": 105.6,
+  "fold": 8.643
+ },
+ {
+  "tag": "shufPair3",
+  "E": 3697,
+  "floor": 965,
+  "exp": 105.6,
+  "fold": 9.136
+ },
+ {
+  "tag": "shufPair4",
+  "E": 3697,
+  "floor": 929,
+  "exp": 105.6,
+  "fold": 8.795
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "stratum": "all",
+  "status": "ok",
+  "cells": [
+   3465,
+   4714,
+   3048,
+   3802,
+   3540,
+   3335,
+   3457,
+   4491
+  ],
+  "E": 3697,
+  "floor": 454,
+  "exp": 105.63,
+  "real_fold": 4.2981,
+  "real_pos": 0.8,
+  "rand_mean": 3.7301,
+  "rand_sd": 0.1473,
+  "rand_min": 3.6259,
+  "rand_max": 3.8342,
+  "rand_q025": 3.6311,
+  "rand_q975": 3.829,
+  "n_rand": 2,
+  "exceed": 0,
+  "emp_p": 0.3333333333333333,
+  "z_of_real": 3.857,
+  "ratio_over_mean": 1.152,
+  "normalisation": "log1p(CPM x1e4, nCount_RNA)",
+  "folds": [
+   3.6259,
+   3.8342
+  ],
+  "elapsed_s": 3.4
+ }
+]

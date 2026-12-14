@@ -26,6 +26,7 @@ FIG_MAP = {"1": "figure1_framework_bmc.png", "2": "figure2_prediction_benchmark.
            "3": "figure3_rewiring_heatmaps.png", "4": "figure4_cross_species.png",
            "5": "figure5_drug_reversal.png", "6": "figure6_L5_triangulation.png",
            "7": "figure7_evidence_ladder_bmc.png", "8": "cellchat_rewiring_heatmap.png",
+           "9": "figure9_prior_audit.png",
            "S1": "figureS1_pc_correction.png", "S2": "supp_fig_s2_cellchat_24h_48h.png"}
 FIG_SEEN = set()
 

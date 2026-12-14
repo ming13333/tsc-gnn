@@ -150,3 +150,10 @@ gate1/AUDIT_REPORT*
 gate1/rewiring_study/deai_*
 gate1/rewiring_study/检出率*
 gate1/*缺陷报告*
+# 2026-12-14 A-route: working backups and internal change logs stay out of the archive
+gate1/rewiring_study/*.bak*
+gate1/rewiring_study/改动清单_A路线*
+# 2026-12-14: the audit's result JSONs and its derived table are small and make Table S14 verifiable offline
+!gate1/rewiring_study/_feas_*.json
+!gate1/rewiring_study/_fig9_stats.md
+!gate1/rewiring_study/_l2_marker_null.json

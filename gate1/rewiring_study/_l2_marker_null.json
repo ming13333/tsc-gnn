@@ -1,0 +1,59 @@
+{
+ "threshold_q": 0.05,
+ "n_targets": 70,
+ "n_rand": 2000,
+ "seed": 2026,
+ "results": {
+  "Oligodendrocyte": {
+   "markers_total": 5,
+   "markers_in_space": 3,
+   "markers_present": [
+    "Mbp",
+    "Olig2",
+    "Plp1"
+   ],
+   "hits": 1,
+   "n_targets": 70,
+   "odds_ratio": 49.46,
+   "null_median": 0.0,
+   "null_q975": 0.0,
+   "exceed": 49,
+   "n": 2000,
+   "emp_p": 0.025
+  },
+  "Neuron": {
+   "markers_total": 5,
+   "markers_in_space": 2,
+   "markers_present": [
+    "Gabbr1",
+    "Rbfox3"
+   ],
+   "hits": 0,
+   "n_targets": 70,
+   "odds_ratio": 0.0,
+   "null_median": 0.0,
+   "null_q975": 0.0,
+   "exceed": 2000,
+   "n": 2000,
+   "emp_p": 1.0
+  },
+  "Microglia": {
+   "markers_total": 6,
+   "markers_in_space": 4,
+   "markers_present": [
+    "Aif1",
+    "Itgam",
+    "Siglech",
+    "Tmem119"
+   ],
+   "hits": 0,
+   "n_targets": 70,
+   "odds_ratio": 0.0,
+   "null_median": 0.0,
+   "null_q975": 32.97,
+   "exceed": 2000,
+   "n": 2000,
+   "emp_p": 1.0
+  }
+ }
+}
