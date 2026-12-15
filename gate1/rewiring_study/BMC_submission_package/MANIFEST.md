@@ -1,6 +1,6 @@
 # BMC Bioinformatics 投稿包（`BMC_submission_package/`）
 
-生成时间：2026-12-14 20:40（**A 路线：边集超额整体撤下 + 匹配先验与深度审计** → 新增 Results/Methods 小节、Fig 9、Table S14、Additional file 5、6 条新文献并全文重编号）｜ 源稿：`manuscript_bmc_v1.md`（21,059 词 / 64 文献 / 摘要 332 词 / 9 图 / 2 表）+ `Supplementary_BMC_v1.md`
+生成时间：2026-12-15 10:20（**A 路线改稿后压缩**：正文 21,059 → 20,332 词，逐段改写 22 处、不增删行，42 条行号锚点零漂移；结论数字未动）｜ 源稿：`manuscript_bmc_v1.md`（20,332 词 / 64 文献 / 摘要 332 词 / 9 图 / 2 表）+ `Supplementary_BMC_v1.md`
 
 **署名（2026-12-12 定）**：两位作者，Wenwu Huang（第一作者，ORCID 0009-0008-8080-8777）、Ming Luo（通讯作者，ORCID 0009-0005-4834-179X，lm962272@gmail.com）。原 Yimin Mei、Wangyang Ye 已从作者列表移除，CRediT 贡献声明按两人重写。
 
@@ -20,7 +20,7 @@
 
 ## 二、数字卡（与稿件逐项一致）
 
-- 正文 **21,059 词**；Abstract→Conclusions **14,721 词**；摘要 **332 词**（限 350）；关键词 7 个
+- 正文 **20,332 词**；Abstract→Conclusions **14,035 词**；摘要 **332 词**（限 350）；关键词 7 个
 - 图 **9** 张、表 **2** 张、参考文献 **64** 条（Vancouver，编号 1–64，正文全部引用、无缺号、编号严格按首次出现顺序；脚本 `renumber_refs_a_route.py` 自检 1..64 连续）
 - 附加文件 **5** 个（Additional file 1 = 补充材料 docx；2–4 = per-edge CSV；**5 = 匹配随机先验 fold 序列**）。文字改动后行号整体漂移，`review_packet.md` 第 4 节已按 42 条锚点重生成（末行 L421）
 - 一级章节 10 个（Abstract / Background / Results / Discussion / Conclusions / Methods / List of abbreviations / Declarations / References / Figure legends）
