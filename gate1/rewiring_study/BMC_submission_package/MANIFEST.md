@@ -1,6 +1,6 @@
 # BMC Bioinformatics 投稿包（`BMC_submission_package/`）
 
-生成时间：2026-12-15 10:20（**A 路线改稿后压缩**：正文 21,059 → 20,332 词，逐段改写 22 处、不增删行，42 条行号锚点零漂移；结论数字未动）｜ 源稿：`manuscript_bmc_v1.md`（20,332 词 / 64 文献 / 摘要 332 词 / 9 图 / 2 表）+ `Supplementary_BMC_v1.md`
+生成时间：2026-12-15 14:10（**封面信按审稿意见重写 + 两处口径核销**：封面信首段改为 9.14× vs 9.23× 的匹配随机对照叙事，删去 4/90、Jaccard、65%、12v12 估算与政策引语；正文改 p=0.086 归属（实为 EC 分层 1.5×，全细胞为 2/70）、strict `>` 口径 3 处、BH 表述 3 处、残余与深度伪对照措辞）｜ 源稿：`manuscript_bmc_v1.md`（20,384 词 / 64 文献 / 摘要 338 词 / 9 图 / 2 表）+ `Supplementary_BMC_v1.md`
 
 **署名（2026-12-12 定）**：两位作者，Wenwu Huang（第一作者，ORCID 0009-0008-8080-8777）、Ming Luo（通讯作者，ORCID 0009-0005-4834-179X，lm962272@gmail.com）。原 Yimin Mei、Wangyang Ye 已从作者列表移除，CRediT 贡献声明按两人重写。
 
@@ -14,13 +14,13 @@
 | `Additional_file_3_edges_2d_stroke_vs_14d_stroke.csv` | Additional file 3 | 时间对比 per-edge 全表（4,289 边） |
 | `Additional_file_4_edges_2d_sham_vs_14d_stroke.csv` | Additional file 4 | 14 d 节点损伤对比 per-edge 全表（3,745 边，W2c） |
 | `Additional_file_5_matched_priors.csv` | Additional file 5 | Figure 9 / Table S14 的 4,600 个匹配随机先验 fold 值（9 个对照 × 各自随机集数，含真实 fold 与 E） |
-| `03_Cover_Letter.txt` | Cover letter（文本框粘贴） | **纯文本版，已剥除全部 `**` `*` `#` 标记（残留 0），全选即可直接粘贴**；`03_Cover_Letter.md` 保留为可编辑源。日期仍为 11 December 2026，若在别的日期提交请自行改首行 |
+| `03_Cover_Letter.txt` | Cover letter（文本框粘贴） | **2026-12-15 版（首行日期 15 December 2026）**：纯文本，`**` `*` `#` 残留 0；`03_Cover_Letter.md` 为源。首段 = 965 vs 105.6（9.14×）落在 400 匹配随机（9.23×，p=0.66）内；不再含 4/90、Jaccard、65%、43 边、政策引语与“事前固定”承诺 |
 | `Figures/Fig1–9.eps` `.tif` | Figure files | 主图 9 张，EPS 为矢量（首选），TIFF 为位图备用 |
 | `Figures/FigS1–S2.eps` `.tif` | Figure files | 补充图 2 张；若并入 Additional file 则不必单独上传 |
 
 ## 二、数字卡（与稿件逐项一致）
 
-- 正文 **20,332 词**；Abstract→Conclusions **14,035 词**；摘要 **332 词**（限 350）；关键词 7 个
+- 正文 **20,384 词**；Abstract→Conclusions **14,084 词**；摘要 **338 词**（限 350）；关键词 7 个
 - 图 **9** 张、表 **2** 张、参考文献 **64** 条（Vancouver，编号 1–64，正文全部引用、无缺号、编号严格按首次出现顺序；脚本 `renumber_refs_a_route.py` 自检 1..64 连续）
 - 附加文件 **5** 个（Additional file 1 = 补充材料 docx；2–4 = per-edge CSV；**5 = 匹配随机先验 fold 序列**）。文字改动后行号整体漂移，`review_packet.md` 第 4 节已按 42 条锚点重生成（末行 L421）
 - 一级章节 10 个（Abstract / Background / Results / Discussion / Conclusions / Methods / List of abbreviations / Declarations / References / Figure legends）
@@ -76,7 +76,7 @@ EPS 由 SVG 矢量重渲染（cairo 1.18.4，PostScript Level 2，**无嵌入位
 
 ## 四、尚未完成 / 需你确认
 
-1. ~~**Cover letter 需粘贴后清标记**~~ **已完成（2026-12-13）**：已生成 `03_Cover_Letter.txt`，`**`／`*`／`#` 残留均为 0，可整篇粘贴；md 保留为源。**遗留**：首行日期为 11 December 2026，实际提交日若不同请改。
+1. ~~**Cover letter 需粘贴后清标记**~~ **已完成（2026-12-13；2026-12-15 重写）**：`03_Cover_Letter.txt` 标记残留 0；日期已改为 15 December 2026。**遗留**：若实际提交日不同请改首行；信中引用的 GitHub tag v1.1.3 与 Zenodo concept DOI 在提交前需按 `MEMORY.md §7` 核实（v1.1.3 尚未上 Zenodo）。
 2. **科研处书面确认分区口径**（BMC Bioinformatics 2025 升级版 4 区 / 2026 新锐版 3 区）。
 3. ~~**ORCID 与通讯作者邮箱**~~ **已完成（2026-12-12）**：标题页已列两位作者 ORCID，通讯作者为 Ming Luo（lm962272@gmail.com），标题页、致谢、封面信三处一致。投稿系统内仍需逐位作者手工录入 ORCID（系统不读稿件）。
 4. ~~**图片版权/许可声明**~~ **已完成（2026-12-12）**：Declarations 的 Availability 段已加“所有图均由作者由数据生成或原创矢量绘制，未复制第三方图像”一句。
